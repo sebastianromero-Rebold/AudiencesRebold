@@ -4,6 +4,9 @@
 // completo), pero cubre una porción amplia y representativa de las audiencias reales
 // ya creadas por el equipo en GWI. Ver README 'Catálogo de audiencias GWI'.
 const GWI_AUDIENCE_CATALOG = [
+  { id: "bd4787d1-1af1-48d5-b309-7ec0701a1349", title: "Paramo (co) F.Cordillera2025General", client: "", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia and are interested in live events like music festivals." },
+  { id: "29736513-9ca7-4adc-92ff-262c11415ea8", title: "Páramo (co) CarlosVives_BogHijos", client: "", type: "authored", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia, prefer listening to a wide range of songs from the music artists/bands they are passionate about or are always on the lookout for new live music events or love to support local artists or go to local gigs, have purchased concert tickets online in the last 3-6 months or are planning to purchase concert tickets in the next 3-6 months or are interested in live events like music festivals, like listening to Latin music or like listening to rock music, live in the Capital District or live in Cundinamarca, and have children aged between 6 and 18 years old." },
+  { id: "b5ac3735-cc6c-4733-a4d0-78b75726ea8e", title: "REBOLDCL>Fintechile>Eligefintech>Stakeholders", client: "REBOLDCL", type: "shared", datasets: ["ds-core"], description: "" },
   { id: "45a659e0-2bd3-4bda-a33b-f9f5554fc69b", title: "Paramo>Fabulosos>Audiencia", client: "Paramo", type: "shared", datasets: ["ds-core"], description: "" },
   { id: "81db3507-2d73-490e-b23d-a489e4de3c6a", title: "Paramo>FranzFerdinand>Audiencia", client: "Paramo", type: "shared", datasets: ["ds-core"], description: "" },
   { id: "71099cde-c3dc-4662-9dbc-f826f15d3238", title: "AmatiBox>AmatiBox>HP_B2B", client: "AmatiBox", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Mexico, are decision-makers based on auto-generated data from the Areas of Responsibility question or are responsible for purchasing, work for companies with between 10 and over 5000 employees, are interested in health foods/drinks or nutrition, and want brands to be eco-friendly." },
@@ -404,4 +407,10 @@ const CATALOG_ANALYSIS_LINKS = {
   "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a": { categoryId: "retail", caseId: "subcultura-fashion-bogota-colombia", personaId: "fashionista-subcultura-bogota-colombia", analyzedAt: "2026-10-20" },
   "ebda5c56-716e-496d-8607-821c96cb2367": { categoryId: "entretenimiento", caseId: "reggaeton-musica-latina-colombia", personaId: "fan-musica-latina-eventos-vivo-colombia", analyzedAt: "2026-10-20" },
   "328aa2ab-d268-4a1f-a76b-5b9683559806": { categoryId: "fintech", caseId: "interes-financiero-amplio-colombia", personaId: "colombiano-interes-financiero-amplio", analyzedAt: "2026-10-21" },
+  // bd4787d1: mismo criterio y universo real de GWI (~34% interesados en eventos en vivo, Colombia) que
+  // "Paramo (co) EventosEnVivoGeneral" (5190162e, ya procesada el 2026-09-24) -- se enlaza al mismo caso/persona
+  // existente en vez de crear un duplicado (mismo patrón que f07745dc arriba).
+  "bd4787d1-1af1-48d5-b309-7ec0701a1349": { categoryId: "entretenimiento", caseId: "eventos-en-vivo-general-colombia", personaId: "entusiasta-eventos-vivo-co", analyzedAt: "2026-11-29" },
+  "29736513-9ca7-4adc-92ff-262c11415ea8": { categoryId: "entretenimiento", caseId: "fans-carlos-vives-con-hijos-bogota-colombia", personaId: "fan-carlos-vives-con-hijos-bogota", analyzedAt: "2026-11-29" },
+  "b5ac3735-cc6c-4733-a4d0-78b75726ea8e": { categoryId: "fintech", caseId: "fintechile-stakeholders-chile", personaId: "ejecutivo-fintechile-stakeholder-chile", analyzedAt: "2026-11-29" },
 };

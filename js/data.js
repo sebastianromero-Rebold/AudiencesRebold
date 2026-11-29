@@ -7398,6 +7398,170 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
   ],
 };
 
+const CASE_CARLOSVIVES_BOGHIJOS_GWI_AUTO_20261129 = {
+  id: "fans-carlos-vives-con-hijos-bogota-colombia",
+  name: "Fans de música latina/rock en vivo con hijos adolescentes (Bogotá/Cundinamarca)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-11-29)",
+  insightNote:
+    "Audiencia real de GWI ('Páramo (co) CarlosVives_BogHijos', audience_id 29736513-9ca7-4adc-92ff-262c11415ea8): padres residentes en Bogotá D.C. o Cundinamarca, con hijos de 6 a 18 años, afines a la música latina/rock y a los conciertos/eventos en vivo — variante familiar de la audiencia ya analizada 'CarlosVives_Bogotanos' (f3d79096, caso carlos-vives-fans-bogota-colombia), pero esta exige hijos en el hogar.",
+  funnelSteps: [
+    { label: "Padres con hijos de 6-18 años en Bogotá/Cundinamarca, afines a música latina/rock y conciertos (Colombia)", pct: 4.3 },
+  ],
+  footnotes: [
+    "4.3% = universo real de GWI (~1.33M) sobre la población digital de Colombia (31.06M, MARKETS). El universo total de la audiencia se recuperó dividiendo el universo de un atributo medido (1,132,764 personas = 85% con interés en eventos en vivo dentro de esta audiencia) entre su porcentaje; verificado de forma cruzada con el universo implícito en el desglose de edad (364,730 = 27.4% de 25-34 años → ~1.33M) — mismo método usado en el caso 'interes-financiero-amplio-colombia'.",
+    "Esta audiencia es la contraparte 'con hijos' de 'CarlosVives_Bogotanos' (f3d79096-700e-4a23-8950-2d70da628c41, ya procesada el 2026-09-27, caso carlos-vives-fans-bogota-colombia) — mismo criterio musical/geográfico, pero exige hijos de 6 a 18 años en el hogar. Se deja como caso independiente (no se confirmó que ambas audiencias sean excluyentes ni que sumen 100% entre sí) para que el equipo editorial decida si conviene fusionarlas.",
+    "Demografía (edad, género), interés en eventos en vivo, consumo de streaming de música/video y redes sociales verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "GWI no devolvió desglose de ciudad más allá del criterio que ya define la audiencia (Bogotá D.C. o Cundinamarca), ni datos para las franjas de edad 16-24 ni 65+.",
+    "GWI no devolvió una medida directa de 'barreras' para asistir a eventos en vivo (solo mide interés y comportamiento de compra) — se usan como proxy las cifras reales de intención/compra de boletos de esta misma audiencia.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "fan-carlos-vives-con-hijos-bogota",
+      name: "Diana Castro",
+      archetype: "La Mamá Melómana",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Madre o padre en Bogotá o Cundinamarca con hijos adolescentes, que sigue viendo la música en vivo como un espacio propio de conexión emocional y de pareja/amigos, no solo como plan familiar. Es usuaria intensiva de streaming de música y mantiene un interés en eventos en vivo muy por encima del promedio de los padres colombianos conectados.",
+      aiInsight: aiInsight(
+        "Cruza con la tendencia de 'padres que no dejaron de ser fans': esta audiencia tiene hijos en casa pero un interés en eventos en vivo 137% más alto que el padre promedio colombiano — el concierto compite con la agenda familiar, así que el mensaje debe resolver la logística (con quién quedan los hijos, horario) tanto como vender el line-up.",
+        [
+          { label: "El interés no es el problema, la logística sí", detail: "85% declara interés en eventos en vivo, pero solo 34% planea comprar boletos en los próximos 3-6 meses — la brecha sugiere fricción de agenda/logística familiar más que falta de deseo." },
+          { label: "Streaming de música como canal de pre-venta natural", detail: "62% es usuario intensivo de streaming de música (56% más que el padre promedio) — campañas dentro de Spotify/YouTube Music llegan a esta audiencia en el momento en que ya está consumiendo el género." },
+          { label: "Millennials con poder de decisión del hogar", detail: "57% pertenece a la generación millennial y 40% tiene entre 35 y 44 años — es el segmento con mayor capacidad de gasto discrecional del hogar, no el adolescente que los acompaña." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 44.7, female: 55.3 },
+        ageBands: [
+          { label: "25-34", pct: 27.4 },
+          { label: "35-44", pct: 40.3 },
+          { label: "45-54", pct: 25.7 },
+          { label: "55-64", pct: 5.4 },
+        ],
+        topCities: [{ city: "Bogotá D.C. / Cundinamarca (criterio que define la audiencia)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesada en eventos en vivo como festivales de música (define la audiencia)", pct: 85 },
+        { label: "Cree que la música puede ser un poderoso agente de cambio social", pct: 71 },
+        { label: "Apoya artistas locales o asiste a conciertos locales", pct: 46 },
+        { label: "Siempre atenta a nuevos eventos de música en vivo", pct: 30 },
+      ],
+      barriers: [
+        { label: "Planea comprar boletos de concierto en los próximos 3-6 meses (de solo 85% con interés declarado)", pct: 34 },
+        { label: "Compró boletos de concierto en línea en los últimos 3-6 meses (adopción online aún limitada)", pct: 15 },
+        { label: "Se mantiene neutral sobre estar siempre pendiente de nuevos eventos en vivo", pct: 48 },
+      ],
+      digitalInterests: [
+        { label: "Pagó por una aplicación móvil en el último mes", index: 184 },
+        { label: "Interés en gadgets", index: 176 },
+        { label: "Es usuario intensivo de streaming de música", index: 156 },
+        { label: "Vio/escuchó videos musicales online en la última semana", index: 124 },
+      ],
+      media: [
+        { label: "Usa redes sociales principalmente para leer noticias", pct: 53 },
+        { label: "Usa Facebook más de una vez al día", pct: 43 },
+        { label: "Usa Instagram más de una vez al día", pct: 39.9 },
+        { label: "Usa TikTok más de una vez al día", pct: 39.5 },
+        { label: "Es usuario intensivo de streaming tipo Netflix/Hulu", pct: 40 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / llevando hijos al colegio", "Redes y streaming de música", "Instagram, Spotify/YouTube Music", "Sin dato específico de franja horaria de GWI para este bloque.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / trabajo", "Redes y streaming de música", "Spotify, Instagram, Facebook", "Sin dato específico de franja horaria de GWI para este bloque.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes sociales", "Instagram, Facebook, TikTok", "Sin dato específico de franja horaria de GWI para este bloque.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / recogiendo hijos", "Redes y mensajería", "WhatsApp, Instagram", "Sin dato específico de franja horaria de GWI para este bloque.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming de música/video", "Spotify, YouTube, Netflix", "Sin dato específico de franja horaria de GWI para este bloque.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Redes y streaming", "Instagram, TikTok, Netflix", "62% es usuario intensivo de streaming de música — ventana natural para contenido de line-up/preventa.", [
+          { label: "Usuario intensivo de streaming de música", pct: 62, index: 156 },
+        ]),
+      ],
+    },
+  ],
+};
+
+const CASE_FINTECHILE_STAKEHOLDERS_GWI_AUTO_20261129 = {
+  id: "fintechile-stakeholders-chile",
+  name: "Stakeholders ejecutivos de banca, finanzas, gobierno y medios (Chile) — Fintechile 'Elige Fintech'",
+  market: "CHL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-11-29)",
+  insightNote:
+    "Audiencia real de GWI ('REBOLDCL>Fintechile>Eligefintech>Stakeholders', audience_id b5ac3735-cc6c-4733-a4d0-78b75726ea8e): ejecutivos residentes en Chile de los sectores gobierno (nacional o local), banca, servicios financieros/inversión o medios/periodismo/publicaciones, en cargos de gestión ejecutiva, alta dirección o gerencia, trabajadores a tiempo completo/parcial, autónomos o freelancers — audiencia B2B/stakeholder, no de consumidor final.",
+  funnelSteps: [
+    { label: "Ejecutivos de banca/finanzas/gobierno/medios en cargos de alta dirección, universo real GWI (Chile)", pct: 0.36 },
+  ],
+  footnotes: [
+    "0.36% = universo real de GWI (55,771 personas, base del 100% de la pregunta de edad 18+ para esta audiencia) sobre la población digital de Chile (15.6M, MARKETS) — audiencia B2B muy nicho por diseño (ejecutivos senior de 4 sectores específicos), no comparable en tamaño con las audiencias de consumidor final del resto del dataset.",
+    "ADVERTENCIA DE MUESTRA: esta audiencia tiene una muestra real pequeña en GWI (n=41 encuestados) — los porcentajes reportados tienen menor confianza estadística que el resto del dataset; tratar como dirección, no como cifra precisa, hasta validación editorial.",
+    "GWI no devolvió género para esta audiencia (muestra insuficiente) — el género de la persona usa como proxy la distribución general de los usuarios de internet en Chile (50.0% mujeres / 50.0% hombres, GWI Core Chile), no un dato específico de esta audiencia.",
+    "GWI no devolvió desglose por ciudad ni por rango de edad granular para esta audiencia (muestra pequeña) — solo se confirmó que el 100% tiene 18+ años y 98% tiene 21+ años.",
+    "GWI no devolvió una medida directa de 'barreras' de adopción fintech para esta audiencia — se usan como proxy cifras reales de tenencia de ahorros/pensión de esta misma audiencia (ej. solo 9.3% reporta tener pensión privada).",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil ejecutivo, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "ejecutivo-fintechile-stakeholder-chile",
+      name: "Rodrigo Fuentes",
+      archetype: "El Conector Institucional Fintech",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Ejecutivo senior chileno de banca, gobierno, servicios financieros o medios, con responsabilidades de gestión general y, en muchos casos, dueño o fundador de su propia empresa. Gestiona presupuesto y decide sobre contratación — es un perfil de stakeholder/decisor, no de usuario final, relevante para patrocinio y contenido institucional del ecosistema fintech chileno.",
+      aiInsight: aiInsight(
+        "Cruza con la lógica de 'decisor informado, no early adopter impulsivo': este segmento ya tiene inversiones diversificadas (fondos mutuos, bonos, bienes raíces) y descubre marcas sobre todo por recomendación de expertos del sector (94% más probable que el profesional promedio) — el canal de adquisición más efectivo no es la pauta masiva sino el respaldo de voceros y medios especializados.",
+        [
+          { label: "Decide con presupuesto propio, no solo con criterio técnico", detail: "57% tiene responsabilidades de gestión general y 21% gestiona presupuestos directamente — el contenido debe hablarle al rol de decisor financiero, no solo al interés en tecnología." },
+          { label: "La validación de expertos pesa más que la publicidad", detail: "38% descubre marcas nuevas por recomendaciones y avales de expertos del sector (94% más probable que el profesional promedio) — relaciones públicas y vocería especializada rinden más que medios pagados genéricos." },
+          { label: "Alta cobertura patrimonial, baja cobertura de pensión", detail: "40% tiene inversiones inmobiliarias y 41% fondos mutuos, pero solo 9.3% reporta tener pensión privada — un ángulo de contenido/patrocinio sobre previsión complementaria tiene espacio real en este segmento de altos ingresos." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 50, female: 50 },
+        ageBands: [{ label: "18-64 (sin desglose granular por GWI — muestra pequeña, n=41)", pct: 100 }],
+        topCities: [{ city: "Chile — sin desagregación geográfica disponible en GWI para esta audiencia (muestra pequeña, n=41)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Tiene responsabilidades de gestión general", pct: 57.2 },
+        { label: "Es propietario o fundador de una empresa", pct: 22.2 },
+        { label: "Gestiona presupuestos", pct: 21 },
+        { label: "Es responsable de reclutar nuevos empleados", pct: 20 },
+      ],
+      barriers: [
+        { label: "No reporta tener pensión privada (solo 9.3% sí la tiene)", pct: 90.7 },
+        { label: "No tiene ningún ahorro ni inversión", pct: 7.6 },
+      ],
+      digitalInterests: [
+        { label: "Publicó una opinión sobre productos financieros en el último mes", index: 259 },
+        { label: "Publicó sobre deportes en el último mes", index: 230 },
+        { label: "Pagó suscripción a servicio de streaming de música", index: 199 },
+        { label: "Usa internet para administrar sus finanzas o ahorros", index: 168 },
+      ],
+      media: [
+        { label: "Usa TikTok más de una vez al día", pct: 47 },
+        { label: "Usa redes sociales para encontrar contenido", pct: 44 },
+        { label: "Usa Instagram más de una vez al día", pct: 42 },
+        { label: "Usa Facebook más de una vez al día", pct: 37 },
+        { label: "Es usuario intensivo de streaming tipo Netflix/Hulu", pct: 34 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Noticias y redes", "LinkedIn, Facebook, apps de noticias", "Sin dato específico de franja horaria de GWI para este bloque.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina", "Apps financieras y correo", "App de banco/finanzas, email", "Sin dato específico de franja horaria de GWI para este bloque.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / reuniones", "Redes profesionales", "LinkedIn, WhatsApp", "Sin dato específico de franja horaria de GWI para este bloque.", []),
+        daypart("La tarde", "3 a 6 pm", "Oficina / transporte", "Redes sociales", "Instagram, TikTok, Facebook", "Sin dato específico de franja horaria de GWI para este bloque.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa / transporte", "Streaming y podcasts", "Netflix, podcasts", "Sin dato específico de franja horaria de GWI para este bloque.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming y redes", "Netflix, Instagram", "Sin dato específico de franja horaria de GWI para este bloque.", []),
+      ],
+    },
+  ],
+};
+
 // ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
@@ -7413,7 +7577,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_CARLOSVIVES_BOGHIJOS_GWI_AUTO_20261129],
   },
   {
     id: "deportes",
@@ -7452,7 +7616,7 @@ const CATEGORIES = [
       { id: "abiertoCambiar", label: "Abierto a cambiar de proveedor" },
       { id: "migraEfectivo", label: "Viene de efectivo / banca tradicional" },
     ],
-    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021],
+    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021, CASE_FINTECHILE_STAKEHOLDERS_GWI_AUTO_20261129],
   },
   {
     id: "alcohol",
@@ -7599,4 +7763,6 @@ const PERSONA_RELATED_TRAITS = {
   "usuario-mastercard-colombia": ["usaAppsFin", "migraEfectivo"],
   "usuario-visa-colombia": ["abiertoCambiar", "pruebaMultiples"],
   "entusiasta-cultural-colombia-nacional": ["afinidadGenero", "turismo"],
+  "fan-carlos-vives-con-hijos-bogota": ["afinidadGenero"],
+  "ejecutivo-fintechile-stakeholder-chile": ["usaAppsFin"],
 };

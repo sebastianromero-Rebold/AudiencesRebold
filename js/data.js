@@ -4211,17 +4211,18 @@ const CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927 = {
   source: "gwi-auto-draft",
   sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-09-27)",
   insightNote:
-    "Audiencia real de GWI ('Páramo (co) CarlosVives_Bogotanos', audience_id f3d79096-700e-4a23-8950-2d70da628c41): bogotanos sin hijos de 6 a 18 años, apasionados por un rango amplio de artistas de música latina/rock, interesados en eventos en vivo y que compraron o planean comprar boletos de concierto.",
+    "Audiencias reales de GWI: 'Páramo (co) CarlosVives_Bogotanos' (audience_id f3d79096-700e-4a23-8950-2d70da628c41) — bogotanos sin hijos de 6 a 18 años — y 'Páramo (co) CarlosVives_BogHijos' (audience_id 29736513-9ca7-4adc-92ff-262c11415ea8) — el mismo segmento de Bogotá/Cundinamarca apasionado por música latina/rock y eventos en vivo, pero CON hijos de 6 a 18 años. Ambas son cortes mutuamente excluyentes (con/sin hijos) de la misma campaña 'CarlosVives'.",
   funnelSteps: [
-    { label: "Universo real de la audiencia 'CarlosVives_Bogotanos' en GWI (615,796) sobre la población digital de Colombia (31.06M)", pct: 2 },
+    { label: "Universo combinado real de ambas audiencias en GWI (1,781,636) sobre la población digital de Colombia (31.06M)", pct: 5.7 },
   ],
   footnotes: [
-    "2% ≈ universo real de la audiencia en GWI (615,796, verificado vía explore_insight_gwi sobre la pregunta de género) sobre la población digital total de Colombia (31.06M, ya usada en MARKETS).",
-    "Demografía, motivaciones, barreras, intereses digitales y medios tomados 1:1 de esta audiencia real vía chat_gwi/explore_insight_gwi.",
-    "GWI solo devolvió con muestra suficiente 3 bandas de edad (25-34: 23.2%, 45-54: 27.5%, 55-64: 25.5%, que suman 76.2%); las bandas 16-24, 35-44 y 65+ no tuvieron muestra suficiente para desagregarse y se dejan en 0 en vez de inventar un valor.",
-    "Top ciudades: la audiencia está definida por GWI como residente del Distrito Capital (Bogotá), así que la ciudad es 100% Bogotá D.C. por definición de la propia audiencia, no un dato adicional descubierto.",
-    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
-    "Borrador generado automáticamente — pendiente de revisión editorial.",
+    "5.7% = universo combinado real de ambas audiencias en GWI (615,796 de 'CarlosVives_Bogotanos' + 1,165,840 de 'CarlosVives_BogHijos' = 1,781,636, cada uno verificado vía explore_insight_gwi sobre la pregunta de género de su propia audiencia) sobre la población digital total de Colombia (31.06M, ya usada en MARKETS).",
+    "El reparto entre las dos personas (34.6% / 65.4%) usa el tamaño real de cada audiencia en GWI.",
+    "Demografía, motivaciones, barreras, intereses digitales y medios de cada persona tomados 1:1 de su propia audiencia real vía chat_gwi/explore_insight_gwi.",
+    "'CarlosVives_Bogotanos': GWI solo devolvió con muestra suficiente 3 bandas de edad (25-34: 23.2%, 45-54: 27.5%, 55-64: 25.5%, que suman 76.2%); las bandas 16-24, 35-44 y 65+ no tuvieron muestra suficiente para desagregarse y se dejan en 0 en vez de inventar un valor.",
+    "Top ciudades: ambas audiencias están definidas por GWI como residentes del Distrito Capital o Cundinamarca, así que la ciudad es un criterio de definición de la propia audiencia, no un dato adicional descubierto; GWI no devolvió desagregación de ciudad adicional para 'CarlosVives_BogHijos' (solo zona urbana/rural: 95.3%/2.4%).",
+    "La cita de cada persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial, especialmente la cita de cada persona y el customer journey.",
   ],
   personas: [
     {
@@ -4239,7 +4240,7 @@ const CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927 = {
           { label: "Es una consumidora heavy de streaming, no solo de redes", detail: "Índice 138 en heavy user de streaming de música e índice 137 en streaming de video tipo Netflix — vale la pena activar pauta también dentro de esos entornos (audio ads, video pre-roll), no únicamente en redes sociales." },
         ]
       ),
-      sharePct: 100,
+      sharePct: 34.6,
       demographics: {
         genderSplit: { male: 40.1, female: 59.9 },
         ageBands: [
@@ -4284,6 +4285,73 @@ const CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927 = {
         daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "Instagram, Facebook, TikTok", "Recordatorio de preventa / checkout simplificado.", []),
         daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming y redes", "Netflix, Instagram", "CTA directo a compra con checkout de un clic.", []),
         daypart("Noche", "8 a 11 pm", "Casa", "Streaming de video y redes", "Netflix, Disney+, Instagram", "Últimas entradas / urgencia de compra.", []),
+      ],
+    },
+    {
+      id: "fan-carlos-vives-bogota-con-hijos",
+      name: "Diana Suárez",
+      archetype: "La Melómana Multitarea",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en Bogotá o Cundinamarca, tiene hijos entre 6 y 18 años, y aun así mantiene su conexión activa con la música latina y el rock en vivo. Es, en el 82% de los casos, quien hace las compras de mercado del hogar — administra el presupuesto familiar con disciplina (83% prefiere ahorrar antes de comprar) y, pese a eso, ya es una compradora activa de boletos de concierto muy por encima del promedio.",
+      aiInsight: aiInsight(
+        "Cruza la responsabilidad del presupuesto doméstico con el gasto real en experiencias musicales: 81.7% es la principal compradora de mercado del hogar y 82.7% prefiere ahorrar antes de comprar, pero igual 35.7% ya compró boletos de concierto en los últimos 3-6 meses (índice 235 frente al promedio) — administrar el presupuesto familiar no le impide invertir en música en vivo, al contrario, parece ser una prioridad consciente dentro de ese presupuesto.",
+        [
+          { label: "Administra el gasto del hogar, pero no se priva de la música en vivo", detail: "81.7% es la principal compradora de alimentos del hogar y 82.7% prefiere ahorrar antes de comprar, pero 35.7% compró boletos de concierto en los últimos 3-6 meses (índice 235) — el mensaje puede hablarle como una decisión consciente de presupuesto familiar, no un lujo culposo." },
+          { label: "El descubrimiento de marca depende casi todo de medios pagados", detail: "87.3% descubrió la marca a través de medios pagados, por encima de earned (73.2%) y owned media (57.6%) — la inversión en pauta sigue siendo el canal primario para llegar a este segmento." },
+          { label: "Streaming es tan relevante como redes sociales", detail: "77% usó Netflix y 67.5% usó Spotify en el último mes, con 39.9% pagando una suscripción de música — niveles similares a su uso de Facebook/Instagram/TikTok (42-43% cada una), por lo que activaciones dentro de streaming de audio/video pueden rendir tanto como pauta social." },
+        ]
+      ),
+      sharePct: 65.4,
+      demographics: {
+        genderSplit: { male: 44.5, female: 55.5 },
+        ageBands: [
+          { label: "16-24", pct: 0 },
+          { label: "25-34", pct: 27.7 },
+          { label: "35-44", pct: 42.5 },
+          { label: "45-54", pct: 25.0 },
+          { label: "55-64", pct: 4.5 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Bogotá D.C. o Cundinamarca (criterio de definición de la audiencia; 95.3% en zona urbana)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Considera importante pasar tiempo con su familia", pct: 86.2 },
+        { label: "Considera importante tener una actitud positiva", pct: 84.1 },
+        { label: "Considera importante aprender nuevas habilidades", pct: 76.9 },
+        { label: "Considera importante la seguridad financiera", pct: 73.8 },
+      ],
+      barriers: [
+        { label: "Prefiere ahorrar y esperar antes de comprar un producto", pct: 82.7 },
+        { label: "Es la principal compradora de alimentos del hogar", pct: 81.7 },
+        { label: "Compró boletos de concierto en los últimos 3-6 meses", pct: 35.7 },
+        { label: "Compró una vacación doméstica en los últimos 3-6 meses", pct: 31.3 },
+        { label: "Compró boletos de viaje (ej. vuelo) en los últimos 3-6 meses", pct: 26.4 },
+      ],
+      digitalInterests: [
+        { label: "Usa Facebook más de una vez al día", pct: 42.9 },
+        { label: "Usa Instagram más de una vez al día", pct: 42.7 },
+        { label: "Usa TikTok más de una vez al día", pct: 42.1 },
+        { label: "Usa X (Twitter) más de una vez al día", pct: 13.5 },
+      ],
+      media: [
+        { label: "Usó Netflix en el último mes", pct: 77.0 },
+        { label: "Usó Spotify en el último mes", pct: 67.5 },
+        { label: "Usó YouTube en el último mes", pct: 52.7 },
+        { label: "Usó Disney+ en el último mes", pct: 44.2 },
+        { label: "Pagó una suscripción de streaming de música el último mes", pct: 39.9 },
+        { label: "Disfruta escuchar podcasts", pct: 41.3 },
+        { label: "Descubrió la marca a través de medios pagados", pct: 87.3 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Apps y streaming de música", "Spotify, WhatsApp", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / casa", "Redes sociales", "Facebook, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / mercado", "Apps de compra", "MercadoLibre, apps de pago", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "Instagram, TikTok, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming de video", "Netflix, YouTube", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming y redes", "Netflix, Disney+, Instagram", "87.3% descubrió la marca vía medios pagados — bloque natural para pauta en streaming de video.", [
+          { label: "Descubrió la marca a través de medios pagados", pct: 87.3, index: 102 },
+        ]),
       ],
     },
   ],
@@ -7398,6 +7466,176 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
   ],
 };
 
+const CASE_CONQUILLA_CONOCEDORES_GWI_AUTO_20261130 = {
+  id: "conocedores-eventos-vivo-atlantico-colombia",
+  name: "Conocedores de eventos en vivo en Atlántico (Colombia)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-11-30)",
+  insightNote:
+    "Audiencia real de GWI ('Corferias>Conquilla>Conocedores', audience_id dbbf2adb-e91c-4720-a8f3-e8bb30fe02d6): residentes de Atlántico (Barranquilla y alrededores) de 28 a 64 años interesados en eventos en vivo como festivales de música — un corte geográfico y etario distinto al ya procesado 'eventos-en-vivo-general-colombia' (nacional, sin restricción de edad).",
+  funnelSteps: [
+    { label: "Universo real de la audiencia 'Conquilla>Conocedores' en GWI (612,227) sobre la población digital de Colombia (31.06M)", pct: 2.0 },
+  ],
+  footnotes: [
+    "2.0% = universo real de la audiencia en GWI (612,227, suma de los universos por banda de edad: 202,925 + 191,296 + 124,047 + 93,959, verificado vía explore_insight_gwi) sobre la población digital total de Colombia (31.06M, ya usada en MARKETS).",
+    "Demografía, motivaciones, barreras, intereses y medios tomados 1:1 de esta audiencia real vía chat_gwi/explore_insight_gwi.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial, especialmente la cita de la persona y el customer journey.",
+  ],
+  personas: [
+    {
+      id: "conocedor-eventos-vivo-atlantico",
+      name: "Jorge Mendoza",
+      archetype: "El Conocedor Costeño",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en Atlántico, tiene entre 28 y 64 años, y su interés en eventos en vivo como festivales de música convive con una vida social activa y familiar. Prefiere gastar en experiencias (70%) antes que en productos, valora pasar tiempo con su familia (83%) y descubre marcas casi siempre a través de medios pagados (90%), con la televisión todavía jugando un rol relevante en su región.",
+      aiInsight: aiInsight(
+        "Cruza un perfil 'experiencial y analógico' dentro de una región digitalmente activa: 71% se interesa por tecnología, pero sus intereses reales más altos son vida silvestre/naturaleza (55%) y actividades al aire libre (53%), por encima de intereses puramente digitales — y el 36% descubre marcas por anuncios de TV, una proporción alta para un mercado donde la pauta social domina en otras regiones de Colombia.",
+        [
+          { label: "El descubrimiento de marca todavía pasa por la TV", detail: "36% descubre marcas nuevas por anuncios de TV (índice 138), una proporción notablemente alta frente a otras audiencias de eventos en vivo del país — en Atlántico, un plan de medios sin TV deja fuera una porción relevante del descubrimiento." },
+          { label: "Es un comprador de cerveza y vino por encima del promedio", detail: "57% compró cerveza (índice 127) y 26% vino (índice 110) en el último mes — un encaje natural para activaciones de marcas de bebidas alrededor de eventos en vivo y festivales." },
+          { label: "Prioriza experiencias y vida al aire libre sobre lo puramente digital", detail: "70% prefiere gastar en experiencias y sus intereses más altos son vida silvestre/naturaleza (55%) y actividades al aire libre (53%) — el entretenimiento en vivo puede posicionarse como una experiencia más dentro de ese estilo de vida, no solo como consumo de contenido." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 49.4, female: 50.6 },
+        ageBands: [
+          { label: "16-24", pct: 0 },
+          { label: "25-34", pct: 33.1 },
+          { label: "35-44", pct: 31.2 },
+          { label: "45-54", pct: 20.3 },
+          { label: "55-64", pct: 15.3 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Atlántico (Barranquilla y alrededores — criterio de definición de la audiencia; 88.7% en zona urbana)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Considera importante pasar tiempo con su familia", pct: 82.9 },
+        { label: "Considera importante tener una actitud positiva", pct: 80.2 },
+        { label: "Considera importante aprender nuevas habilidades", pct: 77.0 },
+        { label: "Prefiere gastar en experiencias antes que en productos", pct: 70.1 },
+      ],
+      barriers: [
+        { label: "Prefiere ahorrar y esperar antes de comprar un producto", pct: 79.7 },
+        { label: "Es el/la principal comprador(a) de alimentos del hogar", pct: 71.3 },
+        { label: "Compró cerveza en el último mes", pct: 57.0 },
+        { label: "Compró vino en el último mes", pct: 26.3 },
+      ],
+      digitalInterests: [
+        { label: "Interesado/a en tecnología", pct: 71.0 },
+        { label: "Interesado/a en vida silvestre/naturaleza", pct: 55.3 },
+        { label: "Interesado/a en actividades al aire libre (camping, senderismo)", pct: 53.3 },
+        { label: "Interesado/a en ciencia", pct: 46.9 },
+      ],
+      media: [
+        { label: "Usa Facebook más de una vez al día", pct: 43.8 },
+        { label: "Usa Instagram más de una vez al día", pct: 39.0 },
+        { label: "Descubrió la marca a través de medios pagados", pct: 90.2 },
+        { label: "Descubre marcas nuevas a través de anuncios de TV", pct: 36.0 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes y TV", "Facebook, TV abierta", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo", "Redes sociales", "Facebook, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Trabajo / restaurantes", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "Facebook, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV y streaming", "TV abierta, Samsung TV Plus", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "TV y redes", "TV abierta, Facebook, Instagram", "36% descubre marcas por anuncios de TV — bloque natural para pauta televisiva.", [
+          { label: "Descubre marcas nuevas a través de anuncios de TV", pct: 36.0, index: 138 },
+        ]),
+      ],
+    },
+  ],
+};
+
+const CASE_COMPRADORES_ONLINE_MEXICO_GWI_AUTO_20261130 = {
+  id: "compradores-online-recurrentes-mexico",
+  name: "Compradores online recurrentes (México)",
+  market: "MEX",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-11-30)",
+  insightNote:
+    "Audiencia real de GWI ('Portales>DiaDeSanValentin>CompradorHabitual', audience_id 16baf8dc-bc82-46fa-8674-bac9b83b8294): mexicanos que compraron diversos artículos en línea en el último mes. Aunque la audiencia fue creada originalmente para una campaña de San Valentín, el criterio real que usa GWI es compra online general (sin acotar a una fecha o categoría de regalo específica).",
+  funnelSteps: [
+    { label: "Compradores online generales en México (audiencia real GWI, 75.97M)", pct: 97.3 },
+  ],
+  footnotes: [
+    "97.3% = universo real de la audiencia en GWI (75,966,715, suma de los universos de la pregunta de género: 39,289,217 mujeres + 36,677,498 hombres, verificado vía explore_insight_gwi) sobre la población digital total de México (78.05M, ya usada en MARKETS). Es una proporción muy alta porque el criterio real de GWI para esta audiencia ('compró diversos artículos en línea en el último mes') es muy amplio -- prácticamente cualquier compra en línea reciente califica, no es un segmento de nicho.",
+    "Las cifras de apps/categorías específicas (MercadoLibre, Amazon, SHEIN, Rappi, etc.) usan una base de muestra distinta y más chica por pregunta (ver universos individuales en cada insight vía explore_insight_gwi), algo normal en GWI cuando el módulo de la pregunta no lo responde el 100% de la audiencia.",
+    "Demografía, motivaciones, apps de compra y medios tomados 1:1 de esta audiencia real vía chat_gwi/explore_insight_gwi.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial, especialmente la cita de la persona y el customer journey.",
+  ],
+  personas: [
+    {
+      id: "comprador-online-recurrente-mexico",
+      name: "Fernanda Castillo",
+      archetype: "La Compradora Omnicanal",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Reside en México, compra en línea con frecuencia y no le es fiel a un solo marketplace: usa MercadoLibre como opción principal, pero también Amazon y, cada vez más, SHEIN. Prefiere ahorrar y esperar antes de comprar (81%), valora el tiempo en familia (72%) y descubre marcas nuevas de forma fragmentada, entre pauta social, boca a boca y los propios sitios de los retailers.",
+      aiInsight: aiInsight(
+        "Cruza la ausencia de lealtad de plataforma con un comportamiento de ahorro consciente: usa MercadoLibre (73.5%), Amazon (60.2%) y SHEIN (36.5%) de forma simultánea, mientras 80.9% prefiere ahorrar y esperar antes de comprar — es una compradora que compara entre marketplaces antes de decidir, no una leal a un solo canal, y que necesita una razón puntual (oferta, fecha especial) para activar una compra que de otro modo retendría.",
+        [
+          { label: "No hay lealtad a un solo marketplace", detail: "73.5% usa MercadoLibre, 60.2% Amazon y 36.5% SHEIN en el mismo mes — cualquier estrategia de retail media debe pensarse multi-plataforma, no apostar solo al líder de mercado." },
+          { label: "El ahorro consciente convive con la compra de ocasión", detail: "80.9% prefiere ahorrar y esperar antes de comprar, pero el origen de esta audiencia (comprador habitual alrededor de San Valentín) sugiere que fechas y ocasiones puntuales destraban ese gasto retenido — las promociones ancladas a fechas específicas pueden rendir más que el descuento genérico." },
+          { label: "El descubrimiento de marca está repartido, nada domina", detail: "Ninguna vía de descubrimiento supera el 33%: anuncios en redes sociales (33.1%), boca a boca (28.9%) y sitios web de los propios retailers (28.8%) están prácticamente empatados — se necesita presencia combinada en varios canales a la vez, no una sola apuesta." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 48.3, female: 51.7 },
+        ageBands: [
+          { label: "16-24", pct: 24.3 },
+          { label: "25-34", pct: 25.2 },
+          { label: "35-44", pct: 21.9 },
+          { label: "45-54", pct: 17.3 },
+          { label: "55-64", pct: 0 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "México — sin desagregación por ciudad disponible en GWI (72.0% zona urbana, 17.4% suburbana, 10.7% rural)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Considera importante pasar tiempo con su familia", pct: 72.1 },
+        { label: "Considera importante tener una actitud positiva", pct: 69.5 },
+        { label: "Considera importante aprender nuevas habilidades", pct: 67.1 },
+        { label: "Prefiere ahorrar y esperar antes de comprar un producto", pct: 80.9 },
+      ],
+      barriers: [
+        { label: "Prefiere ahorrar y esperar antes de comprar un producto", pct: 80.9 },
+        { label: "Prioriza comprar un producto antes que otros gastos", pct: 19.1 },
+      ],
+      digitalInterests: [
+        { label: "Visitó o usó MercadoLibre en el último mes", pct: 73.5 },
+        { label: "Visitó Amazon en el último mes", pct: 60.2 },
+        { label: "Usó SHEIN en el último mes", pct: 36.5 },
+        { label: "Usó Rappi en el último mes", pct: 25.0 },
+      ],
+      media: [
+        { label: "Usa Facebook más de una vez al día", pct: 48.0 },
+        { label: "Usa TikTok más de una vez al día", pct: 38.5 },
+        { label: "Usa Instagram más de una vez al día", pct: 28.3 },
+        { label: "Descubre marcas nuevas a través de anuncios en redes sociales", pct: 33.1 },
+        { label: "Descubre marcas nuevas por recomendaciones de boca en boca", pct: 28.9 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes sociales", "Facebook, Gmail", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo", "Apps de compra", "MercadoLibre, Amazon", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Trabajo / restaurantes", "Redes sociales", "Facebook, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "TikTok, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Apps de compra", "MercadoLibre, SHEIN, Rappi", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Redes y compras", "Facebook, MercadoLibre", "33.1% descubre marcas por anuncios en redes sociales — bloque natural para retargeting de carrito/retail media.", [
+          { label: "Descubre marcas nuevas a través de anuncios en redes sociales", pct: 33.1, index: 102 },
+        ]),
+      ],
+    },
+  ],
+};
+
 // ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
@@ -7413,7 +7651,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_CONQUILLA_CONOCEDORES_GWI_AUTO_20261130],
   },
   {
     id: "deportes",
@@ -7439,7 +7677,7 @@ const CATEGORIES = [
       { id: "sigueMarcas", label: "Sigue marcas o creadores de moda" },
       { id: "sensibilidadPrecio", label: "Alta sensibilidad a precio / reseñas" },
     ],
-    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020],
+    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020, CASE_COMPRADORES_ONLINE_MEXICO_GWI_AUTO_20261130],
   },
   {
     id: "fintech",
@@ -7599,4 +7837,7 @@ const PERSONA_RELATED_TRAITS = {
   "usuario-mastercard-colombia": ["usaAppsFin", "migraEfectivo"],
   "usuario-visa-colombia": ["abiertoCambiar", "pruebaMultiples"],
   "entusiasta-cultural-colombia-nacional": ["afinidadGenero", "turismo"],
+  "fan-carlos-vives-bogota-con-hijos": ["afinidadGenero", "viajanIntl"],
+  "conocedor-eventos-vivo-atlantico": ["afinidadGenero", "turismo"],
+  "comprador-online-recurrente-mexico": ["compraOnline", "sensibilidadPrecio"],
 };

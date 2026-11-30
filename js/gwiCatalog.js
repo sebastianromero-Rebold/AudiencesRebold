@@ -313,6 +313,9 @@ const GWI_AUDIENCE_CATALOG = [
   { id: "4fa856ae-c03f-4f0d-960c-2f03b492424f", title: "OMODA>OMODASA>B2C>HIGHPROPENSITY>CHILE", client: "OMODA", type: "shared", datasets: ["ds-core"], description: "" },
   { id: "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a", title: "Jagger>SubCulturas>MODA2", client: "Jagger", type: "authored", datasets: ["ds-core"], description: "" },
   { id: "ebda5c56-716e-496d-8607-821c96cb2367", title: "Paramo (co) ReggaetonGeneral", client: "Paramo", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia, have an interest in live events like music festivals, and like listening to Latin music." },
+  { id: "29736513-9ca7-4adc-92ff-262c11415ea8", title: "Páramo (co) CarlosVives_BogHijos", client: "Páramo", type: "authored", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia, prefer listening to a wide range of songs from the music artists/bands they are passionate about or are always on the lookout for new live music events or love to support local artists or go to local gigs, have purchased concert tickets online in the last 3-6 months or are planning to purchase concert tickets in the next 3-6 months or are interested in live events like music festivals, like listening to Latin music or like listening to rock music, live in the Capital District or live in Cundinamarca, and have children aged between 6 and 18 years old." },
+  { id: "dbbf2adb-e91c-4720-a8f3-e8bb30fe02d6", title: "Corferias>Conquilla>Conocedores", client: "Corferias", type: "shared", datasets: ["ds-core"], description: "This audience currently resides in Colombia, lives in Atlantico, is between 28 and 64 years old, and is interested in live events like music festivals." },
+  { id: "16baf8dc-bc82-46fa-8674-bac9b83b8294", title: "Portales>DiaDeSanValentin>CompradorHabitual", client: "Portales", type: "shared", datasets: ["ds-core"], description: "This audience currently resides in Mexico and purchased various items online in the last month." },
 ];
 
 // Enlaza un audience_id real del catálogo con un caso/persona ya construido
@@ -404,4 +407,8 @@ const CATALOG_ANALYSIS_LINKS = {
   "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a": { categoryId: "retail", caseId: "subcultura-fashion-bogota-colombia", personaId: "fashionista-subcultura-bogota-colombia", analyzedAt: "2026-10-20" },
   "ebda5c56-716e-496d-8607-821c96cb2367": { categoryId: "entretenimiento", caseId: "reggaeton-musica-latina-colombia", personaId: "fan-musica-latina-eventos-vivo-colombia", analyzedAt: "2026-10-20" },
   "328aa2ab-d268-4a1f-a76b-5b9683559806": { categoryId: "fintech", caseId: "interes-financiero-amplio-colombia", personaId: "colombiano-interes-financiero-amplio", analyzedAt: "2026-10-21" },
+  // Añadidas por la automatización diaria de GWI el 2026-11-30.
+  "29736513-9ca7-4adc-92ff-262c11415ea8": { categoryId: "entretenimiento", caseId: "carlos-vives-fans-bogota-colombia", personaId: "fan-carlos-vives-bogota-con-hijos", analyzedAt: "2026-11-30" },
+  "dbbf2adb-e91c-4720-a8f3-e8bb30fe02d6": { categoryId: "entretenimiento", caseId: "conocedores-eventos-vivo-atlantico-colombia", personaId: "conocedor-eventos-vivo-atlantico", analyzedAt: "2026-11-30" },
+  "16baf8dc-bc82-46fa-8674-bac9b83b8294": { categoryId: "retail", caseId: "compradores-online-recurrentes-mexico", personaId: "comprador-online-recurrente-mexico", analyzedAt: "2026-11-30" },
 };

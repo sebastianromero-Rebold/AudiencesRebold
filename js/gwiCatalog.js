@@ -313,6 +313,10 @@ const GWI_AUDIENCE_CATALOG = [
   { id: "4fa856ae-c03f-4f0d-960c-2f03b492424f", title: "OMODA>OMODASA>B2C>HIGHPROPENSITY>CHILE", client: "OMODA", type: "shared", datasets: ["ds-core"], description: "" },
   { id: "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a", title: "Jagger>SubCulturas>MODA2", client: "Jagger", type: "authored", datasets: ["ds-core"], description: "" },
   { id: "ebda5c56-716e-496d-8607-821c96cb2367", title: "Paramo (co) ReggaetonGeneral", client: "Paramo", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia, have an interest in live events like music festivals, and like listening to Latin music." },
+  // Añadidas por la automatización diaria de GWI (borrador 2026-12-01).
+  { id: "dbbf2adb-e91c-4720-a8f3-e8bb30fe02d6", title: "Corferias>Conquilla>Conocedores", client: "Corferias", type: "shared", datasets: ["ds-core"], description: "This audience currently resides in Colombia, lives in Atlantico, is between 28 and 64 years old, and is interested in live events like music festivals." },
+  { id: "79e794cd-0073-4de5-a21e-2efb38878029", title: "Corferias>Conquilla>Aventureros", client: "Corferias", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia and live in Atlantico, are between 18 and 24 years old, and are interested in live events like music festivals." },
+  { id: "9848b554-e267-433c-be66-bdf08e2348ed", title: "DOITE>DOITE>B2C>Chile>WANTS>Moda", client: "DOITE", type: "shared", datasets: ["ds-core"], description: "" },
 ];
 
 // Enlaza un audience_id real del catálogo con un caso/persona ya construido
@@ -327,6 +331,9 @@ const CATALOG_ANALYSIS_LINKS = {
   "5826d1eb-a730-4df3-84c3-0e75aedd35c5": { categoryId: "deportes", caseId: "seguidores-champions-league-colombia", personaId: "hincha-champions-colombia", analyzedAt: "2026-09-24" },
   "49dbc0ab-e5d3-47fc-88db-948265845b54": { categoryId: "fintech", caseId: "fintech-general-colombia", personaId: "usuario-fintech-colombia", analyzedAt: "2026-09-24" },
   "73e30957-2da0-45b6-9dbf-1d463ec5a351": { categoryId: "consumer-tech", caseId: "tecnomobile-colombia", personaId: "amante-tecnologia-colombia", analyzedAt: "2026-09-24" },
+  "dbbf2adb-e91c-4720-a8f3-e8bb30fe02d6": { categoryId: "entretenimiento", caseId: "corferias-conquilla-eventos-atlantico-colombia", personaId: "conocedora-eventos-atlantico-colombia", analyzedAt: "2026-12-01" },
+  "79e794cd-0073-4de5-a21e-2efb38878029": { categoryId: "entretenimiento", caseId: "corferias-conquilla-eventos-atlantico-colombia", personaId: "aventurera-eventos-atlantico-colombia", analyzedAt: "2026-12-01" },
+  "9848b554-e267-433c-be66-bdf08e2348ed": { categoryId: "retail", caseId: "doite-aspiracionales-moda-chile", personaId: "aspiracional-moda-chile-doite", analyzedAt: "2026-12-01" },
   "b3af3d46-ba91-4870-81a3-8bf59376b7cd": { categoryId: "consumer-tech", caseId: "tecnomobile-colombia", personaId: "smartphone-gama-media-colombia", analyzedAt: "2026-09-24" },
   // "Colombia con vehiculo" se dividió en 2 personas (conductor-frecuente-colombia / conductor-ocasional-colombia)
   // según la frecuencia real de manejo dentro de esta misma audiencia -- el enlace apunta a la persona mayoritaria.

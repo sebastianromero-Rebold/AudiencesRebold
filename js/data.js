@@ -7399,6 +7399,273 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
 };
 
 // ---------------------------------------------------------------------------
+// CASO GWI-AUTO — Corferias>Conquilla — audiencias de eventos en vivo en el
+// Atlántico (Colombia), procesado 2026-12-01. 2 audiencias reales de GWI de
+// la misma campaña, segmentadas por edad: Conocedores (28-64) y Aventureros
+// (18-24).
+// ---------------------------------------------------------------------------
+const CASE_CORFERIAS_CONQUILLA_GWI_AUTO_20261201 = {
+  id: "corferias-conquilla-eventos-atlantico-colombia",
+  name: "Corferias Conquilla — audiencias de eventos en vivo en el Atlántico (Colombia)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-01)",
+  insightNote:
+    "2 audiencias reales de GWI de la campaña Corferias>Conquilla, ambas en el departamento del Atlántico: Conocedores (28-64 años, audience_id dbbf2adb-e91c-4720-a8f3-e8bb30fe02d6) y Aventureros (18-24 años, audience_id 79e794cd-0073-4de5-a21e-2efb38878029).",
+  funnelSteps: [
+    {
+      label:
+        "Audiencia combinada Conquilla (Conocedores 28-64 + Aventureros 18-24) sobre población digital de Colombia (universos reales de GWI: ~576K + ~197K ≈ 773K sobre 31.06M)",
+      pct: 2.5,
+    },
+  ],
+  footnotes: [
+    "2.5% = universo combinado real de las 2 audiencias (576,382 Conocedores + 196,877 Aventureros, verificado vía explore_insight_gwi) sobre la población digital de Colombia (31.06M, ya usada en MARKETS).",
+    "Demografía, motivaciones, barreras, intereses digitales y medios de cada persona son datos reales de GWI Core Colombia (Atlántico), verificados vía chat_gwi + explore_insight_gwi.",
+    "GWI solo desagregó esta audiencia por departamento (Atlántico) y por tipo de zona (89% urbana / 4.6% suburbana / 6.8% rural en Conocedores) — no por ciudad, así que la fila de geografía queda marcada como 'sin desagregación por ciudad' en vez de inventar un desglose.",
+    "El customer journey usa datos reales de GWI sobre consumo de TV internacional por franja horaria donde estaban disponibles (mañana y tarde entre semana, ambos de Conocedores — Aventureros no tuvo datos comparables por franja horaria); los bloques sin dato específico de GWI quedan señalados como tal en vez de inventar una cifra.",
+    "La cita de cada persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "conocedora-eventos-atlantico-colombia",
+      name: "Mónica Pérez",
+      archetype: "La Conocedora de la Escena Cultural",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Entre 28 y 64 años, vive en el Atlántico y define su interés en eventos en vivo como parte de su identidad (100% de esta audiencia lo declara, es el criterio que la define). Descubre artistas antes de que se vuelvan populares, disfruta tener el control de la música en reuniones sociales y valora contribuir a su comunidad — pero solo una minoría convierte ese interés en compra real de boletos.",
+      aiInsight: aiInsight(
+        "Cruza con el patrón de 'descubridora temprana, compradora tardía': el 100% de esta audiencia declara interés en eventos en vivo (es el criterio que la define en GWI), pero solo 22% compró boletos de concierto en los últimos 3-6 meses — ya actúa como curadora/tastemaker de la escena (descubre artistas antes que nadie, quiere controlar la música en eventos sociales), pero necesita un empujón concreto para pasar de fan a compradora.",
+        [
+          { label: "Es curadora, no solo consumidora", detail: "34% descubre nuevos artistas o bandas antes de que sean conocidos y 37% disfruta tener el control de la música en eventos sociales — tratarla como tastemaker (playlists de marca, preventas curadas) rinde más que un anuncio genérico de cartelera." },
+          { label: "El cuello de botella sigue siendo la conversión", detail: "100% declara interés en eventos en vivo (por definición de la audiencia), pero solo 22% compró boletos en los últimos 3-6 meses y 19% planea comprar en los próximos 3-6 — el gasto de medios rinde más removiendo fricción de compra que generando más interés." },
+          { label: "Mensajería y TV internacional conviven en su día", detail: "98% usa apps de chat/mensajería y 78% ve TV on-demand/streaming en un televisor — una campaña de boletos debería combinar WhatsApp (recordatorios, grupos) con presencia en contenido on-demand, no solo redes sociales." },
+        ]
+      ),
+      sharePct: 75,
+      demographics: {
+        genderSplit: { male: 50, female: 50 },
+        ageBands: [
+          { label: "16-24", pct: 0 },
+          { label: "25-34", pct: 34 },
+          { label: "35-44", pct: 32 },
+          { label: "45-54", pct: 21 },
+          { label: "55-64", pct: 13 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [
+          { city: "Atlántico (incl. Barranquilla) — sin desagregación por ciudad disponible en GWI para esta audiencia", pct: 100 },
+        ],
+      },
+      motivations: [
+        { label: "Ama apoyar artistas locales o ir a conciertos locales", pct: 35 },
+        { label: "Descubre nuevos artistas/bandas antes de que sean conocidos", pct: 34 },
+        { label: "Disfruta tener el control de la música en eventos sociales", pct: 37 },
+        { label: "Le importa contribuir a su comunidad", pct: 45 },
+      ],
+      barriers: [
+        { label: "Brecha entre 100% de interés declarado (criterio que define la audiencia) y solo 22% que compró boletos de concierto en los últimos 3-6 meses", pct: 22 },
+        { label: "Solo 19% planea comprar boletos de concierto en los próximos 3-6 meses", pct: 19 },
+        { label: "31% no está siempre pendiente de nuevos eventos en vivo — se activa ante anuncios puntuales, no por búsqueda activa", pct: 31 },
+      ],
+      digitalInterests: [
+        { label: "Interés en tecnología", index: 114 },
+        { label: "Usa redes sociales para ver qué es tendencia", index: 153 },
+        { label: "Publica sobre celebridades/gossip online", index: 187 },
+        { label: "Publica sobre finas artes/cultura online", index: 177 },
+      ],
+      media: [
+        { label: "Chat / mensajería (WhatsApp, etc.)", pct: 98 },
+        { label: "TV para contenido on-demand/streaming", pct: 78 },
+        { label: "Video móvil (última semana)", pct: 67 },
+        { label: "Heavy user de streaming de video", pct: 41 },
+        { label: "Buscadores para investigar marcas/productos", pct: 44 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "TV internacional / mensajería", "Canales de TV internacional, WhatsApp", "34% ve TV internacional entre semana en este bloque (43% más probable que el usuario frecuente promedio) — ventana con poca competencia para contenido patrocinado en TV.", [
+          { label: "Ve TV internacional entre semana (segmento frecuente)", pct: 34, index: 143 },
+        ]),
+        daypart("Final de la mañana", "9 a 12 m", "Casa / oficina", "TV internacional", "Canales de TV internacional", "41% ve TV internacional entre semana a media mañana (49% más probable que el usuario frecuente promedio).", [
+          { label: "Ve TV internacional entre semana (segmento frecuente)", pct: 41, index: 149 },
+        ]),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes y mensajería", "Instagram, WhatsApp", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "TV internacional / búsqueda", "Canales de TV internacional, buscadores", "40% ve TV internacional entre semana en este bloque (2% menos probable que el usuario frecuente promedio — bloque de menor competencia relativa).", [
+          { label: "Ve TV internacional entre semana (segmento frecuente)", pct: 40, index: 98 },
+        ]),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV internacional (dato de fin de semana)", "Canales de TV internacional", "55% ve TV internacional en este bloque, pero el dato de GWI es específico de fin de semana (22% más probable que el usuario frecuente promedio) — no hay dato equivalente entre semana para este bloque.", [
+          { label: "Ve TV internacional fin de semana (segmento frecuente)", pct: 55, index: 122 },
+        ]),
+        daypart("Noche", "8 a 11 pm", "Casa", "Mensajería y streaming", "WhatsApp, apps de streaming", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+    {
+      id: "aventurera-eventos-atlantico-colombia",
+      name: "Valentina Cantillo",
+      archetype: "La Aventurera Cultural Joven",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Entre 18 y 24 años, vive en el Atlántico y prefiere gastar en experiencias por encima de bienes materiales. Descubre música nueva con facilidad y rapidez, se identifica como gamer casi la mitad del tiempo, y comparte su vida cultural en redes — es un perfil joven, digital y ágil para detectar tendencias antes que el segmento adulto de la misma campaña.",
+      aiInsight: aiInsight(
+        "Cruza con la economía de experiencias de la Gen Z: 67% de esta audiencia prefiere gastar dinero en experiencias por encima del promedio, y su descubrimiento musical es más ágil que el del segmento 28-64 de la misma campaña (43% descubre artistas antes de que sean conocidos, vs. 34% en Conocedoras) — el gancho no es convencerla de que vale la pena ir, es ponerle el evento enfrente en el momento en que ya está decidiendo qué hacer con su tiempo y dinero.",
+        [
+          { label: "Gasta en experiencias, no en cosas", detail: "67% prefiere gastar dinero en experiencias por encima del promedio — el mensaje debe vender la experiencia completa (ambiente, comunidad, contenido para redes), no solo el line-up del evento." },
+          { label: "Descubre música más rápido que el segmento adulto", detail: "43% descubre artistas antes de que sean conocidos (vs. 34% en Conocedoras 28-64 de la misma campaña) — es un canal de earned media: darle adelantos/exclusivas a este segmento puede amplificar un lanzamiento antes de la etapa masiva." },
+          { label: "Es gamer y fan de música a la vez", detail: "42% se identifica como gamer y 53% usa internet para jugar — activaciones cruzadas con streamers o comunidades gaming locales pueden alcanzar a este segmento donde la pauta musical tradicional no siempre llega." },
+        ]
+      ),
+      sharePct: 25,
+      demographics: {
+        genderSplit: { male: 38, female: 62 },
+        ageBands: [
+          { label: "16-24", pct: 100 },
+          { label: "25-34", pct: 0 },
+          { label: "35-44", pct: 0 },
+          { label: "45-54", pct: 0 },
+          { label: "55-64", pct: 0 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [
+          { city: "Atlántico (incl. Barranquilla) — sin desagregación por ciudad disponible en GWI para esta audiencia", pct: 100 },
+        ],
+      },
+      motivations: [
+        { label: "Prefiere gastar dinero en experiencias", pct: 67 },
+        { label: "Encuentra fácil descubrir música nueva que le gusta", pct: 62 },
+        { label: "Descubre nuevos artistas/bandas antes de que sean conocidos", pct: 43 },
+        { label: "Usa internet para conocer gente nueva y hacer conexiones", pct: 40 },
+      ],
+      barriers: [
+        { label: "36% no está siempre buscando nuevos eventos de música en vivo", pct: 36 },
+        { label: "22% sí está siempre pendiente de nuevos eventos — el resto solo se activa ante anuncios puntuales", pct: 22 },
+      ],
+      digitalInterests: [
+        { label: "Interés en gaming", index: 158 },
+        { label: "Se identifica como gamer", index: 175 },
+        { label: "Publica sobre moda/ropa online", index: 244 },
+        { label: "Publica sobre finas artes/cultura online", index: 270 },
+      ],
+      media: [
+        { label: "Chat / mensajería", pct: 99 },
+        { label: "Usa internet para ver videos/TV/películas", pct: 70 },
+        { label: "Redes sociales a diario", pct: 74 },
+        { label: "Heavy user de streaming (Netflix, Hulu, etc.)", pct: 36 },
+        { label: "Usa 9-10 redes sociales/apps de mensajería distintas", pct: 18 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes y mensajería", "Instagram, WhatsApp", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Universidad / trabajo", "Redes y gaming", "Apps de juegos, redes sociales", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Universidad / restaurantes", "Video y redes", "YouTube, TikTok, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Transporte / casa", "Gaming y streaming", "Apps de juegos, plataformas de streaming", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Redes y video", "TikTok, YouTube, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Mensajería y redes", "WhatsApp, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// CASO GWI-AUTO — DOITE>DOITE>B2C>Chile>WANTS>Moda, procesado 2026-12-01.
+// Segmento de "deseos" (WANTS) de la arquitectura de audiencias de DOITE en
+// Chile — distinto del segmento de alta propensión ya analizado (7f087d12,
+// caso alta-propension-moda-chile).
+// ---------------------------------------------------------------------------
+const CASE_DOITE_WANTS_MODA_CHILE_GWI_AUTO_20261201 = {
+  id: "doite-aspiracionales-moda-chile",
+  name: "DOITE — aspiracionales de moda (Chile)",
+  market: "CHL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-01)",
+  insightNote:
+    "Audiencia real de GWI ('DOITE>DOITE>B2C>Chile>WANTS>Moda', audience_id 9848b554-e267-433c-be66-bdf08e2348ed), segmento de 'deseos' dentro del estudio de propensión de moda de DOITE en Chile.",
+  funnelSteps: [
+    { label: "Segmento 'WANTS' de propensión de moda DOITE (Chile)", pct: 34.2 },
+  ],
+  footnotes: [
+    "34.2% = universo real de la audiencia (5,335,552, verificado vía explore_insight_gwi) sobre la población digital de Chile (15.6M, ya usada en MARKETS).",
+    "Segmento distinto de 'DOITE>DOITE>B2C>Chile>HighPropensity>Moda' (7f087d12, ya analizado en el caso alta-propension-moda-chile) — este es el segmento de 'deseos' (WANTS) de la misma arquitectura de audiencias de DOITE, no la audiencia de alta propensión de compra confirmada.",
+    "100% de esta audiencia reside en Chile, verificado vía chat_gwi. Demografía, motivaciones, barreras, intereses digitales y medios son datos reales de GWI Core, verificados vía chat_gwi + explore_insight_gwi.",
+    "GWI no desagregó esta audiencia por ciudad/región dentro de Chile — se deja la fila de geografía marcada como 'sin desagregación' en vez de inventar un desglose.",
+    "El customer journey usa datos reales de GWI sobre consumo de TV internacional por franja horaria donde estaban disponibles (mañana y tarde); los bloques sin dato específico, y el bloque de 6-8pm (solo disponible para fin de semana en los datos de GWI), quedan señalados como tal.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "aspiracional-moda-chile-doite",
+      name: "Camila Ovalle",
+      archetype: "La Aspiracional de Moda",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Mayoritariamente femenina (75%) y marcada por un interés muy por encima del promedio en moda, música y cine. Es leal a las marcas que le gustan, pero su decisión de compra depende más de la logística (checkout rápido, envío gratis) que del deseo de marca, que ya tiene resuelto.",
+      aiInsight: aiInsight(
+        "Cruza con la fricción de 'último metro' en e-commerce de moda: el interés en moda es altísimo (70%, 138% más probable que el promedio), pero las barreras no están en el deseo sino en la logística de compra (41% exige checkout rápido, 62% exige envío gratis) — la oportunidad de medios está en remover fricción de checkout/envío, no en generar más deseo de marca.",
+        [
+          { label: "El deseo ya existe, la fricción está en el checkout", detail: "70% interesada en moda (índice 237.8) pero 41% exige un checkout rápido y fácil y 62% exige envío gratis — cualquier campaña de conversión debe resolver estas dos fricciones antes de pedir más awareness de marca." },
+          { label: "Música y moda van de la mano", detail: "80.4% interesada en música (índice 150) — colaboraciones con artistas o playlists de marca pueden generar contenido más relevante que un lookbook tradicional." },
+          { label: "Es leal, no solo impulsiva", detail: "54% se declara leal a las marcas que le gustan — un programa de fidelización o acceso anticipado a colecciones puede rendir más que descuentos agresivos constantes." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 25, female: 75 },
+        ageBands: [
+          { label: "16-24", pct: 22 },
+          { label: "25-34", pct: 27 },
+          { label: "35-44", pct: 23 },
+          { label: "45-54", pct: 17 },
+          { label: "55-64", pct: 11 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [
+          { city: "Chile — sin desagregación por ciudad/región disponible en GWI para esta audiencia", pct: 100 },
+        ],
+      },
+      motivations: [
+        { label: "Interesada en moda", pct: 70 },
+        { label: "Interesada en música", pct: 80.4 },
+        { label: "Interesada en cine/películas", pct: 74.3 },
+        { label: "Leal a las marcas que le gustan", pct: 54 },
+      ],
+      barriers: [
+        { label: "41% exige un checkout rápido y fácil al comprar online", pct: 41 },
+        { label: "62% exige envío gratis al comprar online", pct: 62 },
+        { label: "38% se considera sensible al precio", pct: 38 },
+      ],
+      digitalInterests: [
+        { label: "Interés en tecnología", index: 142 },
+        { label: "Interés en gaming", index: 144 },
+        { label: "Heavy user de streaming de música", index: 277 },
+        { label: "Usa redes sociales para encontrar productos para comprar", index: 158 },
+      ],
+      media: [
+        { label: "Redes sociales a diario", pct: 72 },
+        { label: "TV para contenido on-demand/streaming", pct: 81 },
+        { label: "Buscadores (Google, Yahoo, último mes)", pct: 93 },
+        { label: "Chat / mensajería", pct: 98 },
+        { label: "Heavy user de streaming de video (Netflix, Hulu, etc.)", pct: 41 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "TV internacional", "Canales de TV internacional", "25% ve TV internacional entre semana en este bloque (16% menos probable que el usuario frecuente promedio).", [
+          { label: "Ve TV internacional entre semana (segmento frecuente)", pct: 25, index: 84 },
+        ]),
+        daypart("Final de la mañana", "9 a 12 m", "Casa / oficina", "TV internacional", "Canales de TV internacional", "29% ve TV internacional entre semana a media mañana (2.2% menos probable que el usuario frecuente promedio).", [
+          { label: "Ve TV internacional entre semana (segmento frecuente)", pct: 29, index: 98 },
+        ]),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes y búsqueda", "Instagram, Google", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "TV internacional / redes", "Canales de TV internacional, Instagram", "35% ve TV internacional entre semana en este bloque (21% más probable que el usuario frecuente promedio).", [
+          { label: "Ve TV internacional entre semana (segmento frecuente)", pct: 35, index: 121 },
+        ]),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV internacional (dato de fin de semana)", "Canales de TV internacional", "50% ve TV internacional en este bloque, pero el dato de GWI es específico de fin de semana (26% más probable que el usuario frecuente promedio) — no hay dato equivalente entre semana para este bloque.", [
+          { label: "Ve TV internacional fin de semana (segmento frecuente)", pct: 50, index: 126 },
+        ]),
+        daypart("Noche", "8 a 11 pm", "Casa", "Mensajería y streaming", "WhatsApp, apps de streaming de música/video", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
 const CATEGORIES = [
@@ -7413,7 +7680,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_CORFERIAS_CONQUILLA_GWI_AUTO_20261201],
   },
   {
     id: "deportes",
@@ -7439,7 +7706,7 @@ const CATEGORIES = [
       { id: "sigueMarcas", label: "Sigue marcas o creadores de moda" },
       { id: "sensibilidadPrecio", label: "Alta sensibilidad a precio / reseñas" },
     ],
-    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020],
+    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020, CASE_DOITE_WANTS_MODA_CHILE_GWI_AUTO_20261201],
   },
   {
     id: "fintech",
@@ -7599,4 +7866,7 @@ const PERSONA_RELATED_TRAITS = {
   "usuario-mastercard-colombia": ["usaAppsFin", "migraEfectivo"],
   "usuario-visa-colombia": ["abiertoCambiar", "pruebaMultiples"],
   "entusiasta-cultural-colombia-nacional": ["afinidadGenero", "turismo"],
+  "conocedora-eventos-atlantico-colombia": ["afinidadGenero", "turismo"],
+  "aventurera-eventos-atlantico-colombia": ["afinidadGenero"],
+  "aspiracional-moda-chile-doite": ["sigueMarcas", "compraOnline"],
 };

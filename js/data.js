@@ -7399,6 +7399,276 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
 };
 
 // ---------------------------------------------------------------------------
+// CASOS "gwi-auto-draft" — procesados 2026-12-02 por la rutina diaria de GWI.
+// ---------------------------------------------------------------------------
+const CASE_FINTECH_EVENTOS_VIVO_COLOMBIA_GWI_AUTO_20261202 = {
+  id: "fintech-eventos-vivo-colombia",
+  name: "Interés financiero + eventos en vivo (Colombia)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-02)",
+  insightNote:
+    "Audiencia real de GWI ('Paramo>AudienciasFintechLiveEvent>Col', audience_id 3993e2b6-ae7f-4239-baeb-d9e63ea89bb7): colombianos con interés financiero y afinidad extrema por eventos en vivo como festivales de música.",
+  funnelSteps: [
+    { label: "Interés en finanzas/economía con alta afinidad a eventos en vivo (festivales de música), Colombia", pct: 19.2 },
+  ],
+  footnotes: [
+    "19.2% = universo real de GWI (~5.97M, calculado a partir de las respuestas de edad verificadas vía explore_insight_gwi: 28.8% tiene entre 25-34 años = 1,718,030 personas, de donde se deriva un universo total ≈5.97M) sobre la población digital de Colombia (31.06M, MARKETS).",
+    "Esta audiencia tiene 100% de interés en eventos en vivo como festivales de música (257% más probable que el promedio) — la señal más fuerte del perfil, verificada vía explore_insight_gwi.",
+    "Es la versión nacional de la misma campaña Páramo que la audiencia 'FintechLiveEventBogAlrede' (ver caso 'fintech-eventos-vivo-bogota-colombia'), restringida en ese otro caso a Bogotá y alrededores — se dejan como casos independientes por representar cortes geográficos distintos.",
+    "Demografía, motivaciones financieras, apps de pago, barreras y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "GWI no devolvió desglose por ciudad para esta audiencia, solo zona urbana/suburbana/rural (90%/4.3%/6%).",
+    "GWI no devolvió datos de franja horaria (time-of-day) específicos para esta audiencia — las respuestas sobre consumo digital fueron generales, así que el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "entusiasta-fintech-eventos-vivo-colombia",
+      name: "Daniela Ortiz",
+      archetype: "La Entusiasta Financiera de Eventos en Vivo",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Colombiana conectada con un interés financiero genuino pero cuya pasión central son los eventos en vivo: conciertos y festivales de música. Usa activamente billeteras digitales como Nequi y DaviPlata, valora la seguridad financiera, pero su comportamiento de consumo gira en gran medida alrededor de la próxima experiencia en vivo que quiere vivir.",
+      aiInsight: aiInsight(
+        "Cruza con la tendencia de 'finanzas como patrocinador de experiencias': esta audiencia no es el típico perfil fintech que compara tasas o comisiones, sino alguien con interés financiero genuino (78% valora la seguridad financiera) que además tiene una afinidad extrema por los eventos en vivo (100% interesados, 257% más probable que el promedio) — el cruce sugiere que una fintech o billetera digital puede ganar relevancia patrocinando/activando en conciertos y festivales en vez de competir solo en mensajes de producto financiero.",
+        [
+          { label: "Nequi ya es el hábito instalado", detail: "83% usó Nequi en el último mes frente a 48% de DaviPlata y 40% de Billetera Móvil — cualquier fintech retadora necesita un argumento de patrocinio/experiencia (no solo de producto) para ganar atención en esta audiencia." },
+          { label: "El interés en eventos en vivo es el diferenciador real", detail: "100% de interés en eventos como festivales de música (257% más probable que el promedio) es la señal más fuerte del perfil — más fuerte que cualquier variable financiera — y sugiere que el canal de activación más rentable es la pauta y el patrocinio en el entorno de eventos, no solo medios financieros tradicionales." },
+          { label: "Seguridad financiera sin necesariamente tener músculo de ahorro", detail: "78% valora la seguridad financiera, pero 36% tiene actualmente un préstamo de corto plazo y 42% no tiene tarjeta de crédito — el mensaje debe equilibrar aspiración financiera con productos de entrada accesibles (débito, crédito simple) antes de un pitch de inversión." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 49, female: 52 },
+        ageBands: [
+          { label: "16-24", pct: 21.3 },
+          { label: "25-34", pct: 28.8 },
+          { label: "35-44", pct: 23.4 },
+          { label: "45-54", pct: 16.4 },
+          { label: "55-64", pct: 10 },
+          { label: "65+", pct: 0.1 },
+        ],
+        topCities: [{ city: "Colombia — sin desagregación por ciudad disponible en GWI (90% zona urbana, 4.3% suburbana, 6% rural)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Considera importante ser financieramente seguro", pct: 78 },
+        { label: "Interesado en economía y finanzas", pct: 57 },
+        { label: "Interesado en inversiones", pct: 43 },
+        { label: "Interesado en eventos en vivo como festivales de música", pct: 100 },
+      ],
+      barriers: [
+        { label: "Tiene actualmente un préstamo de corto plazo", pct: 36 },
+        { label: "No tiene tarjeta de crédito", pct: 42 },
+        { label: "No tiene cuenta bancaria", pct: 11 },
+      ],
+      digitalInterests: [
+        { label: "Ha usado Nequi en el último mes", pct: 83 },
+        { label: "Ha usado DaviPlata en el último mes", pct: 48 },
+        { label: "Ha usado Billetera Móvil en el último mes", pct: 40 },
+        { label: "Ha usado Apple Wallet en el último mes", pct: 7.4 },
+      ],
+      media: [
+        { label: "Usa Instagram a diario", pct: 24 },
+        { label: "Usa Facebook a diario", pct: 23 },
+        { label: "Usa TikTok a diario", pct: 18 },
+        { label: "Usa X a diario", pct: 15 },
+        { label: "Usa Pinterest a diario", pct: 14 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Apps y notificaciones", "App de Nequi/DaviPlata, redes", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / casa", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Apps de pago", "Nequi, DaviPlata", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Apps y mensajería", "App de banco/billetera, redes", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Contenido sobre eventos en vivo", "Instagram, X, búsquedas de boletos", "100% de interés en eventos en vivo — canal natural para activación de patrocinios y venta de boletos en este bloque.", [
+          { label: "Interesado en eventos en vivo como festivales de música", pct: 100, index: 357 },
+        ]),
+      ],
+    },
+  ],
+};
+
+const CASE_FINTECH_EVENTOS_VIVO_BOGOTA_GWI_AUTO_20261202 = {
+  id: "fintech-eventos-vivo-bogota-colombia",
+  name: "Interés financiero + eventos en vivo (Bogotá y alrededores)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-02)",
+  insightNote:
+    "Audiencia real de GWI ('Paramo>AudienciasFintechLiveEventBogAlrede>Col', audience_id a441e66c-dd98-405f-b935-5aed4648d6e2): el mismo perfil financiero + eventos en vivo que 'fintech-eventos-vivo-colombia', restringido a Bogotá y alrededores.",
+  funnelSteps: [
+    { label: "Interés en finanzas/economía con alta afinidad a eventos en vivo (festivales de música), Bogotá y alrededores", pct: 8.1 },
+  ],
+  footnotes: [
+    "8.1% = universo real de GWI (~2.51M, derivado de la respuesta de género verificada vía explore_insight_gwi: 54% identifica como mujer = 1,358,064 personas, de donde se deriva un universo total ≈2.51M) sobre la población digital de Colombia (31.06M, MARKETS).",
+    "Es el corte geográfico (Bogotá y alrededores) de la misma campaña Páramo que 'fintech-eventos-vivo-colombia' (versión nacional, audience_id 3993e2b6) — se dejan como casos independientes por representar cortes distintos del mismo embudo.",
+    "Demografía, motivaciones financieras, apps de pago, barreras y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "GWI no devolvió desglose por ciudad para esta audiencia, solo zona urbana/suburbana/rural (93%/2.9%/4.5%).",
+    "Para el customer journey, GWI sí devolvió datos reales de franja horaria para esta audiencia, aunque sobre una pregunta específica (consumo de canales de TV internacional) en vez de comportamiento digital general — se usaron esas cifras reales como proxy del momento de mayor atención, mapeadas al bloque horario más cercano; el bloque de medio día se dejó genérico por no tener un dato que coincida con esa franja.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "entusiasta-fintech-eventos-vivo-bogota",
+      name: "Juliana Rodríguez",
+      archetype: "La Hincha Fintech de la Escena Bogotana",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Versión bogotana de la misma campaña Páramo: interés financiero real combinado con una afinidad extrema por los eventos en vivo, concentrada en Bogotá y alrededores. Su consumo de TV y contenido digital se concentra claramente en la tarde-noche, lo que la hace más accionable para pauta programada por horario que la versión nacional del mismo perfil.",
+      aiInsight: aiInsight(
+        "Cruza con la tendencia de 'ventanas de atención accionables': a diferencia de la versión nacional del mismo perfil, esta audiencia bogotana sí mostró un patrón horario real y verificable (pico de consumo de TV internacional entre 5 y 7pm, 51%, y entre 10pm y medianoche, 40%) — una pauta concentrada en esas franjas probablemente rinde más que una distribución pareja durante el día.",
+        [
+          { label: "La ventana de atención se concentra en la tarde-noche", detail: "El consumo de TV internacional de esta audiencia alcanza su pico entre 5 y 7pm (51%) y se mantiene alto entre 10pm y medianoche (40%) — la pauta debería concentrarse en ese bloque en vez de dispersarse parejo durante el día." },
+          { label: "Perfil financiero similar al nacional, pero más concentrado geográficamente", detail: "El universo de esta audiencia (~2.5M) es apenas 8.1% de la población digital de Colombia frente al 19.2% de la versión nacional de la misma campaña — es un corte más accionable para activaciones locales en Bogotá y alrededores." },
+          { label: "Doble hábito de billetera digital", detail: "84% usó Nequi y 58% usó DaviPlata en el último mes — conviven ambas apps en el mismo usuario, por lo que el mensaje no debería asumir exclusividad de marca sino competir por el 'top of wallet' en momentos específicos." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 46, female: 54 },
+        ageBands: [
+          { label: "16-24", pct: 19 },
+          { label: "25-34", pct: 29 },
+          { label: "35-44", pct: 25 },
+          { label: "45-54", pct: 18 },
+          { label: "55-64", pct: 9.8 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Bogotá y alrededores — sin desagregación por ciudad disponible en GWI (93% zona urbana, 2.9% suburbana, 4.5% rural)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Considera importante ser financieramente seguro", pct: 78 },
+        { label: "Interesado en economía y finanzas", pct: 55 },
+        { label: "Interesado en inversiones", pct: 41 },
+        { label: "Interesado en eventos en vivo como festivales de música", pct: 100 },
+      ],
+      barriers: [
+        { label: "No tiene tarjeta de crédito", pct: 37.7 },
+        { label: "Tiene actualmente un préstamo de corto plazo", pct: 37.4 },
+        { label: "No tiene cuenta bancaria", pct: 8.4 },
+      ],
+      digitalInterests: [
+        { label: "Ha usado Nequi en el último mes", pct: 84 },
+        { label: "Ha usado DaviPlata en el último mes", pct: 58 },
+        { label: "Ha usado Apple Wallet en el último mes", pct: 7.4 },
+      ],
+      media: [
+        { label: "Usa Instagram a diario", pct: 24 },
+        { label: "Usa Facebook a diario", pct: 23 },
+        { label: "Usa TikTok a diario", pct: 17 },
+        { label: "Usa Pinterest a diario", pct: 15 },
+        { label: "Usa X a diario", pct: 15 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "TV internacional / apps", "TV paga, apps de billetera", "23% de la audiencia ve canales de TV internacional en este bloque entre semana.", [
+          { label: "Ve canales de TV internacional entre semana", pct: 23, index: 96 },
+        ]),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / casa", "TV internacional / redes", "Instagram, Facebook", "26% ve canales de TV internacional a media mañana.", [
+          { label: "Ve canales de TV internacional a media mañana (9am-mediodía)", pct: 26, index: 91 },
+        ]),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Apps de pago", "Nequi, DaviPlata", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "TV internacional / redes", "Instagram, TikTok", "48% ve canales de TV internacional a media tarde — el consumo empieza a repuntar hacia el bloque de mayor atención del día.", [
+          { label: "Ve canales de TV internacional a media tarde (2pm-5pm)", pct: 48, index: 103 },
+        ]),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV internacional / mensajería", "TV paga, WhatsApp", "51% ve canales de TV internacional al final de la tarde — el pico de consumo del día.", [
+          { label: "Ve canales de TV internacional al final de la tarde (5pm-7pm)", pct: 51, index: 107 },
+        ]),
+        daypart("Noche", "8 a 11 pm", "Casa", "TV / contenido de eventos en vivo", "TV paga, Instagram, X", "40% prefiere ver televisión entre las 10pm y la medianoche — segundo pico de atención del día, útil para activación directa.", [
+          { label: "Prefiere ver televisión entre las 10 pm y la medianoche", pct: 40, index: 104 },
+        ]),
+      ],
+    },
+  ],
+};
+
+const CASE_DOITE_WANTS_MODA_CHILE_GWI_AUTO_20261202 = {
+  id: "doite-wants-moda-chile",
+  name: "DOITE — intención de compra de moda (Chile, segmento Wants)",
+  market: "CHL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-02)",
+  insightNote:
+    "Audiencia real de GWI ('DOITE>DOITE>B2C>Chile>WANTS>Moda', audience_id 9848b554-e267-433c-be66-bdf08e2348ed): chilenas y chilenos con alta intención ('wants') de compra de moda.",
+  funnelSteps: [
+    { label: "Interés en moda con intención de compra (segmento 'Wants'), Chile", pct: 34.2 },
+  ],
+  footnotes: [
+    "34.2% = universo real de GWI (~5.33M, derivado de la respuesta de género verificada vía explore_insight_gwi: 75.1% identifica como mujer = 4,008,926 personas, de donde se deriva un universo total ≈5.33M) sobre la población digital de Chile (15.6M, MARKETS).",
+    "Es un corte distinto (segmento 'Wants') del mismo cliente DOITE ya analizado en el caso 'alta-propension-moda-chile' (audience_id 7f087d12, segmento 'HighPropensity', procesado 2026-10-04) — se deja como caso independiente por tratarse de un audience_id y criterio de targeting distinto.",
+    "Demografía, motivaciones de compra de moda, barreras, intereses digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "GWI no devolvió desglose por ciudad para esta audiencia, solo zona urbana/suburbana/rural (77%/12%/11%).",
+    "GWI no devolvió datos de franja horaria (time-of-day) específicos para esta audiencia — las respuestas sobre consumo digital fueron generales, así que el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "interesada-moda-wants-doite-chile",
+      name: "Camila Espinoza",
+      archetype: "La Cazadora de Ofertas Fashion-Forward",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Chilena urbana con alto interés en moda (70%) que compra activamente tanto en plataformas internacionales (AliExpress, SHEIN) como en tiendas físicas. Espera activamente promociones antes de comprar y valora fuertemente el envío gratis, lo que la hace más sensible al mecanismo de oferta que a la marca en sí.",
+      aiInsight: aiInsight(
+        "Cruza con la tendencia de 'fast fashion global vs. marca local': esta audiencia (77% zona urbana, 75% mujeres) ya tiene el hábito de comprar en plataformas globales (45% AliExpress, 48% SHEIN) pero también espera activamente ofertas (76%) y valora el envío gratis (62%) — para una marca como DOITE, competir no es solo de producto sino de mecanismos de precio/entrega que igualen la expectativa generada por el fast-fashion internacional.",
+        [
+          { label: "La sensibilidad a la oferta es el gatillo principal", detail: "76% espera a que los productos estén en oferta — más alto que cualquier otro comportamiento medido — lo que sugiere que una estrategia de descuentos programados (no solo reactivos) puede convertir mejor que comunicación de marca pura." },
+          { label: "La competencia real es el fast-fashion asiático, no otra marca outdoor", detail: "45% visitó AliExpress y 48% usó SHEIN en el último mes (ambos con índices de 400-500% sobre el promedio) — la comparación de precio que hace esta audiencia probablemente no es contra otra marca de ropa técnica, sino contra estas plataformas." },
+          { label: "Envío gratis y pago contra entrega pesan más que el canal", detail: "62% prefiere el envío gratis y 20% prefiere pagar contra entrega donde esté disponible — son palancas de conversión más baratas de activar que publicidad adicional, y deberían probarse antes de subir presupuesto de medios." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 24.9, female: 75.1 },
+        ageBands: [
+          { label: "16-24", pct: 22 },
+          { label: "25-34", pct: 27 },
+          { label: "35-44", pct: 23 },
+          { label: "45-54", pct: 17 },
+          { label: "55-64", pct: 11 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Chile — sin desagregación por ciudad disponible en GWI (77% zona urbana, 12% suburbana, 11% rural)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Está interesada en la moda", pct: 70 },
+        { label: "Compró ropa durante el último mes", pct: 60 },
+        { label: "Compró ropa por internet durante el último mes", pct: 25 },
+      ],
+      barriers: [
+        { label: "Espera a que los productos estén en oferta antes de comprar", pct: 76 },
+        { label: "Prefiere el envío gratis al comprar online", pct: 62 },
+        { label: "Prefiere pagar contra entrega donde está disponible", pct: 20 },
+        { label: "Solo prioriza comprar el producto antes que otros gastos", pct: 18 },
+      ],
+      digitalInterests: [
+        { label: "Visitó Google Play en el último mes", pct: 68 },
+        { label: "Usó SHEIN en el último mes", pct: 48 },
+        { label: "Visitó AliExpress.com en el último mes", pct: 45 },
+        { label: "Visitó ChatGPT en el último mes", pct: 43 },
+        { label: "Usó Waze en el último mes", pct: 25 },
+      ],
+      media: [
+        { label: "Usa Facebook a diario", pct: 22 },
+        { label: "Usa Instagram a diario", pct: 18 },
+        { label: "Usa TikTok a diario", pct: 15 },
+        { label: "Usa Pinterest a diario", pct: 12 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes y apps", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / casa", "Redes sociales", "Facebook, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Compras online", "AliExpress, SHEIN", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "TikTok, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Compras online / streaming", "Google Play, apps de streaming", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Redes y compras online", "Instagram, Pinterest", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
 const CATEGORIES = [
@@ -7439,7 +7709,7 @@ const CATEGORIES = [
       { id: "sigueMarcas", label: "Sigue marcas o creadores de moda" },
       { id: "sensibilidadPrecio", label: "Alta sensibilidad a precio / reseñas" },
     ],
-    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020],
+    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020, CASE_DOITE_WANTS_MODA_CHILE_GWI_AUTO_20261202],
   },
   {
     id: "fintech",
@@ -7452,7 +7722,7 @@ const CATEGORIES = [
       { id: "abiertoCambiar", label: "Abierto a cambiar de proveedor" },
       { id: "migraEfectivo", label: "Viene de efectivo / banca tradicional" },
     ],
-    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021],
+    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021, CASE_FINTECH_EVENTOS_VIVO_COLOMBIA_GWI_AUTO_20261202, CASE_FINTECH_EVENTOS_VIVO_BOGOTA_GWI_AUTO_20261202],
   },
   {
     id: "alcohol",

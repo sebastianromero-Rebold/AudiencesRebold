@@ -4,6 +4,10 @@
 // completo), pero cubre una porción amplia y representativa de las audiencias reales
 // ya creadas por el equipo en GWI. Ver README 'Catálogo de audiencias GWI'.
 const GWI_AUDIENCE_CATALOG = [
+  // Añadidas por la automatización diaria de GWI el 2026-12-03.
+  { id: "b31e2f74-87c3-47d1-9294-721743e18f62", title: "OMODA>OMODASA>B2C>CIRCUMSTANCES>CHILE", client: "OMODA", type: "shared", datasets: ["ds-core"], description: "" },
+  { id: "59a0dcc5-1a9d-4433-999a-7a4330031edc", title: "OMODA>OMODASA>B2C>NEEDS>CHILE", client: "OMODA", type: "shared", datasets: ["ds-core"], description: "" },
+  { id: "9848b554-e267-433c-be66-bdf08e2348ed", title: "DOITE>DOITE>B2C>Chile>WANTS>Moda", client: "DOITE", type: "shared", datasets: ["ds-core"], description: "" },
   { id: "45a659e0-2bd3-4bda-a33b-f9f5554fc69b", title: "Paramo>Fabulosos>Audiencia", client: "Paramo", type: "shared", datasets: ["ds-core"], description: "" },
   { id: "81db3507-2d73-490e-b23d-a489e4de3c6a", title: "Paramo>FranzFerdinand>Audiencia", client: "Paramo", type: "shared", datasets: ["ds-core"], description: "" },
   { id: "71099cde-c3dc-4662-9dbc-f826f15d3238", title: "AmatiBox>AmatiBox>HP_B2B", client: "AmatiBox", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Mexico, are decision-makers based on auto-generated data from the Areas of Responsibility question or are responsible for purchasing, work for companies with between 10 and over 5000 employees, are interested in health foods/drinks or nutrition, and want brands to be eco-friendly." },
@@ -404,4 +408,8 @@ const CATALOG_ANALYSIS_LINKS = {
   "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a": { categoryId: "retail", caseId: "subcultura-fashion-bogota-colombia", personaId: "fashionista-subcultura-bogota-colombia", analyzedAt: "2026-10-20" },
   "ebda5c56-716e-496d-8607-821c96cb2367": { categoryId: "entretenimiento", caseId: "reggaeton-musica-latina-colombia", personaId: "fan-musica-latina-eventos-vivo-colombia", analyzedAt: "2026-10-20" },
   "328aa2ab-d268-4a1f-a76b-5b9683559806": { categoryId: "fintech", caseId: "interes-financiero-amplio-colombia", personaId: "colombiano-interes-financiero-amplio", analyzedAt: "2026-10-21" },
+  // Añadidas por la automatización diaria de GWI el 2026-12-03.
+  "b31e2f74-87c3-47d1-9294-721743e18f62": { categoryId: "automotriz", caseId: "omoda-circunstancias-necesidades-chile", personaId: "comprador-potencial-omoda-chile", analyzedAt: "2026-12-03" },
+  "59a0dcc5-1a9d-4433-999a-7a4330031edc": { categoryId: "automotriz", caseId: "omoda-circunstancias-necesidades-chile", personaId: "comprador-potencial-omoda-chile", analyzedAt: "2026-12-03" },
+  "9848b554-e267-433c-be66-bdf08e2348ed": { categoryId: "retail", caseId: "doite-deseos-moda-chile", personaId: "aspiracional-moda-doite-chile", analyzedAt: "2026-12-03" },
 };

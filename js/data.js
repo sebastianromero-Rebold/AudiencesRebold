@@ -7398,6 +7398,198 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
   ],
 };
 
+const CASE_OMODA_NECESIDADES_GWI_AUTO_20261203 = {
+  id: "omoda-circunstancias-necesidades-chile",
+  name: "OMODA Chile: de la circunstancia general a la necesidad real de compra (B2C Circumstances & Needs)",
+  market: "CHL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-03)",
+  insightNote:
+    "Combina 2 audiencias reales de GWI de la campaña OMODA Chile: 'OMODA>OMODASA>B2C>CIRCUMSTANCES>CHILE' (audience_id b31e2f74-87c3-47d1-9294-721743e18f62, segmento amplio por circunstancias) y 'OMODA>OMODASA>B2C>NEEDS>CHILE' (audience_id 59a0dcc5-1a9d-4433-999a-7a4330031edc, segmento más acotado por necesidad real de vehículo), ambas 100% residentes en Chile.",
+  funnelSteps: [
+    { label: "Universo de 'Circunstancias' (Circumstances) de OMODA sobre población digital de Chile (15.6M)", pct: 81.6 },
+    { label: "De ese universo, quienes además califican como 'Necesidad' (Needs) real de vehículo", pct: 26.0 },
+  ],
+  footnotes: [
+    "81.6% = universo real de GWI para 'Circumstances' (12,735,110, verificado vía explore_insight_gwi sobre la pregunta de edad 16+) sobre la población digital de Chile (15.6M, MARKETS).",
+    "26.0% = universo real de GWI para 'Needs' (3,311,525, verificado vía explore_insight_gwi sobre la pregunta de país de residencia) como proporción del universo de 'Circumstances' -- GWI no confirma que 'Needs' sea un subconjunto estricto de 'Circumstances' (son 2 audiencias definidas de forma independiente en la plataforma), así que este embudo es una simplificación metodológica para modelar la narrativa de circunstancia->necesidad, no una garantía matemática de anidamiento; el equipo editorial puede ajustarlo si tiene mejor información del brief original de OMODA.",
+    "Demografía (género, edad), intención e interés de compra de vehículo, intereses digitales y medios verificados 1:1 vía chat_gwi sobre la audiencia 'Needs' (la más cercana a una recomendación de medios accionable); la cifra de 7.3% de intención de compra de seguro de auto viene de la audiencia 'Circumstances' y se marca explícitamente en el texto.",
+    "Los valores de 'index' en intereses digitales se derivan de las cifras de probabilidad relativa que reporta chat_gwi (ej. '309% más propenso' -> index 409), consistente con el campo Index que devuelve explore_insight_gwi (se verificó esta equivalencia cruzando una cifra explorada en el caso DOITE de este mismo lote: 68.7% interés en moda = índice 238.9, consistente con '139% más propenso').",
+    "GWI no devolvió desagregación por ciudad ni zona urbana/rural para ninguna de las 2 audiencias.",
+    "El customer journey usa datos reales de franjas horarias de consumo de TV de canales internacionales (única franja horaria con dato específico de GWI para esta audiencia); los bloques sin dato específico quedan con lugar/medios genéricos, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo -- nunca se fabricó una cita real.",
+    "Borrador generado automáticamente -- pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "comprador-potencial-omoda-chile",
+      name: "Francisca Soto",
+      archetype: "La Pragmática del Recambio",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Chilena de entre 16 y 64 años (concentrada en 25-44), repartida casi por igual entre hombres y mujeres (53%/47%), que ya tiene una necesidad real de cambiar de vehículo: 68% planea comprar un automóvil o van en los próximos 3-6 meses. Prioriza combustión (gasolina/diésel) y marcas de valor (Chevrolet, Peugeot, Suzuki, Mazda) por sobre eléctricos o híbridos, y ya es una compradora digital intensiva (AliExpress, SHEIN, Waze).",
+      aiInsight: aiInsight(
+        "El dato más accionable es la brecha entre el universo amplio de 'Circunstancias' (81.6% de Chile, pero solo 17% planea comprar en 3-6 meses) y el universo acotado de 'Necesidad' (21.2% de Chile, con 68% planeando comprar en 3-6 meses, índice 290) -- la pauta de conversión debe concentrarse en el segmento de Necesidad, dejando Circunstancias para awareness de marca. Además, el patrón de compra sigue siendo mayoritariamente de combustión (60% gasolina + 29% diésel) frente a apenas 8.1% interesado en eléctricos (índice 37, 63% menos probable que el comprador promedio) -- OMODA debe liderar en Chile con value pricing y combustión, no con un mensaje EV-first.",
+        [
+          { label: "Brecha enorme entre interés general y necesidad real de compra", detail: "El universo de 'Circunstancias' es 4x más grande que el de 'Necesidad' (81.6% vs 21.2% de Chile), pero solo este último muestra intención real de compra en 3-6 meses (68%, índice 290, vs. apenas 17% en Circunstancias) -- es el segmento a priorizar para conversión de corto plazo." },
+          { label: "La combustión domina, el eléctrico es todavía un nicho", detail: "60% considera un vehículo a gasolina y 29% diésel, frente a solo 8.1% que considera uno eléctrico (índice 37) y 16% uno híbrido (índice 61) -- un mensaje centrado en autonomía eléctrica tiene menos resonancia en Chile hoy que uno centrado en precio y eficiencia de combustión." },
+          { label: "Ya es una shopper digital de comparación y bajo costo", detail: "43% visitó AliExpress (índice 572), 34% usó SHEIN (índice 365) y 31% usó Waze (índice 409) en el último mes -- medios de comparación de precio y apps de navegación (Waze, relevante para ubicar concesionarios) son canales naturales para esta audiencia, más que publicidad tradicional de marca." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 53, female: 47 },
+        ageBands: [
+          { label: "16-24", pct: 17 },
+          { label: "25-34", pct: 27 },
+          { label: "35-44", pct: 26 },
+          { label: "45-54", pct: 18 },
+          { label: "55-64", pct: 12 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Chile -- sin desagregación por ciudad disponible en GWI para esta audiencia", pct: 100 }],
+      },
+      motivations: [
+        { label: "Planea comprar un automóvil o van en los próximos 3-6 meses", pct: 68 },
+        { label: "Preferiría un SUV como tipo de vehículo", pct: 32 },
+        { label: "Está interesada en tecnología", pct: 63 },
+        { label: "Considera un vehículo a gasolina", pct: 60 },
+      ],
+      barriers: [
+        { label: "Solo considera un vehículo eléctrico (63% menos probable que el comprador promedio)", pct: 8.1 },
+        { label: "Considera un híbrido, aun 39% menos probable que el comprador promedio", pct: 16 },
+        { label: "Planea comprar un seguro de auto en 3-6 meses (dato del universo más amplio de Circunstancias)", pct: 7.3 },
+      ],
+      digitalInterests: [
+        { label: "Visitó AliExpress en el último mes", index: 572 },
+        { label: "Usó SHEIN en el último mes", index: 365 },
+        { label: "Usó Waze en el último mes", index: 409 },
+        { label: "Usuaria intensiva de streaming (Netflix, Hulu, etc.)", index: 215 },
+      ],
+      media: [
+        { label: "Navega en redes sociales todos o casi todos los días", pct: 64 },
+        { label: "Usuaria intensiva de canales de TV abierta", pct: 28 },
+        { label: "Usuaria intensiva de radio", pct: 30 },
+        { label: "Suscriptora de NBA League Pass que lo ve semanalmente", pct: 41 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes y apps", "Redes sociales, Waze", "Sin dato específico de franja horaria de GWI para este bloque.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo / casa", "TV internacional (fin de semana)", "Canales de TV internacional", "37% ve canales de TV internacional en la mañana tardía los fines de semana.", [
+          { label: "Ve TV internacional 9am-12m (fin de semana)", pct: 37, index: 111 },
+        ]),
+        daypart("Medio día", "12 m a 3 pm", "Casa / almuerzo", "TV internacional", "Canales de TV internacional", "51% ve TV internacional en el horario de almuerzo.", [
+          { label: "Ve TV internacional 12m-2pm", pct: 51, index: 115 },
+        ]),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / casa", "TV internacional", "Canales de TV internacional", "57% ve TV internacional a media tarde.", [
+          { label: "Ve TV internacional 2-5pm", pct: 57, index: 124 },
+        ]),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV internacional", "Canales de TV internacional", "53% más propensa a ver TV internacional a última hora de la tarde (5-7pm).", [
+          { label: "Ve TV internacional 5-7pm", pct: 53, index: 133 },
+        ]),
+        daypart("Noche", "8 a 11 pm", "Casa", "TV internacional y streaming", "Canales de TV internacional, Netflix/Hulu", "65% ve TV internacional entre las 10pm y la medianoche.", [
+          { label: "Ve TV internacional 10pm-medianoche", pct: 65, index: 150 },
+        ]),
+      ],
+    },
+  ],
+};
+
+const CASE_DOITE_DESEOS_MODA_GWI_AUTO_20261203 = {
+  id: "doite-deseos-moda-chile",
+  name: "DOITE Chile: deseo de moda más allá de lo outdoor (B2C Wants)",
+  market: "CHL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-03)",
+  insightNote:
+    "Audiencia real de GWI 'DOITE>DOITE>B2C>Chile>WANTS>Moda' (audience_id 9848b554-e267-433c-be66-bdf08e2348ed), 100% residentes en Chile -- segmento de 'deseo' (Wants) de la campaña DOITE, previo en el embudo al segmento de alta propensión ya analizado en el caso 'alta-propension-moda-chile'.",
+  funnelSteps: [
+    { label: "Universo real de la audiencia 'Wants' de DOITE sobre población digital de Chile (15.6M)", pct: 34.2 },
+  ],
+  footnotes: [
+    "34.2% = universo real de GWI (5,335,238, verificado vía explore_insight_gwi sobre la pregunta de edad 16+) sobre la población digital de Chile (15.6M, MARKETS).",
+    "Esta audiencia ('Wants') es un segmento más amplio y menos calificado que el ya procesado 'DOITE>DOITE>B2C>Chile>HighPropensity>Moda' (caso 'alta-propension-moda-chile') -- se deja como caso independiente, no se fusiona, para que el equipo editorial decida si los usa como 2 momentos distintos de un mismo embudo de campaña.",
+    "Demografía (género, edad), interés en moda/belleza, barreras de conversión a compra online, intereses digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "GWI solo devolvió 11% de la audiencia en zona rural, sin desagregación adicional por ciudad o región.",
+    "Los valores de 'index' en intereses digitales se derivan de las cifras de probabilidad relativa reportadas por chat_gwi (ej. '50% más propenso' -> index 150), verificado directamente vía explore_insight_gwi para el interés en moda (68.7%, índice 238.9, consistente con '139% más propenso' reportado por chat_gwi).",
+    "El customer journey usa datos reales de franjas horarias de consumo de TV de canales internacionales (única franja horaria con dato específico de GWI para esta audiencia); los bloques sin dato específico quedan con lugar/medios genéricos, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo -- nunca se fabricó una cita real.",
+    "Borrador generado automáticamente -- pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "aspiracional-moda-doite-chile",
+      name: "Javiera Muñoz",
+      archetype: "La Aspiracional Digital",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Chilena mayoritariamente mujer (75% mujer / 26% hombre), de entre 16 y 64 años (concentrada en 25-34), con un interés en moda muy por encima del promedio (68.7%, índice 238.9) que convive con interés en belleza/cosmética (76%) y cuidado de la piel (65%). Su conversión a compra online de moda es todavía moderada (23.1% compró ropa online en el último mes) y ya es usuaria intensiva de SHEIN, señal de que el fast-fashion genérico compite por su presupuesto.",
+      aiInsight: aiInsight(
+        "El patrón más claro es la brecha entre interés declarado en moda (68.7%, índice 238.9 -- altísimo frente al promedio) y conversión real a compra online reciente (23.1%, índice 128.7) -- hay una oportunidad grande de cerrar ese ciclo con retargeting u ofertas, no de generar más interés (que ya es alto). Al mismo tiempo, el uso intensivo de SHEIN (47.4%, índice 150.4) muestra que el fast-fashion genérico ya es el competidor de facto por el gasto en moda de esta audiencia, así que una marca de este perfil debe diferenciarse por función/calidad en vez de competir en precio puro.",
+        [
+          { label: "Alto interés en moda, conversión online todavía moderada", detail: "68.7% declara interés en moda (índice 238.9) pero solo 23.1% compró ropa online en el último mes (índice 128.7) -- la oportunidad está en convertir ese interés latente, no en seguir generando más awareness de moda." },
+          { label: "SHEIN como competidor de facto por el presupuesto de moda", detail: "47.4% usó SHEIN en el último mes (índice 150.4), frente a apenas 8.1% y 7.4% que compraron calzado o sneakers online -- la marca compite menos por precio y más por posicionarse como alternativa de calidad frente al fast-fashion genérico." },
+          { label: "Decisión repartida entre tienda física y online, no un canal dominante", detail: "44% prefiere comprar en tienda física y 56% prefiere online (diferencias de apenas 5-6 puntos frente al promedio) -- una estrategia omnicanal (probar en tienda, comprar donde sea más cómodo) rinde más que apostar todo a un solo canal." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 26, female: 75 },
+        ageBands: [
+          { label: "16-24", pct: 23 },
+          { label: "25-34", pct: 27 },
+          { label: "35-44", pct: 22 },
+          { label: "45-54", pct: 17 },
+          { label: "55-64", pct: 11 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Chile (11% vive en zona rural) -- sin desagregación adicional por ciudad disponible en GWI", pct: 100 }],
+      },
+      motivations: [
+        { label: "Declara tener interés en la moda", pct: 68.7 },
+        { label: "Interesada en belleza y cosmética", pct: 76 },
+        { label: "Interesada en el cuidado de la piel", pct: 65 },
+        { label: "Prefiere comprar online", pct: 56 },
+      ],
+      barriers: [
+        { label: "Compró ropa online en el último mes (conversión moderada pese al alto interés)", pct: 23.1 },
+        { label: "Compró calzado online en el último mes", pct: 8.1 },
+        { label: "Compró zapatillas deportivas online en el último mes", pct: 7.4 },
+        { label: "Prefiere comprar en tienda física antes que online", pct: 44 },
+      ],
+      digitalInterests: [
+        { label: "Usó SHEIN en el último mes", index: 150 },
+        { label: "Visitó ChatGPT en el último mes", index: 123 },
+        { label: "Usa TikTok más de una vez al día", index: 123 },
+        { label: "Usa redes sociales para ver qué es tendencia", index: 165 },
+      ],
+      media: [
+        { label: "Usa un televisor para contenido bajo demanda o streaming", pct: 82 },
+        { label: "Navega en redes sociales a diario o casi a diario", pct: 70 },
+        { label: "Usa internet para mantenerse al día con noticias", pct: 65 },
+        { label: "Disfruta escuchar podcasts", pct: 30 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "TV internacional", "Canales de TV internacional", "26% ve canales de TV internacional entre semana en este bloque.", [
+          { label: "Ve TV internacional 6-9am (entre semana)", pct: 26, index: 124 },
+        ]),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo / estudio", "Redes sociales", "Instagram, TikTok", "Sin dato específico de franja horaria de GWI para este bloque.", []),
+        daypart("Medio día", "12 m a 3 pm", "Casa / almuerzo", "TV internacional", "Canales de TV internacional", "52% ve TV internacional en el horario de almuerzo.", [
+          { label: "Ve TV internacional 12m-2pm", pct: 52, index: 110 },
+        ]),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / casa", "TV internacional", "Canales de TV internacional", "56% ve TV internacional a media tarde.", [
+          { label: "Ve TV internacional 2-5pm", pct: 56, index: 106 },
+        ]),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV internacional", "Canales de TV internacional", "49% más propensa a ver TV internacional a última hora de la tarde (5-7pm).", [
+          { label: "Ve TV internacional 5-7pm", pct: 49, index: 107 },
+        ]),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming y redes", "Netflix, MGM+, redes sociales", "31% ve TV de canales internacionales tarde por la noche.", [
+          { label: "Ve TV internacional tarde en la noche", pct: 31, index: 117 },
+        ]),
+      ],
+    },
+  ],
+};
+
 // ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
@@ -7439,7 +7631,7 @@ const CATEGORIES = [
       { id: "sigueMarcas", label: "Sigue marcas o creadores de moda" },
       { id: "sensibilidadPrecio", label: "Alta sensibilidad a precio / reseñas" },
     ],
-    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020],
+    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020, CASE_DOITE_DESEOS_MODA_GWI_AUTO_20261203],
   },
   {
     id: "fintech",
@@ -7478,7 +7670,7 @@ const CATEGORIES = [
       { id: "investigaOnlineAntes", label: "Investiga activamente online antes de comprar" },
       { id: "prioridadFamiliar", label: "Prioriza espacio y seguridad familiar" },
     ],
-    cases: [CASE_AUTOMOTRIZ, CASE_COLOMBIA_VEHICULO_GWI_AUTO_20260924, CASE_OMODA_CHILE_GWI_AUTO_20261019],
+    cases: [CASE_AUTOMOTRIZ, CASE_COLOMBIA_VEHICULO_GWI_AUTO_20260924, CASE_OMODA_CHILE_GWI_AUTO_20261019, CASE_OMODA_NECESIDADES_GWI_AUTO_20261203],
   },
   {
     id: "consumer-tech",

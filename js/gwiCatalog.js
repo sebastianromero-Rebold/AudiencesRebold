@@ -313,6 +313,10 @@ const GWI_AUDIENCE_CATALOG = [
   { id: "4fa856ae-c03f-4f0d-960c-2f03b492424f", title: "OMODA>OMODASA>B2C>HIGHPROPENSITY>CHILE", client: "OMODA", type: "shared", datasets: ["ds-core"], description: "" },
   { id: "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a", title: "Jagger>SubCulturas>MODA2", client: "Jagger", type: "authored", datasets: ["ds-core"], description: "" },
   { id: "ebda5c56-716e-496d-8607-821c96cb2367", title: "Paramo (co) ReggaetonGeneral", client: "Paramo", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia, have an interest in live events like music festivals, and like listening to Latin music." },
+  // Agregadas por la automatización diaria de GWI el 2026-12-05 (ver CATALOG_ANALYSIS_LINKS más abajo).
+  { id: "b5ac3735-cc6c-4733-a4d0-78b75726ea8e", title: "REBOLDCL>Fintechile>Eligefintech>Stakeholders", client: "REBOLDCL", type: "shared", datasets: ["ds-core"], description: "" },
+  { id: "2c8f9362-50c6-48f8-9a43-1d876d6a9679", title: "NasriInternational>EverydaySunday>3>FashionRetailers", client: "NasriInternational", type: "shared", datasets: ["ds-core"], description: "" },
+  { id: "b967257b-31a4-47d6-9af6-05bb7b37a534", title: "Ryobi>Ryobi>Tailgaters", client: "Ryobi", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who are both socialites and sports fans." },
 ];
 
 // Enlaza un audience_id real del catálogo con un caso/persona ya construido
@@ -404,4 +408,8 @@ const CATALOG_ANALYSIS_LINKS = {
   "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a": { categoryId: "retail", caseId: "subcultura-fashion-bogota-colombia", personaId: "fashionista-subcultura-bogota-colombia", analyzedAt: "2026-10-20" },
   "ebda5c56-716e-496d-8607-821c96cb2367": { categoryId: "entretenimiento", caseId: "reggaeton-musica-latina-colombia", personaId: "fan-musica-latina-eventos-vivo-colombia", analyzedAt: "2026-10-20" },
   "328aa2ab-d268-4a1f-a76b-5b9683559806": { categoryId: "fintech", caseId: "interes-financiero-amplio-colombia", personaId: "colombiano-interes-financiero-amplio", analyzedAt: "2026-10-21" },
+  // Añadidas por la automatización diaria de GWI el 2026-12-05.
+  "b5ac3735-cc6c-4733-a4d0-78b75726ea8e": { categoryId: "fintech", caseId: "fintechile-ejecutivos-finanzas-chile", personaId: "ejecutivo-fintechile-chile", analyzedAt: "2026-12-05" },
+  "2c8f9362-50c6-48f8-9a43-1d876d6a9679": { categoryId: "retail", caseId: "everyday-sunday-fashion-retailers-usa", personaId: "fashionista-everyday-sunday-usa", analyzedAt: "2026-12-05" },
+  "b967257b-31a4-47d6-9af6-05bb7b37a534": { categoryId: "deportes", caseId: "ryobi-tailgaters-fanaticos-deportivos-usa", personaId: "aficionado-social-tailgate-usa", analyzedAt: "2026-12-05" },
 };

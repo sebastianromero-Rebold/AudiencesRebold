@@ -7398,6 +7398,281 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
   ],
 };
 
+const CASE_FINTECHILE_STAKEHOLDERS_GWI_AUTO_20261205 = {
+  id: "fintechile-ejecutivos-finanzas-chile",
+  name: "Ejecutivos y gerentes interesados en fintech (Chile)",
+  market: "CHL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-05)",
+  insightNote:
+    "Audiencia real de GWI ('REBOLDCL>Fintechile>Eligefintech>Stakeholders', audience_id b5ac3735-cc6c-4733-a4d0-78b75726ea8e): chilenos trabajadores de tiempo completo/parcial, independientes o freelancers en roles ejecutivos, de gerencia senior o de gerencia en gobierno, banca, servicios financieros/inversión, o medios/periodismo/publicaciones.",
+  funnelSteps: [
+    { label: "Ejecutivos/gerentes de banca, gobierno, finanzas o medios interesados en fintech (Chile)", pct: 0.32 },
+  ],
+  footnotes: [
+    "0.32% = universo real de GWI (49,239 personas, sample n=21) sobre la población digital de Chile (15.6M, MARKETS) — verificado vía explore_insight_gwi.",
+    "⚠️ Muestra pequeña (n=21 para el universo base; hasta n=9 en algunas métricas de redes sociales) — tratar estas cifras como direccionales, no como estimaciones de alta confianza estadística.",
+    "GWI no devolvió datos de edad, género ni ciudad para esta audiencia específica pese a varios intentos (demografía, barreras, confianza en marcas, actitud hacia tecnología) — la demografía de esta persona usa como proxy la población general de trabajadores independientes/freelancers en Chile (misma fuente GWI Core), no datos exclusivos de esta audiencia.",
+    "GWI tampoco devolvió barreras/fricciones específicas ni desglose por franja horaria para esta audiencia — se dejan sin cifras en vez de inventarlas; el customer journey usa lugares/medios genéricos inferidos del perfil.",
+    "Intereses generales, apps usadas para trabajo y uso de redes sociales sí verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "ejecutivo-fintechile-chile",
+      name: "Francisca Soto",
+      archetype: "La Ejecutiva Fintech Ya Bancarizada",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Ejecutiva o gerente chilena en banca, gobierno, finanzas/inversión o medios. Ya usa activamente productos bancarios y de inversión, está genuinamente interesada en economía/finanzas, y se informa y comunica principalmente por email y chat — no por redes profesionales de networking.",
+      aiInsight: aiInsight(
+        "Cruza con el patrón de 'ejecutivo ya bancarizado, canal directo antes que red profesional': 57% ya usa apps de banca/inversión/seguros y 89% usa email y chat/mensajería a diario para trabajo, pero solo 23% usa el internet para networking de negocios — el reto para Fintechile no es generar acceso o awareness básico, sino diferenciación de producto comunicada por canales directos (email, chat corporativo) en vez de esperar alcance orgánico en redes profesionales.",
+        [
+          { label: "El canal de trabajo es email y chat, no las redes profesionales", detail: "89% usó email y chat/mensajería el último mes para temas de trabajo, frente a solo 23% que usó internet para networking de negocios — un mensaje B2B rinde más por outreach directo (email, WhatsApp corporativo) que esperando alcance orgánico en redes tipo LinkedIn." },
+          { label: "Ya están bancarizados, el reto es la relevancia, no el acceso", detail: "57% ya usa apps de banca, inversión o seguros (4.4% más que el trabajador promedio) — para Fintechile el ángulo debe ser diferenciación de producto/servicio frente a lo que ya usan, no educación básica sobre qué es fintech." },
+          { label: "Instagram y TikTok superan a X como canal de atención, incluso en este segmento ejecutivo", detail: "41% usa Instagram y 39% TikTok más de una vez al día, frente a solo 29% en X — contenido corto y visual puede funcionar mejor que contenido tipo hilo/thread para llegar a este público ejecutivo." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 51, female: 49 },
+        ageBands: [
+          { label: "16-24", pct: 12 },
+          { label: "25-34", pct: 22 },
+          { label: "35-44", pct: 25 },
+          { label: "45-54", pct: 21 },
+          { label: "55-64", pct: 20 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Chile — sin desagregación por ciudad disponible en GWI para esta audiencia", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesados en viajar", pct: 79 },
+        { label: "Interesados en economía y finanzas", pct: 67 },
+        { label: "Interesados en jugar algún deporte", pct: 63 },
+        { label: "Interesados en inversiones", pct: 47 },
+      ],
+      barriers: [],
+      digitalInterests: [
+        { label: "Usó email en el último mes (trabajo)", pct: 89 },
+        { label: "Usó chat o mensajería en el último mes (trabajo)", pct: 89 },
+        { label: "Usó buscadores en el último mes (trabajo)", pct: 83 },
+        { label: "Usó apps de banca, inversión o seguros en el último mes", pct: 57 },
+        { label: "Usó apps de trabajo colaborativo en el último mes", pct: 49 },
+      ],
+      media: [
+        { label: "Usa internet para informarse de noticias y eventos", pct: 65 },
+        { label: "Usa Instagram más de una vez al día", pct: 41 },
+        { label: "Usa TikTok más de una vez al día", pct: 39 },
+        { label: "Usa Facebook más de una vez al día", pct: 30 },
+        { label: "Usa internet para networking de negocios", pct: 23 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Email y mensajería", "Correo corporativo, WhatsApp", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina", "Apps de trabajo y búsqueda", "Email, Google, apps colaborativas", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Oficina", "Apps bancarias y noticias", "App de banco/inversión, portales de noticias", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa / transporte", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Mensajería y redes", "WhatsApp, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// CASO GWI — Moda / retail femenino (EE.UU., "EverydaySunday" / NasriInternational)
+// ---------------------------------------------------------------------------
+const CASE_EVERYDAYSUNDAY_FASHION_USA_GWI_AUTO_20261205 = {
+  id: "everyday-sunday-fashion-retailers-usa",
+  name: "Compradoras de moda leales a marca (Estados Unidos)",
+  market: "USA",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-05)",
+  insightNote:
+    "Audiencia real de GWI ('NasriInternational>EverydaySunday>3>FashionRetailers', audience_id 2c8f9362-50c6-48f8-9a43-1d876d6a9679): mujeres residentes en Estados Unidos, interesadas en moda y compradoras frecuentes de ropa.",
+  funnelSteps: [
+    { label: "Mujeres en EE.UU. interesadas en moda / compradoras frecuentes de ropa (audiencia real GWI)", pct: 0.72 },
+  ],
+  footnotes: [
+    "0.72% = universo real de GWI (1,793,726 personas, sample n=320) sobre la población digital de Estados Unidos (250M, MARKETS) — verificado vía explore_insight_gwi. 100% mujeres y 100% residentes en EE.UU., verificado.",
+    "GWI solo devolvió edades individuales específicas (31, 32, 33 y 34 años, que suman 62.7% de la audiencia) en vez de un desglose por rango estándar — se agrupan en la banda 25-34 y el 37.3% restante queda como 'otras edades (no desglosadas por GWI)' en vez de inventar un reparto por rango.",
+    "GWI no devolvió ciudades específicas dentro de EE.UU. para esta audiencia, solo el 100% a nivel país.",
+    "Motivaciones de moda, barreras de compra (devoluciones, envío, precio), intereses digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "El customer journey usa lugares/medios genéricos — GWI solo devolvió datos de franja horaria para un subconjunto ('espectadoras frecuentes de canales de TV internacionales'), no representativo de toda la audiencia, así que no se usó para no sobre-generalizar ni inventar cifras de actividades.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "fashionista-everyday-sunday-usa",
+      name: "Madison Carter",
+      archetype: "La Compradora Fashion-Forward Leal a sus Marcas",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Mujer estadounidense de entre 25 y 34 años, fashion-conscious y compradora frecuente de ropa, tanto en tienda como online. Es leal a las marcas que ya conoce, pero exige una experiencia de compra sin fricción — devoluciones fáciles, envío gratis y checkout rápido — y no duda en usar cupones pese a esa lealtad.",
+      aiInsight: aiInsight(
+        "Cruza con el patrón de 'lealtad real pero condicionada a la experiencia': 63% es leal a las marcas que le gustan, pero 59% exige una política de devoluciones fácil y 46% un checkout rápido y sencillo — la lealtad ya construida es frágil frente a fricciones operativas (envíos, devoluciones), no frente al precio en sí.",
+        [
+          { label: "Lealtad real, pero condicionada a una experiencia de compra sin fricción", detail: "63% es leal a sus marcas, pero 59% exige política de devoluciones fácil y 46% un checkout rápido — cualquier falla operativa (envíos, devoluciones) pesa más en esta audiencia que en el consumidor promedio." },
+          { label: "Cupones y descuentos no son señal de baja fidelidad, son hábito instalado", detail: "65% usa cupones o códigos de descuento pese a tener alta lealtad de marca (63%) — se puede ofrecer promociones sin temor a devaluar la marca, siempre que se mantenga consistencia en la propuesta." },
+          { label: "El consumo de streaming de música es un canal de atención desproporcionado", detail: "69% pagó una suscripción de streaming de música el último mes (169% más que el promedio) — pautar en Spotify/Apple Music puede ser un canal subexplotado frente a la saturación de pauta en Instagram/TikTok." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 0, female: 100 },
+        ageBands: [
+          { label: "16-24", pct: 0 },
+          { label: "25-34", pct: 62.7 },
+          { label: "35-44", pct: 0 },
+          { label: "45-54", pct: 0 },
+          { label: "55-64", pct: 0 },
+          { label: "65+", pct: 0 },
+          { label: "Otras edades (no desglosadas por GWI)", pct: 37.3 },
+        ],
+        topCities: [{ city: "Estados Unidos — sin desagregación por ciudad disponible en GWI para esta audiencia", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesada en moda", pct: 56 },
+        { label: "Compró ropa en el último mes", pct: 70 },
+        { label: "Se considera 'fashion-conscious'", pct: 40 },
+        { label: "Es leal a las marcas que le gustan", pct: 63 },
+        { label: "Quiere que las marcas sean eco-friendly", pct: 47 },
+      ],
+      barriers: [
+        { label: "Prefiere envío gratis al comprar online", pct: 69 },
+        { label: "Usa cupones o códigos de descuento", pct: 65 },
+        { label: "Prefiere una política de devoluciones fácil", pct: 59 },
+        { label: "Es sensible al precio", pct: 50 },
+      ],
+      digitalInterests: [
+        { label: "Compró ropa en el último mes", pct: 70 },
+        { label: "Compró ropa online en el último mes", pct: 37 },
+        { label: "Prefiere un checkout rápido y sencillo", pct: 46 },
+        { label: "Interesada en gaming", pct: 43 },
+        { label: "Usa redes sociales para ver qué es tendencia", pct: 50 },
+      ],
+      media: [
+        { label: "Usuaria intensiva de streaming de video (Netflix/Hulu)", pct: 56.4 },
+        { label: "Pagó suscripción de streaming de música el último mes", pct: 69 },
+        { label: "Usuaria intensiva de redes sociales (posts, historias, ads)", pct: 50.2 },
+        { label: "Usuaria intensiva de streaming de música", pct: 49.1 },
+        { label: "Usuaria intensiva de videos cortos (reels/TikTok)", pct: 47.1 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / casa", "Navegación y compras", "Sitios de moda, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Streaming de música", "Spotify, Apple Music", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Compras online", "Apps de moda/retail", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming de video", "Netflix, Hulu", "56.4% es usuaria intensiva de streaming de video — bloque natural para pauta en video on demand.", [
+          { label: "Usuaria intensiva de streaming de video (Netflix/Hulu)", pct: 56.4, index: 316 },
+        ]),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// CASO GWI — Aficionados sociales / tailgaters (EE.UU., "Ryobi Tailgaters")
+// ---------------------------------------------------------------------------
+const CASE_RYOBI_TAILGATERS_USA_GWI_AUTO_20261205 = {
+  id: "ryobi-tailgaters-fanaticos-deportivos-usa",
+  name: "Aficionados sociales al deporte / tailgaters (Estados Unidos)",
+  market: "USA",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-05)",
+  insightNote:
+    "Audiencia real de GWI ('Ryobi>Ryobi>Tailgaters', audience_id b967257b-31a4-47d6-9af6-05bb7b37a534): individuos que son tanto socialites como fanáticos del deporte, con alta propensión a ver y seguir múltiples ligas y a socializar alrededor de eventos deportivos (tailgating).",
+  funnelSteps: [
+    { label: "Socialites y fanáticos del deporte, corte Estados Unidos (audiencia real GWI 'Ryobi Tailgaters')", pct: 2.73 },
+  ],
+  footnotes: [
+    "2.73% = universo real de GWI para el corte de Estados Unidos (6,833,845 personas, sample n=211) sobre la población digital de Estados Unidos (250M, MARKETS) — verificado vía explore_insight_gwi.",
+    "Esta audiencia de Ryobi es multi-mercado: 84.5% EE.UU., 7.9% Reino Unido y 7.6% Canadá (universos menores verificados también vía explore_insight_gwi) — se deja el caso bajo mercado EE.UU. (la mayoría) y no se construyen personas separadas para las minorías de RU/Canadá.",
+    "Género (67% hombres / 33% mujeres) y edad (25-34: 29%, 35-44: 27%, 45-54: 16%) verificados vía chat_gwi/explore_insight_gwi — las bandas 16-24, 55-64 y 65+ no fueron desglosadas por GWI para esta audiencia y quedan agrupadas como 'otras edades' en vez de inventar un reparto.",
+    "Motivaciones e intereses deportivos, barreras para ver/asistir a eventos en vivo, intereses digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "GWI no devolvió un desglose claro de franja horaria (time-of-day) para esta audiencia — el customer journey usa lugares/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "aficionado-social-tailgate-usa",
+      name: "Tyler Brooks",
+      archetype: "El Aficionado Social de Tailgate",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Hombre estadounidense de entre 25 y 44 años, fanático intenso del deporte (especialmente fútbol/soccer) que vive el deporte como experiencia social — sigue 11 o más ligas/eventos y usa las redes sociales principalmente para mantenerse en contacto con amigos y familia, no solo para consumir contenido deportivo.",
+      aiInsight: aiInsight(
+        "Cruza con el patrón de 'pasión alta, fricción de acceso': 93% está interesado en ver deporte y 67% sigue 11 o más ligas/eventos, pero 43% reporta altos costos y 35% dificultad para acceder a ligas o partidos específicos — el freno real no es el interés por el deporte, es la fricción logística y de acceso a la transmisión.",
+        [
+          { label: "El freno es logístico, no de pasión", detail: "93% está interesado en ver deporte, pero 43% reporta altos costos y 35% dificultad para acceder a ligas/partidos específicos — soluciones de acceso (paquetes de streaming, combos de boletos) pueden convertir mejor que solo comunicar la marca." },
+          { label: "Son fans sociales, no solitarios", detail: "84% usa redes sociales principalmente para mantenerse en contacto con amigos y familia, y el tailgate es por definición un evento social — el mensaje de marca debe anclarse en la experiencia compartida (grupo, previa, parrilla) más que en el partido en sí." },
+          { label: "Ya gastan en equipo relacionado, hay espacio de cross-sell", detail: "13% compró ropa o equipo deportivo online el último mes (199% más que el promedio) — para una marca de herramientas como Ryobi, el ángulo de 'equipamiento para la previa' (parrillas, generadores, iluminación portátil) conecta directo con el comportamiento ya observado." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 67, female: 33 },
+        ageBands: [
+          { label: "16-24", pct: 0 },
+          { label: "25-34", pct: 29 },
+          { label: "35-44", pct: 27 },
+          { label: "45-54", pct: 16 },
+          { label: "55-64", pct: 0 },
+          { label: "65+", pct: 0 },
+          { label: "Otras edades (no desglosadas por GWI)", pct: 28 },
+        ],
+        topCities: [
+          { city: "Estados Unidos", pct: 84.5 },
+          { city: "Reino Unido", pct: 7.9 },
+          { city: "Canadá", pct: 7.6 },
+        ],
+      },
+      motivations: [
+        { label: "Interesado en ver deporte", pct: 93 },
+        { label: "Sigue fútbol/soccer", pct: 91 },
+        { label: "Sigue 11 o más ligas o eventos deportivos", pct: 67 },
+        { label: "Practica deporte por diversión/emoción", pct: 64 },
+        { label: "Interesado en jugar deporte", pct: 69 },
+      ],
+      barriers: [
+        { label: "El costo total (viaje, hospedaje, boletos) es el factor más influyente para viajar a un evento", pct: 41 },
+        { label: "Altos costos al tratar de ver deporte en vivo", pct: 43 },
+        { label: "Dificultad para acceder a ligas o partidos específicos", pct: 35 },
+        { label: "Restricciones geográficas (geoblocking) al ver deporte en vivo", pct: 22 },
+        { label: "Programación inconsistente complica ver deporte en vivo", pct: 15 },
+      ],
+      digitalInterests: [
+        { label: "Usa redes sociales para ver qué es tendencia", pct: 68 },
+        { label: "Compró o exploró productos online la última semana", pct: 77 },
+        { label: "Apps de video/streaming ocupan la mayor parte de su tiempo de pantalla", pct: 82 },
+        { label: "Los juegos ocupan la mayor parte de su tiempo de pantalla", pct: 76 },
+        { label: "Compró ropa o equipo deportivo online el último mes", pct: 13 },
+      ],
+      media: [
+        { label: "Usa Facebook más de una vez al día", pct: 55 },
+        { label: "Usa Instagram más de una vez al día", pct: 54 },
+        { label: "Usa TikTok más de una vez al día", pct: 47 },
+        { label: "Usa redes sociales principalmente para mantenerse en contacto con amigos/familia", pct: 84 },
+        { label: "Viajó a un evento deportivo importante en el último año", pct: 32 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes sociales", "Facebook, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina", "Video y redes", "YouTube, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes sociales", "Facebook, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Apps de streaming deportivo", "Apps de streaming de deportes", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa / estadio / tailgate", "Mensajería y redes", "WhatsApp/SMS, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa / estadio / tailgate", "Transmisión en vivo y redes", "TV/streaming en vivo, Facebook", "84% usa redes sociales principalmente para mantenerse en contacto con amigos/familia — bloque social por excelencia alrededor del partido.", [
+          { label: "Usa redes sociales principalmente para mantenerse en contacto con amigos/familia", pct: 84, index: 175 },
+        ]),
+      ],
+    },
+  ],
+};
+
 // ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
@@ -7426,7 +7701,7 @@ const CATEGORIES = [
       { id: "compraBoletos", label: "Compra de boletos / merchandising" },
       { id: "planFamiliar", label: "Busca plan familiar / social" },
     ],
-    cases: [CASE_DEPORTES, CASE_CHAMPIONS_GWI_AUTO_20260924, CASE_FUTBOL_AMATEUR_GWI_AUTO_20260928, CASE_FUTBOL_USA_GWI_AUTO_20260925, CASE_CHAMPIONS_BOGOTA_GWI_AUTO_20260927, CASE_RUNNING_GWI_AUTO_20260929, CASE_FUTBOL_VISA_GWI_AUTO_20261001, CASE_FORMULA1_COLOMBIA_GWI_AUTO_20261005, CASE_PHOENIX_RISING_GWI_AUTO_20261012, CASE_ESTILO_VIDA_ACTIVO_CHILE_GWI_AUTO_20261018],
+    cases: [CASE_DEPORTES, CASE_CHAMPIONS_GWI_AUTO_20260924, CASE_FUTBOL_AMATEUR_GWI_AUTO_20260928, CASE_FUTBOL_USA_GWI_AUTO_20260925, CASE_CHAMPIONS_BOGOTA_GWI_AUTO_20260927, CASE_RUNNING_GWI_AUTO_20260929, CASE_FUTBOL_VISA_GWI_AUTO_20261001, CASE_FORMULA1_COLOMBIA_GWI_AUTO_20261005, CASE_PHOENIX_RISING_GWI_AUTO_20261012, CASE_ESTILO_VIDA_ACTIVO_CHILE_GWI_AUTO_20261018, CASE_RYOBI_TAILGATERS_USA_GWI_AUTO_20261205],
   },
   {
     id: "retail",
@@ -7439,7 +7714,7 @@ const CATEGORIES = [
       { id: "sigueMarcas", label: "Sigue marcas o creadores de moda" },
       { id: "sensibilidadPrecio", label: "Alta sensibilidad a precio / reseñas" },
     ],
-    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020],
+    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020, CASE_EVERYDAYSUNDAY_FASHION_USA_GWI_AUTO_20261205],
   },
   {
     id: "fintech",
@@ -7452,7 +7727,7 @@ const CATEGORIES = [
       { id: "abiertoCambiar", label: "Abierto a cambiar de proveedor" },
       { id: "migraEfectivo", label: "Viene de efectivo / banca tradicional" },
     ],
-    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021],
+    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021, CASE_FINTECHILE_STAKEHOLDERS_GWI_AUTO_20261205],
   },
   {
     id: "alcohol",

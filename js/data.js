@@ -7399,6 +7399,276 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
 };
 
 // ---------------------------------------------------------------------------
+// CASO — AUTOMOTRIZ (borrador automático GWI, 2026-12-06)
+// ---------------------------------------------------------------------------
+const CASE_OMODA_CIRCUNSTANCIAS_CHILE_GWI_AUTO_20261206 = {
+  id: "omoda-circunstancias-chile",
+  name: "Segmento circunstancial de interés automotriz — OMODA (Chile)",
+  market: "CHL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-06)",
+  insightNote:
+    "Audiencia real de GWI ('OMODA>OMODASA>B2C>CIRCUMSTANCES>CHILE', audience_id b31e2f74-87c3-47d1-9294-721743e18f62): segmento de circunstancias de vida (no de alta propensión) del mismo cliente OMODA ya presente en el dataset (ver 'omoda-alta-propension-chile').",
+  funnelSteps: [
+    { label: "Segmento circunstancial OMODA, sin filtro de alta propensión (Chile)", pct: 80.9 },
+  ],
+  footnotes: [
+    "80.9% = universo real de GWI (~12.62M, suma de los universos de la pregunta de género: 6,317,039 mujeres + 6,306,845 hombres) sobre la población digital de Chile (15.6M, MARKETS) — verificado vía explore_insight_gwi.",
+    "Esta audiencia ('CIRCUMSTANCES') es un segmento mucho más amplio que la ya procesada 'OMODA>OMODASA>B2C>HIGHPROPENSITY>CHILE' (caso 'omoda-alta-propension-chile', procesada 2026-10-19) — agrupa circunstancias de vida generales en vez de alta propensión de compra. Se deja como caso independiente para que el equipo editorial decida si fusionarlas o las mantiene como pasos distintos de un mismo embudo.",
+    "Demografía (género, edad), interés en compra de vehículo (tipo de combustible, marca), barreras (sensibilidad a precio, intención de compra) e intereses/medios digitales verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "GWI no devolvió desglose por ciudad para esta audiencia, solo perfil nacional.",
+    "GWI no devolvió datos de franja horaria (time-of-day) generalizables para esta audiencia (solo datos de un subgrupo acotado de espectadores frecuentes de canales internacionales) — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "comprador-circunstancial-omoda-chile",
+      name: "Francisca Muñoz",
+      archetype: "La Compradora Pragmática en Transición",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Chilena de perfil amplio y transversal en edad (fuerte presencia Gen X y millennial), repartida por igual entre hombres y mujeres, que está en una etapa de vida donde la compra de un vehículo está en el radar pero no es urgente. Prioriza marcas probadas (Toyota, Chevrolet) y combustión a gasolina por sobre híbridos o eléctricos, y es sensible al precio.",
+      aiInsight: aiInsight(
+        "Cruza con la cautela del comprador de autos 'en veremos': 61% todavía prefiere gasolina y solo 9,2% considera eléctrico, mientras 23% de hecho no tiene ningún plan de compra — la oportunidad para una marca retadora como OMODA no está en vender 'disrupción eléctrica' todavía, sino en ganar consideración dentro del set de marcas de confianza (Toyota 26%, Chevrolet 23%) antes de que el momento de decisión llegue.",
+        [
+          { label: "La decisión se pospone, no se cancela", detail: "22% está pensando en comprar dentro de los próximos 2 años y 24% entre 7 y 12 meses — es una audiencia en fase de consideración larga, no de urgencia, lo que favorece una estrategia de nurturing de marca sostenida en vez de solo medios de performance de corto plazo." },
+          { label: "SUV y gasolina siguen siendo el terreno a disputar", detail: "31% prefiere un SUV como próximo vehículo y 61% todavía considera gasolina frente a 16% híbrido y 9,2% eléctrico — el mensaje de producto más rentable hoy es eficiencia y confiabilidad del SUV a gasolina, no la narrativa eléctrica todavía." },
+          { label: "La sensibilidad a precio es real pero no bloqueante", detail: "33% se declara sensible al precio, pero esto convive con un interés activo de compra (46% planea comprar dentro de 12 meses) — el financiamiento y las promociones de entrada pueden pesar más que el descuento directo." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 50, female: 50 },
+        ageBands: [
+          { label: "16-24", pct: 18 },
+          { label: "25-34", pct: 25 },
+          { label: "35-44", pct: 24 },
+          { label: "45-54", pct: 19 },
+          { label: "55-64", pct: 15 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Chile — sin desagregación por ciudad disponible en GWI (perfil nacional)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Considera un vehículo a gasolina como próxima opción", pct: 61 },
+        { label: "Prefiere un SUV como próximo vehículo", pct: 31 },
+        { label: "Toyota como marca preferida", pct: 26 },
+        { label: "Chevrolet como marca preferida", pct: 23 },
+        { label: "Hyundai como marca preferida", pct: 20 },
+      ],
+      barriers: [
+        { label: "Se considera sensible al precio", pct: 33 },
+        { label: "No planea comprar un automóvil o van actualmente", pct: 23 },
+        { label: "Posterga la compra a 7-12 meses", pct: 24 },
+        { label: "Posterga la compra a un horizonte de hasta 2 años", pct: 22 },
+      ],
+      digitalInterests: [
+        { label: "Usó redes sociales en el último mes", pct: 98 },
+        { label: "Usó apps de chat/mensajería en el último mes", pct: 97 },
+        { label: "Usó shopping/clasificados online en el último mes", pct: 80 },
+        { label: "Usó MercadoLibre en el último mes", pct: 69 },
+        { label: "Usó apps de banca/inversión/seguros en el último mes", pct: 52 },
+      ],
+      media: [
+        { label: "Usa Instagram más de una vez al día", pct: 47 },
+        { label: "Usa TikTok más de una vez al día", pct: 35 },
+        { label: "Usa Facebook más de una vez al día", pct: 33 },
+        { label: "Usó Netflix el último mes", pct: 69 },
+        { label: "Usó Spotify el último mes", pct: 58 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Apps y mensajería", "WhatsApp, redes sociales", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo", "Búsqueda y redes", "Google, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Trabajo / comercio", "Shopping online", "MercadoLibre, Google Play", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming y música", "Netflix, Spotify", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "TV y streaming", "Netflix, TV bajo demanda", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// CASO — FINTECH (borrador automático GWI, 2026-12-06)
+// ---------------------------------------------------------------------------
+const CASE_FINTECH_EVENTOS_BOGOTA_GWI_AUTO_20261206 = {
+  id: "fintech-vivencial-bogota-colombia",
+  name: "Interés financiero con afinidad a eventos en vivo (Bogotá y alrededores)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-06)",
+  insightNote:
+    "Audiencia real de GWI ('Paramo>AudienciasFintechLiveEventBogAlrede>Col', audience_id a441e66c-dd98-405f-b935-5aed4648d6e2): colombianos de Bogotá y alrededores con interés financiero combinado con alta afinidad a eventos en vivo.",
+  funnelSteps: [
+    { label: "Interés financiero/fintech + alta afinidad a eventos en vivo (Bogotá y Cundinamarca)", pct: 8.1 },
+  ],
+  footnotes: [
+    "8.1% = universo real de GWI (~2.51M, suma de los universos de la pregunta de género: 1,358,064 mujeres + 1,156,274 hombres) sobre la población digital de Colombia (31.06M, MARKETS) — verificado vía explore_insight_gwi.",
+    "Esta audiencia combina perfil financiero con un interés en eventos en vivo extremadamente alto (100% de interés, índice 197 vs. el promedio) — la variable diferenciadora real frente a otras audiencias de fintech en Colombia ya procesadas es justamente esa afinidad cultural/de entretenimiento, no el perfil financiero en sí.",
+    "Demografía (género, edad), interés en inversión, acceso bancario/ahorro, intereses en eventos en vivo y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "GWI no devolvió un desglose específico de 'barreras financieras' más allá de acceso bancario/ahorro (la pregunta directa de barreras no tuvo datos compatibles) — se usan como proxy las cifras de bancarización/ahorro disponibles.",
+    "GWI no devolvió datos de franja horaria (time-of-day) generalizables para esta audiencia (solo datos de un subgrupo acotado de espectadores frecuentes de canales internacionales) — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "fan-fintech-eventos-bogota-colombia",
+      name: "Daniela Rojas",
+      archetype: "La Vivencial con Billetera Digital",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Bogotana (y de municipios aledaños) con interés financiero activo —invierte y usa banca digital— que además vive intensamente la agenda de entretenimiento en vivo: conciertos, festivales, teatro. Un perfil donde el dinero no es solo ahorro, es también la llave de acceso a experiencias.",
+      aiInsight: aiInsight(
+        "Cruza el interés financiero con un consumo cultural extremo: 100% tiene interés en eventos en vivo (índice 197) y 41% está interesada en inversión (índice 130) — es una audiencia que no separa 'plata' de 'plan', y para la que un producto financiero que facilite el acceso a boletería o cuotas sin intereses para experiencias puede pesar más que una tasa competitiva.",
+        [
+          { label: "El evento en vivo es casi universal, no un nicho", detail: "100% de esta audiencia (índice 197 vs. el promedio) tiene interés en eventos en vivo como festivales de música — cualquier alianza entre una marca financiera y un boletero/promotor de eventos tiene aquí una base de audiencia prácticamente total, no un segmento de prueba." },
+          { label: "El acceso bancario ya está resuelto, la oportunidad es el uso", detail: "92% ya tiene cuenta bancaria y 74% tiene efectivo o ahorros — el reto no es bancarizar, es capturar el momento de gasto discrecional (boletos, salidas) con el producto correcto (cuotas, cashback en entretenimiento)." },
+          { label: "El trabajo colaborativo apunta a un perfil profesional activo", detail: "64% usó apps de trabajo colaborativo (Zoom, Teams, Slack) en el último mes y 44% usó Microsoft Teams — sugiere un perfil de oficina/profesional con ingresos estables, consistente con el apetito de inversión (41%)." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 46, female: 54 },
+        ageBands: [
+          { label: "16-24", pct: 19 },
+          { label: "25-34", pct: 29 },
+          { label: "35-44", pct: 25 },
+          { label: "45-54", pct: 18 },
+          { label: "55-64", pct: 9.8 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Bogotá (Capital District) y Cundinamarca", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interés en eventos en vivo (festivales de música)", pct: 100 },
+        { label: "Interesada en inversiones", pct: 41 },
+        { label: "Interés en teatro", pct: 45 },
+        { label: "Interés en baile", pct: 40 },
+        { label: "Usó sitios/apps de entradas o eventos el último mes", pct: 19 },
+      ],
+      barriers: [
+        { label: "Depende de efectivo/ahorro informal (no necesariamente banca digital)", pct: 74 },
+        { label: "No tiene ahorros ni inversión", pct: 14 },
+      ],
+      digitalInterests: [
+        { label: "Tiene cuenta bancaria", pct: 92 },
+        { label: "Usó apps de trabajo colaborativo (Zoom, Teams, Slack) el último mes", pct: 64 },
+        { label: "Usó Microsoft Teams el último mes", pct: 44 },
+        { label: "Usó Waze el último mes", pct: 42 },
+        { label: "Participó en videollamada/conferencia la última semana", pct: 47 },
+      ],
+      media: [
+        { label: "Usa Instagram más de una vez al día", pct: 44 },
+        { label: "Usó Netflix el último mes", pct: 75 },
+        { label: "Usó Amazon Prime Video el último mes", pct: 34 },
+        { label: "Usa LinkedIn a diario", pct: 11 },
+        { label: "Usa X (Twitter) más de una vez al día", pct: 14 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Apps y mensajería", "WhatsApp, apps bancarias", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina", "Trabajo colaborativo", "Teams, Zoom, Slack", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes sociales", "Instagram, LinkedIn", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Oficina / transporte", "Apps de movilidad", "Waze, redes sociales", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa / evento en vivo", "Compra de entradas / streaming", "Apps de boletería, Netflix", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa / evento en vivo", "Streaming o evento en vivo", "Netflix, Amazon Prime Video, conciertos/teatro", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// CASO — RETAIL & MODA (borrador automático GWI, 2026-12-06)
+// ---------------------------------------------------------------------------
+const CASE_DOITE_MODA_NEEDS_CHILE_GWI_AUTO_20261206 = {
+  id: "doite-moda-needs-chile",
+  name: "Necesidad de moda consciente y outdoor — DOITE (Chile)",
+  market: "CHL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-06)",
+  insightNote:
+    "Audiencia real de GWI ('DOITE>DOITE>B2C>Chile>NEEDS>Moda', audience_id d82606ea-8094-4bc6-82d6-a4eaa3dc8363): segmento de 'necesidades' (NEEDS) del mismo cliente DOITE ya presente en el dataset (ver 'alta-propension-moda-chile').",
+  funnelSteps: [
+    { label: "Segmento de necesidad de moda consciente/outdoor DOITE (Chile)", pct: 1.9 },
+  ],
+  footnotes: [
+    "1.9% = universo real de GWI (~295.8K, derivado de 237,239 mujeres al 80,2% de la audiencia) sobre la población digital de Chile (15.6M, MARKETS) — verificado vía explore_insight_gwi.",
+    "Esta audiencia ('NEEDS') es un segmento mucho más acotado y con perfil demográfico distinto (80% mujer, sesgo Gen X) que la ya procesada 'DOITE>DOITE>B2C>Chile>HighPropensity>Moda' (caso 'alta-propension-moda-chile', procesada 2026-10-04) — se deja como caso independiente para que el equipo editorial decida si fusionarlas.",
+    "Demografía (género, edad), interés en moda/outdoor, sensibilidad a precio y sostenibilidad, e intereses/medios digitales verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "consciente-moda-outdoor-doite-chile",
+      name: "Javiera Soto",
+      archetype: "La Consciente de Moda y Naturaleza",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Chilena, mayoritariamente mujer y con fuerte presencia Gen X, que se declara consciente de la moda y combina ese interés con una vida activa al aire libre (acampar, senderismo). Busca ofertas y es sensible al precio, pero está dispuesta a pagar más por productos ecológicos.",
+      aiInsight: aiInsight(
+        "Cruza moda y sostenibilidad de forma casi contradictoria: 73% busca las mejores ofertas y 56% se declara sensible al precio, pero 63% prefiere pagar más por un producto ecológico — el mensaje ganador no es 'barato' ni 'premium sustentable' en abstracto, es 'la mejor oferta en el producto correcto, que además sea responsable con el ambiente'.",
+        [
+          { label: "Moda y vida outdoor no son categorías separadas para ella", detail: "96% tiene interés en moda y 78% en actividades al aire libre como acampar y senderismo — la oportunidad de producto más clara para DOITE es la ropa técnica que también es moda, no dos líneas separadas." },
+          { label: "Busca ofertas, no descuentos genéricos", detail: "73% busca activamente las mejores ofertas — una estrategia de precio dinámico o de alertas de oferta personalizadas puede convertir mejor que un descuento plano y constante." },
+          { label: "Pinterest es una señal subexplotada", detail: "19% usa Pinterest más de una vez al día, el mayor sobre-índice de todo el perfil de medios (299 vs. el promedio) — frente a Instagram (77%) y TikTok (47%) que tienen más alcance pero menos sobre-índice, Pinterest podría ser el canal de descubrimiento de producto más subutilizado hoy." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 20, female: 80 },
+        ageBands: [
+          { label: "16-24", pct: 19 },
+          { label: "25-34", pct: 23 },
+          { label: "35-44", pct: 21 },
+          { label: "45-54", pct: 19 },
+          { label: "55-64", pct: 17 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Chile — sin desagregación por ciudad disponible en GWI (perfil nacional)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Se describe como consciente de la moda", pct: 100 },
+        { label: "Tiene interés en la moda", pct: 96 },
+        { label: "Le importa mantenerse al día con tendencias/novedades", pct: 62 },
+        { label: "Interés en actividades al aire libre (camping, senderismo)", pct: 78 },
+        { label: "Interés en arte urbano o moderno", pct: 58 },
+      ],
+      barriers: [
+        { label: "Busca las mejores ofertas", pct: 73 },
+        { label: "Se considera sensible al precio", pct: 56 },
+        { label: "Prefiere pagar más por un producto ecológico", pct: 63 },
+        { label: "Más propensa a comprar si el producto/empresa es ecológico", pct: 34 },
+      ],
+      digitalInterests: [
+        { label: "Compró ropa en el último mes", pct: 79 },
+        { label: "Compró ropa por internet en el último mes", pct: 39 },
+        { label: "Usó sitios/apps de estilo de vida y moda el último mes", pct: 76 },
+        { label: "Usó SHEIN el último mes", pct: 72 },
+        { label: "Buscó/exploró productos online la última semana", pct: 85 },
+      ],
+      media: [
+        { label: "Usa Instagram más de una vez al día", pct: 77 },
+        { label: "Usa TikTok más de una vez al día", pct: 47 },
+        { label: "Usa Pinterest más de una vez al día", pct: 19 },
+        { label: "Usa internet para ver video/TV/películas", pct: 82 },
+        { label: "Es usuaria intensiva de streaming (Netflix, Hulu)", pct: 58 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa", "Redes sociales", "Instagram, Pinterest", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo / casa", "Exploración de producto", "Sitios de moda, SHEIN", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Trabajo / comercio", "Shopping online", "Apps de moda, Pinterest", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Aire libre / trabajo", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming", "Netflix, video online", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming y redes", "Netflix, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
 const CATEGORIES = [
@@ -7439,7 +7709,7 @@ const CATEGORIES = [
       { id: "sigueMarcas", label: "Sigue marcas o creadores de moda" },
       { id: "sensibilidadPrecio", label: "Alta sensibilidad a precio / reseñas" },
     ],
-    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020],
+    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020, CASE_DOITE_MODA_NEEDS_CHILE_GWI_AUTO_20261206],
   },
   {
     id: "fintech",
@@ -7452,7 +7722,7 @@ const CATEGORIES = [
       { id: "abiertoCambiar", label: "Abierto a cambiar de proveedor" },
       { id: "migraEfectivo", label: "Viene de efectivo / banca tradicional" },
     ],
-    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021],
+    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021, CASE_FINTECH_EVENTOS_BOGOTA_GWI_AUTO_20261206],
   },
   {
     id: "alcohol",
@@ -7478,7 +7748,7 @@ const CATEGORIES = [
       { id: "investigaOnlineAntes", label: "Investiga activamente online antes de comprar" },
       { id: "prioridadFamiliar", label: "Prioriza espacio y seguridad familiar" },
     ],
-    cases: [CASE_AUTOMOTRIZ, CASE_COLOMBIA_VEHICULO_GWI_AUTO_20260924, CASE_OMODA_CHILE_GWI_AUTO_20261019],
+    cases: [CASE_AUTOMOTRIZ, CASE_COLOMBIA_VEHICULO_GWI_AUTO_20260924, CASE_OMODA_CHILE_GWI_AUTO_20261019, CASE_OMODA_CIRCUNSTANCIAS_CHILE_GWI_AUTO_20261206],
   },
   {
     id: "consumer-tech",

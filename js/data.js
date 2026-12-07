@@ -7401,6 +7401,234 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
 // ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
+// ---------------------------------------------------------------------------
+// CASOS "gwi-auto-draft" — borrador diario 2026-12-07.
+// ---------------------------------------------------------------------------
+
+const CASE_GENEROS_ANTIOQUIA_GWI_AUTO_20261207 = {
+  id: "generos-antioquia-colombia",
+  name: "Entusiastas de eventos en vivo y cultura en Antioquia (Páramo>Generos>Antioquia)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-07)",
+  insightNote:
+    "Audiencia real de GWI 'Paramo>Generos>Antioquia' (audience_id e79f1a03-a6d4-4e39-9459-fbefc5d0a3a2): colombianos residentes en Antioquia, de 18 a 50 años, interesados en eventos en vivo como festivales de música o streaming de eventos — corte regional de la misma campaña 'Generos' ya analizada para Bogotá ('generos-bogota-colombia') y a nivel nacional ('generos-colombia-nacional').",
+  funnelSteps: [
+    { label: "Universo real de la audiencia 'Generos Antioquia' en GWI (≈995,064) sobre la población digital de Colombia (31.06M)", pct: 3.2 },
+  ],
+  footnotes: [
+    "3.2% ≈ universo real de la audiencia en GWI (594,053 hombres, 59.7% del total → universo total ≈995,064, verificado vía explore_insight_gwi sobre la pregunta de género) sobre la población digital de Colombia (31.06M).",
+    "Demografía (género y bandas de edad), compra de boletos de concierto, intereses digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre los insight_id reales de la audiencia.",
+    "Bandas de edad 55-64 y 65+ en 0 por definición de la audiencia (rango etario 18-50 por definición), no por falta de dato.",
+    "GWI no devolvió datos directos de 'barreras de compra' para esta audiencia — se reportan en su lugar las 2 preocupaciones de privacidad/datos que sí devolvió GWI (uso de datos personales y rastreo gubernamental), señales reales aunque no sean barreras de compra en sentido estricto.",
+    "El bloque de la tarde y fin de tarde del customer journey usa datos reales de GWI sobre horarios de consumo de TV internacional entre espectadores frecuentes de esta audiencia (62% en 2-5pm, 50% en 5-7pm); el resto de los bloques no tuvo franja horaria específica reportada por GWI y queda con lugar/medios genéricos, sin cifras de actividades inventadas.",
+    "Top ciudades: la audiencia está definida por residir en Antioquia, sin desagregación adicional por ciudad reportada por GWI.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial, sobre todo el customer journey.",
+  ],
+  personas: [
+    {
+      id: "entusiasta-cultural-antioquia-colombia",
+      name: "Mariana Restrepo",
+      archetype: "La Exploradora Cultural Paisa",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en Antioquia, tiene entre 18 y 50 años y pertenece al segmento interesado en eventos en vivo (festivales de música, streaming de eventos). Es mayoritariamente hombre (59.7%) y se concentra en el rango 25-34 (37%), seguido de 35-44 (25%). Ya compra boletos de concierto online (9.9% en los últimos 3-6 meses, índice 201) y está más atenta que el promedio a nuevos eventos de música en vivo (34%, índice 209).",
+      aiInsight: aiInsight(
+        "Cruza con un patrón de consumidor cultural 'siempre en modo descubrimiento': el índice 209 en estar atento a nuevos eventos en vivo y el índice 201 en compra de boletos de concierto online conviven con una preocupación por el uso de datos personales en línea (42%, igual al promedio de Colombia) — la comunicación puede apoyarse en retargeting y personalización, pero sin pasarse de agresiva, porque la sensibilidad a la privacidad ya está presente en 4 de cada 10 personas de esta audiencia.",
+        [
+          { label: "Compra activa de boletos online, no solo intención", detail: "9.9% ya compró boletos de concierto online en los últimos 3-6 meses (índice 201) y 22% planea comprar en los próximos 3-6 meses (índice 174) — el canal de venta digital ya está validado, no hace falta 'educar' sobre la compra online." },
+          { label: "La TV internacional sigue teniendo una ventana real en la tarde", detail: "62% de los espectadores frecuentes ve TV internacional entre 2 y 5pm, y 50% entre 5 y 7pm — un medio que suele descartarse para audiencias de eventos en vivo todavía tiene alcance real en esa franja." },
+          { label: "La privacidad de datos es una fricción latente, no solo un disclaimer legal", detail: "42% está preocupado por cómo las empresas usan sus datos personales online — en el promedio de Colombia, pero suficientemente alto para que un retargeting sin transparencia genere rechazo en vez de conversión." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 59.7, female: 40.3 },
+        ageBands: [
+          { label: "16-24", pct: 26 },
+          { label: "25-34", pct: 37 },
+          { label: "35-44", pct: 25 },
+          { label: "45-54", pct: 13 },
+          { label: "55-64", pct: 0 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Antioquia — 100% por definición de la audiencia", pct: 100 }],
+      },
+      motivations: [
+        { label: "Consideran importante aprender nuevas habilidades", pct: 75.0 },
+        { label: "Consideran importante la seguridad financiera", pct: 71.0 },
+        { label: "Prefieren comprar en comercios locales/independientes", pct: 67.0 },
+        { label: "Prefieren gastar en experiencias", pct: 65.0 },
+      ],
+      barriers: [
+        { label: "Preocupados por cómo las empresas usan sus datos personales online", pct: 42.0 },
+        { label: "Preocupados por cómo el gobierno los rastrea online", pct: 28.0 },
+      ],
+      digitalInterests: [
+        { label: "Siempre atentos a nuevos eventos de música en vivo", index: 209.2 },
+        { label: "Interesados en streaming de eventos", index: 206.4 },
+        { label: "Compraron boletos de concierto online en los últimos 3-6 meses", index: 201.1 },
+      ],
+      media: [
+        { label: "Heavy user de streaming de música", pct: 55 },
+        { label: "Usa TV para acceder a internet", pct: 47 },
+        { label: "Usa teléfono/tablet para TV on-demand/streaming", pct: 43 },
+        { label: "Le gusta escuchar radio", pct: 25 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario — contenido de descubrimiento de agenda cultural."),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo / estudio", "Internet general", "PC / laptop", "69% usa PC o laptop personal para acceder a internet (10% más que el promedio) — momento para contenido más largo (reseñas, line-ups)."),
+        daypart("Medio día", "12 m a 3 pm", "Trabajo / restaurantes", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario — 23% publicó su opinión sobre música online en el último mes."),
+        daypart("La tarde", "3 a 6 pm", "Casa / trabajo", "TV internacional", "TV", "62% de los espectadores frecuentes ve TV internacional en la franja de 2 a 5pm — ventana de refuerzo con contenido en TV + redes."),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV internacional", "TV", "50% ve TV internacional en la franja de 5 a 7pm — la franja con mejor dato verificado por GWI para esta audiencia."),
+        daypart("Noche", "8 a 11 pm", "Casa / evento", "Streaming de música", "Spotify y similares", "Sin dato específico de GWI para este bloque — 55% es heavy user de streaming de música en general."),
+      ],
+    },
+  ],
+};
+
+const CASE_CORFERIAS_CONQUILLA_ATLANTICO_GWI_AUTO_20261207 = {
+  id: "corferias-conquilla-atlantico-colombia",
+  name: "Corferias>Conquilla — asistentes a eventos en vivo en el Atlántico",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-07)",
+  insightNote:
+    "Dos audiencias reales de GWI de la campaña Corferias>Conquilla en el Atlántico, segmentadas por edad: 'Conocedores' (28-64 años, audience_id dbbf2adb-e91c-4720-a8f3-e8bb30fe02d6) y 'Aventureros' (18-24 años, audience_id 79e794cd-0073-4de5-a21e-2efb38878029), ambas interesadas en eventos en vivo como festivales de música.",
+  funnelSteps: [
+    { label: "Universo combinado de las 2 audiencias reales de GWI de la campaña Corferias>Conquilla en Atlántico (≈806,125: 612,226 Conocedores + 193,899 Aventureros) sobre la población digital de Colombia (31.06M)", pct: 2.6 },
+  ],
+  footnotes: [
+    "2.6% ≈ universo combinado real de GWI de las 2 audiencias (Conocedores: 309,523 mujeres + 302,703 hombres = 612,226; Aventureros: 118,993 mujeres + 74,906 hombres = 193,899; total ≈806,125, verificado vía explore_insight_gwi sobre la pregunta de género de cada una) sobre la población digital de Colombia (31.06M).",
+    "sharePct de cada persona calculado sobre el universo combinado de las 2 audiencias (Conocedores 76%, Aventureros 24%) — son 2 audiencias reales distintas de la misma campaña, segmentadas por edad, no un embudo único compartido.",
+    "Demografía, motivaciones, intereses digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre los insight_id reales de cada audiencia.",
+    "GWI no devolvió datos directos de 'barreras de compra' para ninguna de las 2 audiencias — se reportan en su lugar las señales de baja intención/actitud que sí devolvió GWI (intención de compra de boletos a corto plazo para Conocedores; actitudes sobre control de la música y búsqueda de eventos para Aventureros).",
+    "El customer journey de Conocedores usa datos reales de GWI sobre horarios de consumo de TV internacional entre espectadores frecuentes (58% en 2-5pm, 55% en 5-7pm); GWI no devolvió franja horaria específica para Aventureros, así que su journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "Top ciudades: ambas audiencias están definidas por residir en el departamento del Atlántico, sin desagregación adicional por ciudad reportada por GWI.",
+    "La cita de cada persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial, sobre todo el customer journey.",
+  ],
+  personas: [
+    {
+      id: "conocedor-conquilla-atlantico",
+      name: "Roberto Campo",
+      archetype: "El Conocedor Social",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en el Atlántico, tiene entre 28 y 64 años y pertenece al segmento 'Conocedores' de la campaña Corferias>Conquilla. Está equilibrado en género (50.6% mujer / 49.4% hombre) y se concentra en 25-34 (33%) y 35-44 (31%). Es social y de mente abierta (50% se describe como social/outgoing, 54% de mente abierta) y valora profundamente el tiempo en familia (83%) — asiste a ferias/eventos en grupo, no solo, y ya tiene hábitos de consumo digital pagado (streaming, apps de IA) por encima del promedio.",
+      aiInsight: aiInsight(
+        "Cruza con un perfil 'social pero familiar': 83% dice que pasar tiempo en familia es importante (15% más que el promedio), lo que sugiere que el plan de asistir a un evento en vivo se vive en grupo/familia más que como escape individual — en paralelo, su adopción tecnológica (pago de herramientas de IA, suscripciones de redes) es más alta de lo que su edad sugeriría.",
+        [
+          { label: "Va en familia o grupo, no solo", detail: "83% dice que pasar tiempo en familia es importante para ellos (15% más que el promedio) — la comunicación del evento debe hablarle al plan familiar/grupal, no solo al asistente individual." },
+          { label: "Es más digital de lo que su edad sugiere", detail: "11.2% pagó por una suscripción a una herramienta de IA el último mes (índice 187.5) y 9.3% pagó por una suscripción a redes sociales (índice 165.9) — mayor adopción tecnológica paga que el colombiano promedio de su edad." },
+          { label: "La TV sigue siendo un medio fuerte en la tarde-noche", detail: "56% usa la TV para acceder a internet (37% más que el promedio) y 70% está interesado en televisión (38% más que el promedio) — compite de cerca con redes sociales para esta audiencia." },
+        ]
+      ),
+      sharePct: 76,
+      demographics: {
+        genderSplit: { male: 49.4, female: 50.6 },
+        ageBands: [
+          { label: "16-24", pct: 0 },
+          { label: "25-34", pct: 33 },
+          { label: "35-44", pct: 31 },
+          { label: "45-54", pct: 20 },
+          { label: "55-64", pct: 15 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Atlántico — 100% por definición de la audiencia", pct: 100 }],
+      },
+      motivations: [
+        { label: "Consideran importante pasar tiempo en familia", pct: 83.0 },
+        { label: "Se describen de mente abierta", pct: 54.0 },
+        { label: "Se describen career-focused", pct: 47.0 },
+        { label: "Les gusta mantenerse al día con tendencias", pct: 30.0 },
+      ],
+      barriers: [
+        { label: "Baja intención de compra de boletos de concierto a corto plazo (solo 16% planea comprar en los próximos 3-6 meses)", pct: 16.0 },
+        { label: "Bajo nivel de búsqueda activa de nuevos eventos de música en vivo (17%, apenas 3.9% por encima del promedio)", pct: 17.0 },
+      ],
+      digitalInterests: [
+        { label: "Pagaron suscripción a revista online el último mes", index: 215.5 },
+        { label: "Pagaron suscripción a herramienta de IA el último mes", index: 187.5 },
+        { label: "Usan redes sociales para ver qué es tendencia", index: 159.0 },
+      ],
+      media: [
+        { label: "Interesados en televisión", pct: 70 },
+        { label: "Usa TV para acceder a internet", pct: 56 },
+        { label: "Heavy user de streaming de video (Netflix/Hulu)", pct: 41 },
+        { label: "Heavy user de radio", pct: 33 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa", "Internet general", "Smartphone", "Sin dato específico de GWI para este bloque horario."),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo", "Redes sociales", "Facebook, Instagram", "Sin dato específico de GWI para este bloque horario — 31% usa redes para ver qué es tendencia en general."),
+        daypart("Medio día", "12 m a 3 pm", "Trabajo / restaurantes", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque — 44% compró un producto o servicio online en general."),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / casa", "TV internacional", "TV", "58% de los espectadores frecuentes ve TV internacional en la franja de 2 a 5pm."),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV internacional", "TV", "55% de los espectadores frecuentes ve TV internacional en la franja de 5 a 7pm — la franja más fuerte verificada para esta audiencia."),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming de video", "Netflix y similares", "Sin dato específico de GWI para este bloque — 41% es heavy user de streaming de video tipo Netflix/Hulu en general."),
+      ],
+    },
+    {
+      id: "aventurero-conquilla-atlantico",
+      name: "Camila Pacheco",
+      archetype: "La Aventurera Digital",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en el Atlántico, tiene entre 18 y 24 años y pertenece al segmento 'Aventureros' de la campaña Corferias>Conquilla. Mayoritariamente mujer (61.4%), es una consumidora intensa de redes sociales (74% las usa todos o casi todos los días, 31% pasó entre 10 y 13 horas semanales en ellas) y ya paga activamente por contenido digital — streaming de música (31%), software (19%) y herramientas de IA (11%).",
+      aiInsight: aiInsight(
+        "Cruza con el perfil de un creador/consumidor digital nativo: los índices altos en publicar sobre arte/cultura (237) y gaming (189) sugieren que esta audiencia no solo consume el evento, sino que lo comparte activamente — el contenido de marca rinde más si es co-creable (formatos para compartir) que si es solo publicidad para ver.",
+        [
+          { label: "Publica sobre lo que le interesa, no solo consume", detail: "10.2% publicó sobre arte/cultura online el último mes (índice 237.3) y 8.7% sobre gaming (índice 189.4) — dale un motivo y un formato para compartir su experiencia del evento, no solo un anuncio para ver." },
+          { label: "Ya paga por contenido digital, software incluido", detail: "18.6% pagó por un paquete de software el último mes (índice 266.8, la cifra más alta de todas) y 30.5% pagó por streaming de música — una audiencia acostumbrada a pagar por acceso digital, no solo a consumir gratis." },
+          { label: "Las redes sociales ya son su medio principal de descubrimiento", detail: "49% usa redes sociales para encontrar contenido (30% más que el promedio) y 74% las usa todos o casi todos los días — el canal de descubrimiento del evento debe vivir ahí primero, no en medios tradicionales." },
+        ]
+      ),
+      sharePct: 24,
+      demographics: {
+        genderSplit: { male: 38.6, female: 61.4 },
+        ageBands: [
+          { label: "16-24", pct: 100 },
+          { label: "25-34", pct: 0 },
+          { label: "35-44", pct: 0 },
+          { label: "45-54", pct: 0 },
+          { label: "55-64", pct: 0 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Atlántico — 100% por definición de la audiencia", pct: 100 }],
+      },
+      motivations: [
+        { label: "Creen que vale la pena pagar más por comodidad/conveniencia", pct: 82.0 },
+        { label: "Consideran importante retarse a sí mismos", pct: 78.0 },
+        { label: "Consideran importante ser exitosos", pct: 77.0 },
+        { label: "Se describen ambiciosos", pct: 41.0 },
+      ],
+      barriers: [
+        { label: "23% no disfruta tener el control de la música en eventos sociales", pct: 23.0 },
+        { label: "28% no está siempre en búsqueda de nuevos eventos de música en vivo", pct: 28.0 },
+      ],
+      digitalInterests: [
+        { label: "Publicaron sobre arte/cultura online el último mes", index: 237.3 },
+        { label: "Pagaron por un paquete de software el último mes", index: 266.8 },
+        { label: "Publicaron sobre gaming online el último mes", index: 189.4 },
+      ],
+      media: [
+        { label: "Usan redes sociales todos o casi todos los días", pct: 74 },
+        { label: "Heavy user de streaming de música", pct: 60 },
+        { label: "Heavy user de streaming de video (Netflix/Hulu)", pct: 41 },
+        { label: "Light user de radio", pct: 19 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario."),
+        daypart("Final de la mañana", "9 a 12 m", "Universidad / trabajo", "Redes sociales", "Instagram, TikTok", "49% usa redes sociales para encontrar contenido en general (30% más que el promedio)."),
+        daypart("Medio día", "12 m a 3 pm", "Universidad / restaurantes", "Streaming de música", "Spotify y similares", "60% es heavy user de streaming de música en general (30% más que el promedio)."),
+        daypart("La tarde", "3 a 6 pm", "Universidad / transporte", "Redes sociales", "Instagram, TikTok", "27% usa redes para ver qué es tendencia en general (36% más que el promedio)."),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming de video", "Netflix y similares", "41% es heavy user de streaming de video tipo Netflix/Hulu en general (40% más que el promedio)."),
+        daypart("Noche", "8 a 11 pm", "Casa / salidas", "Redes sociales", "Instagram, TikTok", "74% usa redes sociales todos o casi todos los días — sin franja horaria específica reportada por GWI para la noche."),
+      ],
+    },
+  ],
+};
+
 const CATEGORIES = [
   {
     id: "entretenimiento",
@@ -7413,7 +7641,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_GENEROS_ANTIOQUIA_GWI_AUTO_20261207, CASE_CORFERIAS_CONQUILLA_ATLANTICO_GWI_AUTO_20261207],
   },
   {
     id: "deportes",

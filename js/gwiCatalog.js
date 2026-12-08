@@ -313,6 +313,10 @@ const GWI_AUDIENCE_CATALOG = [
   { id: "4fa856ae-c03f-4f0d-960c-2f03b492424f", title: "OMODA>OMODASA>B2C>HIGHPROPENSITY>CHILE", client: "OMODA", type: "shared", datasets: ["ds-core"], description: "" },
   { id: "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a", title: "Jagger>SubCulturas>MODA2", client: "Jagger", type: "authored", datasets: ["ds-core"], description: "" },
   { id: "ebda5c56-716e-496d-8607-821c96cb2367", title: "Paramo (co) ReggaetonGeneral", client: "Paramo", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia, have an interest in live events like music festivals, and like listening to Latin music." },
+  // Añadidas por la automatización diaria de GWI el 2026-12-08.
+  { id: "43ad27ae-81c9-41bc-8702-e7ac500d8461", title: "Páramo (co) LFC_ROCK", client: "", type: "authored", datasets: ["ds-core"], description: "This audience consists of individuals who live in the Capital District or Cundinamarca, are interested in music, like listening to rock music, are interested in live events such as music festivals, are creative or open-minded, and plan to purchase concert tickets in the next 3–6 months." },
+  { id: "e28e2be5-d905-4c72-932d-32094761f4a1", title: "Paramo>Ferxxxo>Bogotá", client: "Paramo", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia, like listening to Latin music, are interested in live events like music festivals, have purchased concert tickets in the last 3-6 months or purchased concert tickets online in the last 3-6 months, or are planning to purchase concert tickets in the next 3-6 months, and live in either the Capital District or Cundinamarca." },
+  { id: "8ed8b71e-84b7-4718-ba25-f7c95635939f", title: "Paramo (co) ReggaetonValle", client: "Paramo", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia, have an interest in live events like music festivals, enjoy listening to Latin music, and live in Valle del Cauca." },
 ];
 
 // Enlaza un audience_id real del catálogo con un caso/persona ya construido
@@ -404,4 +408,8 @@ const CATALOG_ANALYSIS_LINKS = {
   "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a": { categoryId: "retail", caseId: "subcultura-fashion-bogota-colombia", personaId: "fashionista-subcultura-bogota-colombia", analyzedAt: "2026-10-20" },
   "ebda5c56-716e-496d-8607-821c96cb2367": { categoryId: "entretenimiento", caseId: "reggaeton-musica-latina-colombia", personaId: "fan-musica-latina-eventos-vivo-colombia", analyzedAt: "2026-10-20" },
   "328aa2ab-d268-4a1f-a76b-5b9683559806": { categoryId: "fintech", caseId: "interes-financiero-amplio-colombia", personaId: "colombiano-interes-financiero-amplio", analyzedAt: "2026-10-21" },
+  // Añadidas por la automatización diaria de GWI el 2026-12-08.
+  "43ad27ae-81c9-41bc-8702-e7ac500d8461": { categoryId: "entretenimiento", caseId: "fans-rock-bogota-colombia", personaId: "fan-rock-bogota-colombia", analyzedAt: "2026-12-08" },
+  "e28e2be5-d905-4c72-932d-32094761f4a1": { categoryId: "entretenimiento", caseId: "fans-musica-urbana-ferxxxo-bogota-colombia", personaId: "fan-musica-urbana-ferxxxo-bogota", analyzedAt: "2026-12-08" },
+  "8ed8b71e-84b7-4718-ba25-f7c95635939f": { categoryId: "entretenimiento", caseId: "fans-musica-latina-valle-cauca-colombia", personaId: "fan-musica-latina-valle-cauca", analyzedAt: "2026-12-08" },
 };

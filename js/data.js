@@ -7308,6 +7308,254 @@ const CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020 = {
   ],
 };
 
+const CASE_FANS_ROCK_BOGOTA_GWI_AUTO_20261208 = {
+  id: "fans-rock-bogota-colombia",
+  name: "Fans de rock compradores de boletos de concierto (Bogotá/Cundinamarca)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-08)",
+  insightNote:
+    "Audiencia real de GWI ('Páramo (co) LFC_ROCK', audience_id 43ad27ae-81c9-41bc-8702-e7ac500d8461): viven en el Distrito Capital o Cundinamarca, interesados en música, disfrutan el rock, se interesan por eventos en vivo, se consideran creativos/de mente abierta y planean comprar boletos de concierto en los próximos 3-6 meses.",
+  funnelSteps: [
+    { label: "Fans de rock con intención de compra de boletos de concierto (Bogotá/Cundinamarca)", pct: 5.4 },
+  ],
+  footnotes: [
+    "5.4% = universo real de GWI (1,688,906 = suma de las 4 generaciones: Millennials 655,292 + Gen Z 526,459 + Gen X 486,131 + Baby Boomer 21,024) sobre la población digital de Colombia (31.06M, MARKETS) — verificado vía explore_insight_gwi sobre un insight de distribución generacional.",
+    "Género (49% hombre / 51% mujer), distribución generacional, intereses de entretenimiento, redes sociales y barreras financieras verificados 1:1 vía chat_gwi para esta audiencia específica.",
+    "GWI no devolvió los rangos de edad estándar (16-24, 25-34, etc.) para esta audiencia, solo distribución por generación (Gen Z / Millennials / Gen X / Baby Boomer) — se usan esas etiquetas tal cual las entregó GWI en vez de inventar un cruce a los 6 rangos estándar.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "fan-rock-bogota-colombia",
+      name: "Daniel Castañeda",
+      archetype: "El Melómano Explorador",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Bogotano o cundinamarqués conectado que vive la música como puerta a otras formas de cultura: además del rock, consume cine y teatro muy por encima del promedio, y le gusta descubrir artistas antes de que se vuelvan masivos. Un perfil de alto consumo cultural, no solo de conciertos.",
+      aiInsight: aiInsight(
+        "Cruza con un patrón de 'ómnivoro cultural': 94% tiene interés en cine (32% más que el promedio) y 60% en teatro (105% más que el promedio), junto con un comportamiento de early adopter musical (43% descubre artistas antes de que sean conocidos, 77% más propenso que el promedio) — esta audiencia no se gana solo con pauta de conciertos de rock, sino posicionándose como curador de cultura en general.",
+        [
+          { label: "El fan de rock no es un nicho aislado", detail: "94% tiene interés en cine y 60% en teatro (105% más propenso que el promedio de Bogotá/Cundinamarca) — patrocinios cruzados con festivales de cine o temporadas de teatro pueden tener más retorno que pauta exclusiva en medios 'de rock'." },
+          { label: "Es tempranero descubriendo talento nuevo", detail: "43% descubre artistas o bandas antes de que sean conocidos (77% más propenso que el promedio) y 37% apoya artistas locales o va a conciertos locales (50% más propenso) — un lineup con teloneros emergentes locales conecta mejor que uno 100% de actos ya consagrados." },
+          { label: "X sobre-indexa fuerte pese a bajo alcance absoluto", detail: "Solo 23% usa X más de una vez al día, pero son 165% más propensos a hacerlo que el promedio — un canal de nicho con sobre-representación real de esta audiencia, útil para contenido de nicho/backstage más que para alcance masivo." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 49, female: 51 },
+        ageBands: [
+          { label: "Generación Z", pct: 31.1 },
+          { label: "Millennials (Gen Y)", pct: 38.7 },
+          { label: "Generación X", pct: 28.7 },
+          { label: "Baby Boomer", pct: 1.2 },
+        ],
+        topCities: [{ city: "Bogotá D.C. / Cundinamarca", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interés en el cine", pct: 94 },
+        { label: "Interés en el teatro", pct: 60 },
+        { label: "Interés en artesanías", pct: 62 },
+        { label: "Descubre artistas o bandas antes de que sean conocidos", pct: 43 },
+        { label: "Apoya artistas locales o asiste a conciertos locales", pct: 37 },
+      ],
+      barriers: [
+        { label: "Tiene actualmente un préstamo de corto plazo", pct: 42 },
+        { label: "Tiene ahorros de bajo valor", pct: 44 },
+        { label: "Reporta ingresos familiares en el segmento más alto", pct: 22 },
+      ],
+      digitalInterests: [
+        { label: "Escucha música en streaming con frecuencia", pct: 71 },
+        { label: "Usa internet para encontrar ideas o inspiración", pct: 70 },
+        { label: "Juega videojuegos en consola", pct: 47 },
+        { label: "Compró videojuegos para computadora o consola el mes pasado", pct: 33 },
+      ],
+      media: [
+        { label: "Usa Instagram más de una vez al día", pct: 54 },
+        { label: "Usa Facebook más de una vez al día", pct: 47 },
+        { label: "Usa TikTok más de una vez al día", pct: 41 },
+        { label: "Usa X más de una vez al día", pct: 23 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Streaming de música y redes", "Apps de streaming, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / estudio", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes y video online", "TikTok, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Cine, teatro o streaming", "Salas de cine/teatro, apps de streaming", "Alto interés en cine (94%) y teatro (60%) sugiere este bloque como ventana de consumo cultural.", [
+          { label: "Interés en el cine", pct: 94, index: 132 },
+        ]),
+        daypart("Noche", "8 a 11 pm", "Casa / evento en vivo", "Redes y mensajería", "Instagram, X, WhatsApp", "23% usa X más de una vez al día (165% más que el promedio) — canal de nicho relevante en este bloque.", [
+          { label: "Usa X más de una vez al día", pct: 23, index: 265 },
+        ]),
+      ],
+    },
+  ],
+};
+
+const CASE_FANS_URBANO_FERXXXO_BOGOTA_GWI_AUTO_20261208 = {
+  id: "fans-musica-urbana-ferxxxo-bogota-colombia",
+  name: "Fans de música urbana/latina — campaña Ferxxxo (Bogotá/Cundinamarca)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-08)",
+  insightNote:
+    "Audiencia real de GWI ('Paramo>Ferxxxo>Bogotá', audience_id e28e2be5-d905-4c72-932d-32094761f4a1): colombianos que disfrutan de la música latina, se interesan por eventos en vivo, compraron o planean comprar boletos de concierto en los próximos 3-6 meses, y viven en el Distrito Capital o Cundinamarca.",
+  funnelSteps: [
+    { label: "Fans de música Latina con intención de compra de boletos (Bogotá/Cundinamarca)", pct: 3.3 },
+  ],
+  footnotes: [
+    "3.3% = universo real de GWI (1,035,524 = 605,330 mujeres + 430,194 hombres) sobre la población digital de Colombia (31.06M, MARKETS) — verificado vía explore_insight_gwi.",
+    "Género (41.5% hombre / 58.5% mujer) verificado 1:1 vía chat_gwi + explore_insight_gwi para esta audiencia específica — es el único cruce donde GWI devolvió una señal propia y distinta de la población general.",
+    "GWI no devolvió datos propios de edad, motivaciones, barreras, intereses digitales ni medios para esta audiencia específica (muestra reducida, ~1.04M de universo) pese a múltiples intentos con distintas preguntas — para estos campos se usan como proxy explícito las cifras reales de GWI Core Colombia ya verificadas para la audiencia general de eventos en vivo (caso 'eventos-en-vivo-general-colombia', audience_id 5190162e), que deben leerse como contexto de categoría y no como diferenciador exclusivo de esta audiencia.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "fan-musica-urbana-ferxxxo-bogota",
+      name: "Valentina Ríos",
+      archetype: "La Fan que Lidera el Plan",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Bogotana o cundinamarqués conectada que sigue de cerca la escena urbana/latina y organiza el plan de ir a los shows. Es un público todavía más marcadamente femenino que el promedio de audiencias de eventos en vivo en Colombia.",
+      aiInsight: aiInsight(
+        "Cruza con el sesgo de género de la categoría de eventos en vivo en Colombia: la audiencia general de eventos en vivo ya es mayoritariamente femenina (54.4%), pero esta campaña específica de música urbana/latina lo es aún más (58.5%) — una diferencia real de +4 puntos que sugiere que el mensaje creativo debería liderar con protagonistas y testimoniales femeninos, no con el genérico de categoría.",
+        [
+          { label: "Sesgo de género más marcado que el promedio de la categoría", detail: "58.5% mujeres (índice 114.6 sobre el promedio de Colombia) frente a 54.4% en la audiencia general de eventos en vivo del país — un diferencial real, no solo heredado de la categoría." },
+          { label: "Redes sociales y chat, el canal por defecto de la categoría (proxy)", detail: "GWI no devolvió medios propios de esta audiencia; usando como proxy la categoría general de eventos en vivo en Colombia, 84.3% usa TikTok para entretenimiento y 61% Instagram para compartir fotos/video — punto de partida razonable mientras se consigue data propia." },
+          { label: "La brecha interés-compra de la categoría aplica como contexto (proxy)", detail: "En la población general de eventos en vivo de Colombia, el interés declarado (33%) casi duplica la compra real de boletos (15%) — sin datos propios de esta audiencia, conviene asumir la misma fricción de checkout/disponibilidad al diseñar la campaña." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 41.5, female: 58.5 },
+        ageBands: [
+          { label: "16-24", pct: 23.8 },
+          { label: "25-34", pct: 28.0 },
+          { label: "35-44", pct: 22.5 },
+          { label: "45-54", pct: 15.9 },
+          { label: "55-64", pct: 9.8 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Bogotá D.C. / Cundinamarca", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interés declarado en eventos en vivo / festivales de música (proxy, Colombia)", pct: 33 },
+        { label: "Compró boletos de concierto en los últimos 3-6 meses (proxy, Colombia)", pct: 15 },
+        { label: "Planea comprar boletos de concierto en los próximos 3-6 meses (proxy, Colombia)", pct: 13 },
+      ],
+      barriers: [
+        { label: "Brecha entre interés declarado (33%) y compra real de boletos (15%) — proxy, Colombia", pct: 18 },
+        { label: "Solo una minoría tiene plan concreto de compra en los próximos 3-6 meses (proxy, Colombia)", pct: 13 },
+      ],
+      digitalInterests: [],
+      media: [
+        { label: "Redes sociales (uso mensual, proxy Colombia)", pct: 98.5 },
+        { label: "Chat / mensajería tipo WhatsApp (uso mensual, proxy Colombia)", pct: 97.9 },
+        { label: "TikTok para contenido de entretenimiento (proxy Colombia)", pct: 84.3 },
+        { label: "Instagram para compartir fotos/videos (proxy Colombia)", pct: 61 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes sociales", "Instagram, WhatsApp", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / estudio", "Redes y mensajería", "WhatsApp, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes y video online", "TikTok, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa / evento en vivo", "Redes y chat", "WhatsApp, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
+const CASE_FANS_LATINA_VALLE_GWI_AUTO_20261208 = {
+  id: "fans-musica-latina-valle-cauca-colombia",
+  name: "Fans de música latina / eventos en vivo (Valle del Cauca)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-08)",
+  insightNote:
+    "Audiencia real de GWI ('Paramo (co) ReggaetonValle', audience_id 8ed8b71e-84b7-4718-ba25-f7c95635939f): colombianos que residen en Valle del Cauca, se interesan por eventos en vivo como festivales de música y disfrutan de la música latina.",
+  funnelSteps: [
+    { label: "Interesados en eventos en vivo de música latina (Valle del Cauca)", pct: 2.5 },
+  ],
+  footnotes: [
+    "2.5% = universo real de GWI (761,839 = suma de las 4 generaciones: Millennials 263,715 + Gen Z 254,684 + Gen X 237,037 + Baby Boomer 6,403) sobre la población digital de Colombia (31.06M, MARKETS) — verificado vía explore_insight_gwi.",
+    "Género (42% hombre / 58% mujer), distribución generacional, intereses de música/entretenimiento, redes sociales y barreras financieras verificados 1:1 vía chat_gwi para esta audiencia específica.",
+    "GWI no devolvió los rangos de edad estándar (16-24, 25-34, etc.) para esta audiencia, solo distribución por generación (Gen Z / Millennials / Gen X / Baby Boomer) — se usan esas etiquetas tal cual las entregó GWI en vez de inventar un cruce a los 6 rangos estándar.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "fan-musica-latina-valle-cauca",
+      name: "Mariana Caicedo",
+      archetype: "La Oyente Exigente del Pacífico",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vallecaucana conectada que vive la música latina como parte de su identidad: valora la calidad de audio por encima del promedio, descubre música nueva por muchas fuentes distintas y cree que la música puede ser una fuerza de cambio social. Convive con una alta valoración de la seguridad financiera y paga tanto en efectivo como sin efectivo casi por partes iguales.",
+      aiInsight: aiInsight(
+        "Cruza una audiencia que paga por calidad (70% prefiere la mayor calidad de audio posible, 27% más que el promedio) con un consumo musical identitario (62% cree que la música puede ser una fuerza de cambio social, 18% más que el promedio) y un hábito de pago mixto casi exacto (50% efectivo / 50% sin efectivo) — la oportunidad de medios no es solo alcance, sino una propuesta de valor premium que no asuma pago 100% digital.",
+        [
+          { label: "Calidad de audio y descubrimiento musical por encima del promedio", detail: "70% prefiere la mayor calidad de audio posible (27% más que el promedio) y 49% descubre música nueva por muchas fuentes distintas (33% más propenso) — justifica invertir en una experiencia de sonido premium en vez de competir solo por precio." },
+          { label: "La radio sigue viva en el Valle, por encima de lo esperado", detail: "35% disfruta escuchar programas de radio (59% más propenso que el promedio) — inusualmente alto para una audiencia de eventos en vivo, sugiere que el medio tradicional todavía complementa bien la pauta digital en esta plaza." },
+          { label: "Mitad paga en efectivo, mitad sin efectivo", detail: "50% prefiere pagar en efectivo y 50% sin efectivo, un empate casi exacto — la venta de boletos debe ofrecer ambas opciones sin fricción, sin asumir que esta audiencia es 'digital-first' en el pago." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 42, female: 58 },
+        ageBands: [
+          { label: "Generación Z", pct: 33.4 },
+          { label: "Millennials (Gen Y)", pct: 34.6 },
+          { label: "Generación X", pct: 31.1 },
+          { label: "Baby Boomer", pct: 0.8 },
+        ],
+        topCities: [{ city: "Valle del Cauca", pct: 100 }],
+      },
+      motivations: [
+        { label: "Prefiere escuchar música con la mayor calidad de audio posible", pct: 70 },
+        { label: "Cree que la música puede ser una fuerza de cambio social", pct: 62 },
+        { label: "Siente pasión por una amplia variedad de artistas o bandas", pct: 65 },
+        { label: "Descubre música nueva a través de muchas fuentes distintas", pct: 49 },
+        { label: "Compró entradas para conciertos en los últimos 3-6 meses", pct: 26 },
+      ],
+      barriers: [
+        { label: "Se considera sensible a los precios", pct: 32 },
+        { label: "Para la mayoría, la seguridad financiera es importante (posible freno a gasto discrecional)", pct: 82 },
+        { label: "Tiene ingresos familiares bajos", pct: 28 },
+      ],
+      digitalInterests: [
+        { label: "Es usuario intensivo de servicios de streaming de música", pct: 53 },
+        { label: "Suele tener música puesta mientras realiza sus actividades diarias", pct: 76 },
+        { label: "Disfruta escuchar programas de radio", pct: 35 },
+        { label: "Disfruta escuchar música de los años 2000", pct: 46 },
+      ],
+      media: [
+        { label: "Usa redes sociales para buscar información de marcas/productos", pct: 67 },
+        { label: "Usa Instagram más de una vez al día", pct: 46 },
+        { label: "Usa TikTok más de una vez al día", pct: 45 },
+        { label: "Usa Facebook más de una vez al día", pct: 45 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Radio y streaming de música", "Radio local, apps de streaming", "35% disfruta escuchar programas de radio — canal relevante para este bloque matutino.", [
+          { label: "Disfruta escuchar programas de radio", pct: 35, index: 159 },
+        ]),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / estudio", "Streaming de música", "Apps de streaming de alta calidad", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming de música", "Apps de streaming, radio", "76% suele tener música puesta mientras realiza sus actividades diarias.", [
+          { label: "Suele tener música puesta mientras realiza sus actividades diarias", pct: 76, index: 118 },
+        ]),
+        daypart("Noche", "8 a 11 pm", "Casa / evento en vivo", "Redes y streaming", "Instagram, apps de streaming", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
 const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
   id: "interes-financiero-amplio-colombia",
   name: "Interés amplio en finanzas y pagos digitales (Colombia)",
@@ -7413,7 +7661,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_FANS_ROCK_BOGOTA_GWI_AUTO_20261208, CASE_FANS_URBANO_FERXXXO_BOGOTA_GWI_AUTO_20261208, CASE_FANS_LATINA_VALLE_GWI_AUTO_20261208],
   },
   {
     id: "deportes",
@@ -7599,4 +7847,7 @@ const PERSONA_RELATED_TRAITS = {
   "usuario-mastercard-colombia": ["usaAppsFin", "migraEfectivo"],
   "usuario-visa-colombia": ["abiertoCambiar", "pruebaMultiples"],
   "entusiasta-cultural-colombia-nacional": ["afinidadGenero", "turismo"],
+  "fan-rock-bogota-colombia": ["afinidadGenero"],
+  "fan-musica-urbana-ferxxxo-bogota": ["afinidadGenero"],
+  "fan-musica-latina-valle-cauca": ["afinidadGenero"],
 };

@@ -313,6 +313,10 @@ const GWI_AUDIENCE_CATALOG = [
   { id: "4fa856ae-c03f-4f0d-960c-2f03b492424f", title: "OMODA>OMODASA>B2C>HIGHPROPENSITY>CHILE", client: "OMODA", type: "shared", datasets: ["ds-core"], description: "" },
   { id: "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a", title: "Jagger>SubCulturas>MODA2", client: "Jagger", type: "authored", datasets: ["ds-core"], description: "" },
   { id: "ebda5c56-716e-496d-8607-821c96cb2367", title: "Paramo (co) ReggaetonGeneral", client: "Paramo", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia, have an interest in live events like music festivals, and like listening to Latin music." },
+  // Añadidas por la automatización diaria de GWI el 2026-12-10 (búsquedas: conciertos, entretenimiento en vivo, fútbol, deportes, moda, retail, fintech, pagos digitales).
+  { id: "bd4787d1-1af1-48d5-b309-7ec0701a1349", title: "Paramo (co) F.Cordillera2025General", client: "Paramo", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia and are interested in live events like music festivals." },
+  { id: "2c8f9362-50c6-48f8-9a43-1d876d6a9679", title: "NasriInternational>EverydaySunday>3>FashionRetailers", client: "NasriInternational", type: "shared", datasets: ["ds-core"], description: "This audience consists of females who currently reside in the USA and have an interest in fashion or are fashion-conscious." },
+  { id: "b5d70783-76bf-49c0-8802-35a00d6c20c9", title: "Dig>Financial Products>FinTech Client>Small Business Owners", client: "Dig", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who are company owners or founders of companies with fewer than 500 employees, working full-time or part-time, self-employed or as freelancers." },
 ];
 
 // Enlaza un audience_id real del catálogo con un caso/persona ya construido
@@ -404,4 +408,8 @@ const CATALOG_ANALYSIS_LINKS = {
   "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a": { categoryId: "retail", caseId: "subcultura-fashion-bogota-colombia", personaId: "fashionista-subcultura-bogota-colombia", analyzedAt: "2026-10-20" },
   "ebda5c56-716e-496d-8607-821c96cb2367": { categoryId: "entretenimiento", caseId: "reggaeton-musica-latina-colombia", personaId: "fan-musica-latina-eventos-vivo-colombia", analyzedAt: "2026-10-20" },
   "328aa2ab-d268-4a1f-a76b-5b9683559806": { categoryId: "fintech", caseId: "interes-financiero-amplio-colombia", personaId: "colombiano-interes-financiero-amplio", analyzedAt: "2026-10-21" },
+  // Añadidas por la automatización diaria de GWI el 2026-12-10.
+  "bd4787d1-1af1-48d5-b309-7ec0701a1349": { categoryId: "entretenimiento", caseId: "cordillera-festivales-musica-colombia", personaId: "entusiasta-festivales-cordillera-colombia", analyzedAt: "2026-12-10" },
+  "2c8f9362-50c6-48f8-9a43-1d876d6a9679": { categoryId: "retail", caseId: "everydaysunday-moda-usa", personaId: "compradora-moda-everydaysunday-usa", analyzedAt: "2026-12-10" },
+  "b5d70783-76bf-49c0-8802-35a00d6c20c9": { categoryId: "fintech", caseId: "freelancers-pequenos-negocios-fintech-usa", personaId: "freelancer-fintech-usa", analyzedAt: "2026-12-10" },
 };

@@ -7398,6 +7398,270 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
   ],
 };
 
+const CASE_CORDILLERA_FESTIVALES_GWI_AUTO_20261210 = {
+  id: "cordillera-festivales-musica-colombia",
+  name: "Interesados en festivales de música en vivo (Festival Cordillera, Colombia)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-10)",
+  insightNote:
+    "Audiencia real de GWI ('Paramo (co) F.Cordillera2025General', audience_id bd4787d1-1af1-48d5-b309-7ec0701a1349): colombianos interesados en eventos en vivo como festivales de música.",
+  funnelSteps: [
+    { label: "Interés en eventos en vivo como festivales de música (Colombia)", pct: 34.4 },
+  ],
+  footnotes: [
+    "34.4% = universo real de GWI (10,684,989 = 5,776,390 mujeres + 4,908,599 hombres, verificado vía explore_insight_gwi sobre la pregunta de género) sobre la población digital de Colombia (31.06M, MARKETS).",
+    "GWI solo devolvió desglose de edad para los grupos 16-24 (24%), 25-34 (28%) y 55-64 (9.8%) — los grupos 35-44, 45-54 y 65+ no tuvieron cifra específica disponible y se dejan fuera para no inventar valores.",
+    "GWI no devolvió desglose por ciudad para esta audiencia.",
+    "GWI no devolvió datos de comportamiento por franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "Las 'motivaciones' mostradas provienen de la pregunta real de GWI sobre qué impulsa a esta audiencia a recomendar su marca favorita en línea; las 'barreras' provienen de preguntas reales de GWI sobre actitudes hacia la asistencia a eventos en vivo — ambas son datos reales de esta audiencia, no genéricos de la plantilla Dangond.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "entusiasta-festivales-cordillera-colombia",
+      name: "Camila Suárez",
+      archetype: "La Festivalera Colombiana",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Colombiana conectada con interés activo en festivales de música en vivo (como el Festival Cordillera). Combina sensibilidad ambiental y afición por actividades al aire libre con un consumo digital intenso de música en streaming, video y redes sociales, y ya participa activamente del ciclo de compra de boletos.",
+      aiInsight: aiInsight(
+        "Cruza con la tendencia de 'eventos conscientes': esta audiencia no solo busca música en vivo, también se interesa por temas ambientales y actividades al aire libre muy por encima del promedio — el festival puede venderse como experiencia ecológica/outdoor completa, no solo como line-up musical, mientras la ventana de compra de boletos ya está activa.",
+        [
+          { label: "El discurso ambiental importa casi tanto como la música", detail: "49% se interesa por temas ambientales (32% más que el promedio) — un festival con sellos de sostenibilidad visibles (reciclaje, compensación de carbono) puede diferenciarse del resto de la oferta de eventos." },
+          { label: "El apetito por el 'outdoor' se traduce en festivales", detail: "60% muestra interés en actividades al aire libre como camping y senderismo (45% más que el promedio) — vale la pena vender el festival como experiencia completa al aire libre, no solo como concierto." },
+          { label: "Ya están comprando, la ventana es corta", detail: "24% compró entradas para conciertos en los últimos 3-6 meses y 20% planea comprarlas en los próximos 3-6 — la pauta debe priorizar conversión inmediata sobre awareness de largo plazo." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 45.9, female: 54.1 },
+        ageBands: [
+          { label: "16-24", pct: 24 },
+          { label: "25-34", pct: 28 },
+          { label: "55-64", pct: 9.8 },
+        ],
+        topCities: [{ city: "Colombia — sin desagregación por ciudad disponible en GWI (solo edad/género para esta audiencia)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Recomienda su marca favorita en línea por productos de alta calidad", pct: 60 },
+        { label: "Recomienda su marca favorita en línea cuando recibe recompensas", pct: 52 },
+        { label: "Recomienda su marca favorita en línea tras un excelente servicio al cliente", pct: 45 },
+        { label: "Recomienda su marca favorita en línea cuando tiene conocimientos exclusivos sobre ella", pct: 32 },
+      ],
+      barriers: [
+        { label: "No siempre busca activamente nuevos eventos de música en vivo", pct: 35 },
+        { label: "No le gusta apoyar artistas locales ni asistir a conciertos locales", pct: 22 },
+        { label: "No disfruta tener el control de la música en eventos sociales", pct: 28 },
+      ],
+      digitalInterests: [
+        { label: "Interés en actividades al aire libre (camping, senderismo)", pct: 60, index: 145 },
+        { label: "Interés en videojuegos", pct: 50, index: 122 },
+        { label: "Usa redes sociales para encontrar contenido", pct: 47, index: 126 },
+        { label: "Usa redes sociales para ver qué es tendencia", pct: 27, index: 137 },
+      ],
+      media: [
+        { label: "Interés en televisión", pct: 59, index: 118 },
+        { label: "Espectador de Social TV", pct: 21, index: 149 },
+        { label: "Ve videos, TV o películas por internet", pct: 65, index: 119 },
+        { label: "Usuario intensivo de streaming de música", pct: 57, index: 124 },
+        { label: "Usuario intensivo de streaming como Netflix/Hulu", pct: 35, index: 121 },
+        { label: "Disfruta escuchar podcasts", pct: 31, index: 118 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes sociales y música", "Spotify, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Casa / trabajo", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Trabajo / restaurantes", "Video online", "YouTube, redes sociales", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Streaming de música", "Spotify, podcasts", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV y streaming", "Netflix, Social TV", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Redes sociales y streaming", "Instagram, Netflix, Spotify", "57% es usuario intensivo de streaming de música y 35% de servicios como Netflix/Hulu — bloque natural para pauta de video/audio online.", [
+          { label: "Usuario intensivo de streaming de música", pct: 57, index: 124 },
+        ]),
+      ],
+    },
+  ],
+};
+
+const CASE_EVERYDAYSUNDAY_MODA_USA_GWI_AUTO_20261210 = {
+  id: "everydaysunday-moda-usa",
+  name: "Compradoras de moda — EverydaySunday (Estados Unidos)",
+  market: "USA",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-10)",
+  insightNote:
+    "Audiencia real de GWI ('NasriInternational>EverydaySunday>3>FashionRetailers', audience_id 2c8f9362-50c6-48f8-9a43-1d876d6a9679): mujeres residentes en EE. UU. interesadas en moda o que se consideran fashion-conscious.",
+  funnelSteps: [
+    { label: "Mujeres en EE. UU. interesadas en moda / fashion-conscious (audiencia 'EverydaySunday FashionRetailers')", pct: 0.72 },
+  ],
+  footnotes: [
+    "0.72% = universo real de GWI (1,793,726, 100% mujeres, verificado vía explore_insight_gwi sobre la pregunta de género) sobre la población digital de Estados Unidos (250M, MARKETS) — una audiencia muy nicho dentro del mercado.",
+    "Edad: GWI solo devolvió cifra específica para 16-24 (32%), 25-34 (62%) y 35-44 (5.3%) — prácticamente sin presencia en bandas mayores (50% Gen Z + 50% millennials, sin Gen X/boomers reportados). No se inventaron cifras para 45-54/55-64/65+.",
+    "GWI no devolvió desglose por ciudad para esta audiencia.",
+    "GWI no devolvió datos de comportamiento por franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "Las 'motivaciones' de compra provienen de la pregunta real de GWI sobre por qué esta audiencia compra artículos de moda/diseñador para sí misma; las 'barreras' provienen de la pregunta real de GWI sobre qué exige esta audiencia al comprar ropa online (envío, devoluciones, autenticidad de marca) — se interpretan como barreras de conversión cuando no se cumplen.",
+    "7.9% de esta audiencia vive en un país distinto al de su nacimiento (77% más probable que el promedio) — dato real de GWI, no se profundizó más por no ser el foco de las 5 preguntas de la rutina.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "compradora-moda-everydaysunday-usa",
+      name: "Ashley Monroe",
+      archetype: "La Compradora Aspiracional de EverydaySunday",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Mujer joven (Gen Z / millennial) residente en Estados Unidos, fashion-conscious y compradora activa de ropa online. Compra moda como recompensa emocional y busca piezas aspiracionales o exclusivas, pero exige una experiencia de compra impecable (envío gratis, devoluciones sencillas) y es una usuaria intensiva de redes sociales y Social TV.",
+      aiInsight: aiInsight(
+        "Cruza con la tendencia de 'compra como recompensa emocional': esta audiencia no compra moda solo por necesidad (53% lo hace como un gusto especial o recompensa, 42% busca algo aspiracional) pero al mismo tiempo exige una logística de ecommerce impecable (69% quiere envío gratis, 59% devoluciones sencillas) — la emoción vende la pieza, pero la fricción logística puede perder la venta ya ganada.",
+        [
+          { label: "Compra como recompensa, no solo necesidad", detail: "53% compra artículos de moda/diseñador como un gusto especial o recompensa (45% más que el promedio) — mensajes de 'te lo mereces' pueden convertir mejor que descuentos puramente funcionales." },
+          { label: "Exigen operación impecable, no solo buen producto", detail: "69% prefiere envío gratuito y 59% prefiere devoluciones sencillas al comprar online (35-81% más que el promedio) — la fricción logística puede matar una venta ya ganada emocionalmente." },
+          { label: "Social TV + Instagram son su doble pantalla", detail: "33% es espectadora de Social TV (227% más que el promedio) y 60% usa Instagram más de una vez al día (108% más) — contenido que conecta momentos de TV en vivo con conversación en Instagram puede tener alto engagement." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 0, female: 100 },
+        ageBands: [
+          { label: "16-24", pct: 32 },
+          { label: "25-34", pct: 62 },
+          { label: "35-44", pct: 5.3 },
+        ],
+        topCities: [{ city: "Estados Unidos — sin desagregación por ciudad disponible en GWI", pct: 100 }],
+      },
+      motivations: [
+        { label: "Lo compra como un gusto especial o una recompensa", pct: 53 },
+        { label: "Quiere poseer algo aspiracional", pct: 42 },
+        { label: "Busca elevar su estilo y su imagen", pct: 43 },
+        { label: "Valora la calidad y la buena confección", pct: 43 },
+        { label: "Busca diseños únicos y exclusivos", pct: 37 },
+      ],
+      barriers: [
+        { label: "Prefiere envío gratuito al comprar online (si no, duda en comprar)", pct: 69 },
+        { label: "Quiere que las marcas sean auténticas", pct: 66 },
+        { label: "Prefiere una política de devoluciones sencilla al comprar online", pct: 59 },
+      ],
+      digitalInterests: [
+        { label: "Interés en música", pct: 84, index: 157 },
+        { label: "Pagó una suscripción de streaming de música el último mes", pct: 69, index: 269 },
+        { label: "Interés en belleza y cosmética", pct: 69, index: 251 },
+        { label: "Interés en reality TV", pct: 48, index: 213 },
+        { label: "Usa Instagram más de una vez al día", pct: 60, index: 208 },
+      ],
+      media: [
+        { label: "Interés en televisión", pct: 68, index: 154 },
+        { label: "Espectadora de Social TV", pct: 33, index: 327 },
+        { label: "Ve videos, series o películas por internet", pct: 79, index: 146 },
+        { label: "Usó algún servicio de video el último mes", pct: 100 },
+        { label: "Usa redes sociales para encontrar contenido", pct: 43 },
+        { label: "Usa redes sociales para buscar info de marcas/productos", pct: 39 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo / universidad", "Redes sociales", "Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Trabajo / universidad", "Streaming de música", "Spotify / Apple Music", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Video online", "YouTube, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV y Social TV", "TV en vivo + Instagram (second screen)", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming de video y redes", "Netflix/servicios de video, Instagram", "79% usa internet para ver videos/series/películas y 100% usó algún servicio de video el último mes — bloque natural para pauta en video online.", [
+          { label: "Ve videos, series o películas por internet", pct: 79, index: 146 },
+        ]),
+      ],
+    },
+  ],
+};
+
+const CASE_FREELANCERS_FINTECH_USA_GWI_AUTO_20261210 = {
+  id: "freelancers-pequenos-negocios-fintech-usa",
+  name: "Freelancers y dueños de pequeños negocios interesados en fintech (Estados Unidos, Reino Unido, Canadá)",
+  market: "USA",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-10)",
+  insightNote:
+    "Audiencia real de GWI ('Dig>Financial Products>FinTech Client>Small Business Owners', audience_id b5d70783-76bf-49c0-8802-35a00d6c20c9): propietarios o fundadores de empresas de menos de 500 empleados que trabajan a tiempo completo o parcial, por cuenta propia o como freelancers.",
+  funnelSteps: [
+    { label: "Freelancers / dueños de pequeños negocios (cliente fintech), residentes en EE. UU.", pct: 4.72 },
+  ],
+  footnotes: [
+    "4.72% = universo real de GWI de la porción residente en EE. UU. (11,797,997, verificado vía explore_insight_gwi sobre la pregunta de país de residencia) sobre la población digital de Estados Unidos (250M, MARKETS).",
+    "Esta audiencia es real pero multinacional de habla inglesa: 76.7% reside en EE. UU., 12.4% en Reino Unido y 10.9% en Canadá (suma ~100%, cifras verificadas vía explore_insight_gwi) — se usa EE. UU. como mercado principal del caso por ser el de mayor participación; el universo y el % del funnel solo cubren la porción estadounidense.",
+    "chat_gwi mencionó en una respuesta narrativa que un 74% de la audiencia reside en 'India', pero explore_insight_gwi (dato estructurado real) solo devolvió EE. UU./Reino Unido/Canadá sumando 100% — se descarta la mención de India por no estar respaldada por la cifra estructurada, siguiendo la regla de nunca reportar un número que no venga de explore_insight_gwi o de una respuesta real y consistente de GWI.",
+    "Género: 61.7% hombre, 38.1% mujer y 0.1% 'otro género' (solo en mercados seleccionados) — cifras reales vía explore_insight_gwi.",
+    "Edad: GWI devolvió cifra específica para 16-24 (8.7%), 25-34 (21%), 35-44 (25%), 45-54 (23%) y 55-64 (18%) — suma 95.7%; el resto (65+) no tuvo cifra específica y no se inventó.",
+    "GWI no devolvió desglose por ciudad para esta audiencia.",
+    "GWI no devolvió datos de comportamiento por franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "freelancer-fintech-usa",
+      name: "Michael Turner",
+      archetype: "El Freelancer Financieramente Consciente",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Dueño o fundador de un pequeño negocio, o freelancer, residente principalmente en Estados Unidos (también Reino Unido y Canadá). Valora mucho la seguridad financiera y está interesado en negocios e inversión, pero convive con el reto real de gestionar el flujo de caja de su negocio y, en varios casos, con deuda de tarjeta de crédito.",
+      aiInsight: aiInsight(
+        "Cruza con la paradoja del 'emprendedor aspiracional pero ilíquido': 72% valora la seguridad financiera y 59% dice que la estabilidad financiera aumentaría su felicidad, pero 20% señala el flujo de caja como uno de sus mayores retos (95% más que el freelancer promedio) y 32% ya tiene deuda de tarjeta de crédito — el dolor inmediato es la gestión de caja del día a día, no la falta de ambición financiera.",
+        [
+          { label: "El dolor real es el flujo de caja, no la falta de ambición", detail: "20% señala gestionar el flujo de caja y las finanzas como uno de sus mayores retos (95% más que el freelancer/dueño de negocio promedio), mientras 48% está interesado en negocios y 41% en inversión — un producto de gestión de caja o adelanto de pagos resuelve un dolor más inmediato que un producto de inversión." },
+          { label: "Cargan deuda de tarjeta mientras buscan estabilidad", detail: "32% tiene deuda de tarjeta de crédito al mismo tiempo que 72% considera importante tener seguridad financiera — mensajes de consolidación de deuda o líneas de crédito más económicas pueden tener tracción real." },
+          { label: "EE. UU. domina, pero no es el único mercado", detail: "76.7% de esta audiencia reside en EE. UU., con comunidades más chicas en Reino Unido (12.4%) y Canadá (10.9%) — la campaña puede anclarse en EE. UU. pero vale la pena testear el mismo mensaje en inglés para UK/Canadá sin traducción adicional." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 61.7, female: 38.1 },
+        ageBands: [
+          { label: "16-24", pct: 8.7 },
+          { label: "25-34", pct: 21 },
+          { label: "35-44", pct: 25 },
+          { label: "45-54", pct: 23 },
+          { label: "55-64", pct: 18 },
+        ],
+        topCities: [{ city: "Estados Unidos (76.7%), Reino Unido (12.4%) y Canadá (10.9%) — sin desagregación por ciudad disponible en GWI", pct: 100 }],
+      },
+      motivations: [
+        { label: "Considera importante tener seguridad financiera", pct: 72 },
+        { label: "La estabilidad financiera aumentaría más su felicidad", pct: 59 },
+        { label: "Está interesado en los negocios", pct: 48 },
+        { label: "Está interesado en las inversiones", pct: 41 },
+        { label: "Espera un crecimiento significativo de ingresos de su empresa el próximo año", pct: 27 },
+      ],
+      barriers: [
+        { label: "Gestionar el flujo de caja y las finanzas es uno de sus mayores retos", pct: 20 },
+        { label: "Tiene deuda de tarjeta de crédito", pct: 32 },
+        { label: "El acceso a financiación y capital es uno de sus mayores retos", pct: 12 },
+      ],
+      digitalInterests: [
+        { label: "Interesado en tecnología", pct: 58, index: 124 },
+        { label: "Interesado en el emprendimiento", pct: 43, index: 184 },
+        { label: "Usó redes sociales el último mes", pct: 97, index: 102 },
+        { label: "Usó aplicaciones de chat o mensajería el último mes", pct: 96, index: 101 },
+        { label: "Usa redes sociales principalmente para contactos/investigación laboral", pct: 34, index: 144 },
+      ],
+      media: [
+        { label: "Usa Facebook más de una vez al día", pct: 38, index: 140 },
+        { label: "Usa Instagram más de una vez al día", pct: 36, index: 124 },
+        { label: "Usa TikTok más de una vez al día", pct: 25, index: 75 },
+        { label: "Vio TV bajo demanda o un servicio de streaming el último mes", pct: 95 },
+        { label: "Usó YouTube para ver o descargar contenido el último mes", pct: 63, index: 126 },
+        { label: "Usuario intensivo de streaming como Netflix/Hulu", pct: 26, index: 141 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / oficina en casa", "Apps de mensajería", "WhatsApp / chat de trabajo", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / oficina en casa", "Redes sociales (contactos/trabajo)", "LinkedIn, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Oficina en casa", "YouTube / video", "YouTube", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming de TV/video", "Servicios de streaming (Netflix/Hulu)", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming y redes sociales", "Netflix/Hulu, Facebook, Instagram", "95% vio TV bajo demanda o streaming el último mes — bloque natural para pauta en plataformas de video on-demand.", [
+          { label: "Vio TV bajo demanda o un servicio de streaming el último mes", pct: 95 },
+        ]),
+      ],
+    },
+  ],
+};
+
 // ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
@@ -7413,7 +7677,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_CORDILLERA_FESTIVALES_GWI_AUTO_20261210],
   },
   {
     id: "deportes",
@@ -7439,7 +7703,7 @@ const CATEGORIES = [
       { id: "sigueMarcas", label: "Sigue marcas o creadores de moda" },
       { id: "sensibilidadPrecio", label: "Alta sensibilidad a precio / reseñas" },
     ],
-    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020],
+    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020, CASE_EVERYDAYSUNDAY_MODA_USA_GWI_AUTO_20261210],
   },
   {
     id: "fintech",
@@ -7452,7 +7716,7 @@ const CATEGORIES = [
       { id: "abiertoCambiar", label: "Abierto a cambiar de proveedor" },
       { id: "migraEfectivo", label: "Viene de efectivo / banca tradicional" },
     ],
-    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021],
+    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021, CASE_FREELANCERS_FINTECH_USA_GWI_AUTO_20261210],
   },
   {
     id: "alcohol",
@@ -7599,4 +7863,7 @@ const PERSONA_RELATED_TRAITS = {
   "usuario-mastercard-colombia": ["usaAppsFin", "migraEfectivo"],
   "usuario-visa-colombia": ["abiertoCambiar", "pruebaMultiples"],
   "entusiasta-cultural-colombia-nacional": ["afinidadGenero", "turismo"],
+  "entusiasta-festivales-cordillera-colombia": ["afinidadGenero"],
+  "compradora-moda-everydaysunday-usa": ["compraOnline", "sigueMarcas"],
+  "freelancer-fintech-usa": ["usaAppsFin"],
 };

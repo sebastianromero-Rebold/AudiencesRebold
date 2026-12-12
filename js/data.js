@@ -7399,6 +7399,277 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
 };
 
 // ---------------------------------------------------------------------------
+// CASO — FINTECH x EVENTOS EN VIVO, nacional (borrador automático GWI 2026-12-12)
+// ---------------------------------------------------------------------------
+const CASE_FINTECH_EVENTOS_VIVO_GWI_AUTO_20261212 = {
+  id: "fintech-eventos-vivo-colombia",
+  name: "Interés en finanzas/fintech + eventos en vivo (Colombia, nacional)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-12)",
+  insightNote:
+    "Audiencia real de GWI ('Paramo>AudienciasFintechLiveEvent>Col', audience_id 3993e2b6-ae7f-4239-baeb-d9e63ea89bb7): colombianos con interés activo tanto en finanzas/fintech como en eventos en vivo (conciertos, festivales) — cruce fintech x entretenimiento.",
+  funnelSteps: [
+    { label: "Interés en finanzas/fintech + interés en eventos en vivo como festivales (Colombia)", pct: 19.2 },
+  ],
+  footnotes: [
+    "19.2% = universo real de GWI (5,974,821 personas = 3,075,691 mujeres + 2,899,130 hombres, verificado vía explore_insight_gwi sobre el insight de género) sobre la población digital de Colombia (31.06M, MARKETS).",
+    "GWI tiene una versión de esta misma audiencia restringida a Bogotá D.C./Cundinamarca ('AudienciasFintechLiveEventBogAlrede>Col', audience_id a441e66c) que se procesó como caso independiente ('fintech-eventos-vivo-bogota-colombia') en vez de fusionarla aquí como segunda persona -- sigue el mismo criterio ya usado para 'Generos>Bogotá' vs 'Generos>Base' (manifest 2026-10-17/10-18): es un subconjunto geográfico del mismo criterio, no una audiencia mutuamente excluyente, así que forzar un sharePct conjunto habría distorsionado los datos.",
+    "Demografía, motivaciones, barreras financieras, apps/billeteras digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "GWI no devolvió desglose por ciudad para esta audiencia, solo zona urbana/suburbana/rural (90% urbana, 4.2% suburbana, 6% rural).",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas (salvo el bloque de Noche, que reutiliza el dato real de consumo de Netflix).",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "entusiasta-fintech-eventos-vivo-colombia",
+      name: "Daniel Ortiz",
+      archetype: "El Equilibrista Financiero-Cultural",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Colombiano con interés activo tanto en finanzas personales/fintech como en eventos en vivo (conciertos, festivales). Valora la seguridad financiera y prefiere ahorrar antes de comprar, pero convive con un préstamo de corto plazo activo y ahorros limitados — quiere vivir experiencias en vivo sin descuidar su disciplina financiera.",
+      aiInsight: aiInsight(
+        "Cruza el interés en eventos en vivo (100% de la audiencia, por definición) con un perfil financiero de 'ahorrador cauteloso pero sub-protegido': 83% prefiere ahorrar antes de comprar y 78% valora la seguridad financiera, pero 39% no tiene tarjeta de crédito y 37% ya tiene un préstamo de corto plazo activo — el entretenimiento en vivo compite por un presupuesto ya comprometido por deuda de corto plazo, no por dinero libre.",
+        [
+          { label: "El ahorro programado pesa más que el crédito", detail: "83% prefiere ahorrar y esperar antes de comprar un producto, frente a solo 39% sin tarjeta de crédito — un plan de pagos diferidos sin intereses puede convertir el interés en eventos en compra real sin chocar con su aversión a la deuda nueva." },
+          { label: "La deuda de corto plazo ya está comprometida", detail: "37% tiene actualmente un préstamo de corto plazo — el mensaje de boletos/entretenimiento compite con compromisos financieros ya activos, no con presupuesto libre." },
+          { label: "Streaming y TV conectada como canal de reactivación", detail: "81% usa la TV para streaming bajo demanda y 74% usó Netflix en el último mes (índice 199) — más alcanzable vía pauta en plataformas de streaming/TV conectada que en medios tradicionales." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 48.5, female: 51.5 },
+        ageBands: [
+          { label: "16-24", pct: 21 },
+          { label: "25-34", pct: 29 },
+          { label: "35-44", pct: 23 },
+          { label: "45-54", pct: 16 },
+          { label: "55-64", pct: 10 },
+          { label: "65+", pct: 1 },
+        ],
+        topCities: [{ city: "Colombia — sin desagregación por ciudad disponible en GWI (90% zona urbana, 4.2% suburbana, 6% rural)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesado en eventos en vivo, como festivales de música", pct: 100 },
+        { label: "Considera importante la seguridad financiera", pct: 78 },
+        { label: "Prefiere ahorrar y esperar antes de comprar un producto", pct: 83 },
+        { label: "Considera importante aprender nuevas habilidades", pct: 81 },
+      ],
+      barriers: [
+        { label: "No tiene tarjeta de crédito", pct: 39 },
+        { label: "Tiene actualmente un préstamo de corto plazo", pct: 37 },
+        { label: "Sus ahorros e inversiones valen menos de $70.000.000 COP", pct: 46 },
+        { label: "No tiene cuenta bancaria (no bancarizado)", pct: 7.5 },
+      ],
+      digitalInterests: [
+        { label: "Usa internet para gestionar sus finanzas o ahorros", pct: 45, index: 132 },
+        { label: "Usó un servicio de pago móvil en el último mes", pct: 25, index: 102 },
+        { label: "Conoce Banco Falabella", pct: 96 },
+      ],
+      media: [
+        { label: "Usa Instagram más de una vez al día", pct: 45, index: 157 },
+        { label: "Usa Facebook más de una vez al día", pct: 43, index: 170 },
+        { label: "Usa entre 7 y 8 servicios de redes sociales o mensajería", pct: 31, index: 168 },
+        { label: "Usa la TV para ver contenido bajo demanda o streaming", pct: 81, index: 146 },
+        { label: "Usó Netflix en el último mes", pct: 74, index: 199 },
+        { label: "Es usuario intensivo de radio", pct: 27, index: 218 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Apps y notificaciones", "App bancaria/billetera, WhatsApp", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Radio y redes sociales", "Radio, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV y redes sociales", "TV conectada, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming de TV/video", "Netflix, TV conectada", "74% usó Netflix en el último mes (índice 199) — canal natural para pauta de entretenimiento en la noche.", [
+          { label: "Usó Netflix en el último mes", pct: 74, index: 199 },
+        ]),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// CASO — FINTECH x EVENTOS EN VIVO, Bogotá/Cundinamarca (borrador automático GWI 2026-12-12)
+// ---------------------------------------------------------------------------
+const CASE_FINTECH_EVENTOS_VIVO_BOGOTA_GWI_AUTO_20261212 = {
+  id: "fintech-eventos-vivo-bogota-colombia",
+  name: "Interés en finanzas/fintech + eventos en vivo (Bogotá D.C. y Cundinamarca)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-12)",
+  insightNote:
+    "Audiencia real de GWI ('Paramo>AudienciasFintechLiveEventBogAlrede>Col', audience_id a441e66c-dd98-405f-b935-5aed4648d6e2): el mismo criterio fintech + eventos en vivo que 'fintech-eventos-vivo-colombia', restringido a residentes de Bogotá D.C. y Cundinamarca.",
+  funnelSteps: [
+    { label: "Interés en finanzas/fintech + interés en eventos en vivo, residentes de Bogotá D.C./Cundinamarca", pct: 8.1 },
+  ],
+  footnotes: [
+    "8.1% = universo real de GWI (2,514,338 personas = 1,358,064 mujeres + 1,156,274 hombres, verificado vía explore_insight_gwi sobre el insight de género) sobre la población digital de Colombia (31.06M, MARKETS).",
+    "Es un subconjunto geográfico de la audiencia nacional 'Paramo>AudienciasFintechLiveEvent>Col' (3993e2b6, caso 'fintech-eventos-vivo-colombia') -- se deja como caso independiente en vez de combinarla como segunda persona del mismo caso, igual que se hizo con 'Generos>Bogotá' vs 'Generos>Base' (manifest 2026-10-17/10-18), porque no es una audiencia mutuamente excluyente de la nacional.",
+    "Demografía, motivaciones, barreras financieras, apps/billeteras digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos, sin cifras de actividades inventadas (salvo el bloque de Noche, que reutiliza el dato real de consumo de Netflix).",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "camila-bogota-fintech-eventos-vivo",
+      name: "Camila Rodríguez",
+      archetype: "La Bogotana Informada en Finanzas y Cultura",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Bogotana con alto interés en economía, finanzas e inversión, y también en eventos en vivo (festivales, conciertos). Tiene más acceso a tarjeta de crédito que el promedio nacional, pero sigue conviviendo con ahorros limitados y un préstamo de corto plazo activo.",
+      aiInsight: aiInsight(
+        "Más interés declarado en finanzas (55% en economía/finanzas, 41% en inversiones) no se traduce en más salud financiera real: 47% tiene ahorros por debajo de $70M COP, el mismo nivel de fragilidad que la audiencia nacional — el mayor conocimiento financiero de esta bogotana no elimina su restricción real de liquidez.",
+        [
+          { label: "Más interés en finanzas, no necesariamente más salud financiera", detail: "55% interesada en economía/finanzas y 41% en inversiones, pero 47% tiene ahorros e inversiones por debajo de $70M COP — el contenido educativo de inversión puede enganchar, pero la oferta debe reconocer el ahorro limitado real." },
+          { label: "Mayor acceso a crédito formal que el promedio", detail: "62% tiene tarjeta de crédito — el pago a cuotas vía tarjeta es un canal de pago viable para esta sub-audiencia bogotana, más que para la nacional." },
+          { label: "Perfil digital más profesional/urbano", detail: "11% usa LinkedIn a diario (índice 177) y 14% usa X más de una vez al día (índice 157) — ambos muy por encima del uso típico, apto para contenido financiero más sofisticado." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 46, female: 54 },
+        ageBands: [
+          { label: "16-24", pct: 19 },
+          { label: "25-34", pct: 29 },
+          { label: "35-44", pct: 25 },
+          { label: "45-54", pct: 18 },
+          { label: "55-64", pct: 9.8 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Bogotá D.C. y Cundinamarca", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesada en eventos en vivo, como festivales de música", pct: 100 },
+        { label: "Considera importante la seguridad financiera", pct: 78 },
+        { label: "Interesada en economía y finanzas", pct: 55 },
+        { label: "Interesada en inversiones", pct: 41 },
+      ],
+      barriers: [
+        { label: "Tiene actualmente un préstamo de corto plazo", pct: 37 },
+        { label: "Sus ahorros e inversiones valen menos de $70.000.000 COP", pct: 47 },
+        { label: "No tiene tarjeta de crédito", pct: 36 },
+        { label: "No tiene cuenta bancaria (no bancarizada)", pct: 6.1 },
+      ],
+      digitalInterests: [
+        { label: "Usa internet para gestionar sus finanzas o ahorros", pct: 44, index: 127 },
+        { label: "Usó un servicio de pago móvil en el último mes", pct: 26, index: 150 },
+        { label: "Tiene tarjeta de crédito", pct: 62 },
+      ],
+      media: [
+        { label: "Usa Instagram más de una vez al día", pct: 44, index: 129 },
+        { label: "Usa LinkedIn a diario", pct: 11, index: 177 },
+        { label: "Usa X (Twitter) más de una vez al día", pct: 14, index: 157 },
+        { label: "Usa 11 o más servicios de redes sociales o mensajería", pct: 8.7, index: 167 },
+        { label: "Usa la TV para ver contenido bajo demanda o streaming", pct: 83, index: 112 },
+        { label: "Usó Netflix en el último mes", pct: 75, index: 116 },
+        { label: "Es usuaria intensiva de radio", pct: 29, index: 123 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Apps y notificaciones", "App bancaria/billetera, WhatsApp", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina", "LinkedIn y redes sociales", "LinkedIn, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes sociales", "Instagram, X", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Radio y redes sociales", "Radio, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV y redes sociales", "TV conectada, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming de TV/video", "Netflix, TV conectada", "75% usó Netflix en el último mes — canal natural para pauta de entretenimiento en la noche.", [
+          { label: "Usó Netflix en el último mes", pct: 75, index: 116 },
+        ]),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// CASO — FANS DE FEID ("FERXXXO") EN BOGOTÁ (borrador automático GWI 2026-12-12)
+// ---------------------------------------------------------------------------
+const CASE_FERXXXO_BOGOTA_GWI_AUTO_20261212 = {
+  id: "ferxxxo-fans-bogota-colombia",
+  name: "Fans de música latina/reggaetón (Feid) en Bogotá D.C. y Cundinamarca",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-12)",
+  insightNote:
+    "Audiencia real de GWI ('Paramo>Ferxxxo>Bogotá', audience_id e28e2be5-d905-4c72-932d-32094761f4a1): residentes de Bogotá D.C./Cundinamarca que disfrutan la música latina, se interesan por eventos en vivo y han comprado o planean comprar boletos de concierto — construida para el fandom de Feid ('Ferxxxo').",
+  funnelSteps: [
+    { label: "Interés en música latina + eventos en vivo, residentes de Bogotá D.C./Cundinamarca", pct: 3.3 },
+  ],
+  footnotes: [
+    "3.3% = universo real de GWI (1,035,524 personas = 605,330 mujeres + 430,194 hombres, verificado vía explore_insight_gwi sobre el insight de género) sobre la población digital de Colombia (31.06M, MARKETS) — audiencia ya filtrada a Bogotá D.C./Cundinamarca.",
+    "Demografía, motivaciones (vía explore_insight_gwi), intereses/comportamiento digital y medios verificados 1:1 vía chat_gwi sobre insight_id reales de esta audiencia.",
+    "GWI devolvió varias afinidades (teatro, danza, arte urbano, deportes extremos, fidelidad de marca) solo como '% más propensos que el promedio' sin la cifra base absoluta -- esos datos se registraron como índice (100 + % de diferencia) en digitalInterests, nunca se inventó un porcentaje base.",
+    "GWI no identificó barreras de asistencia adicionales más allá de la sensibilidad al precio (35%); 63% ya planea comprar boletos en los próximos 3-6 meses, así que los datos no apuntan a falta de intención de compra.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos, sin cifras de actividades inventadas (salvo el bloque de Noche, que reutiliza el dato real de suscripción a streaming musical).",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "fan-ferxxxo-musica-latina-bogota",
+      name: "Valentina Castro",
+      archetype: "La Fanática Urbana de la Música Latina",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Bogotana fan de música latina/reggaetón que ya compró o planea comprar boletos de concierto. Su interés por el género es puerta de entrada a una agenda cultural más amplia (teatro, danza, arte urbano) y a un consumo intensivo de streaming de música y video.",
+      aiInsight: aiInsight(
+        "Cruza el interés dominante en eventos en vivo (100% de la audiencia, índice 265 vs. el promedio) con un comportamiento de 'consumidora cultural amplia': afinidad por encima del promedio en teatro (+85%), danza (+76%) y arte urbano (+78%) — sugiere que el interés por Feid/reggaetón es una puerta de entrada a una agenda cultural más amplia, no un gusto aislado.",
+        [
+          { label: "El precio es el único freno real identificado", detail: "35% se declara sensible al precio, pero 63% ya planea comprar boletos en los próximos 3-6 meses — el objetivo de medios es facilitar el pago (cuotas, preventa), no generar más intención de compra." },
+          { label: "Puerta de entrada a un consumo cultural más amplio", detail: "Afinidad por encima del promedio en teatro (+85%), danza (+76%) y arte urbano/moderno (+78%) — vale la pena cruzar la promoción con otras categorías de entretenimiento en vivo, no solo con música." },
+          { label: "Streaming musical y de video como canal natural", detail: "47% pagó una suscripción de streaming musical en el último mes (índice 189) y 81% usó Netflix (índice 125) — pauta en estas plataformas puede ser más eficiente que medios tradicionales para esta audiencia." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 41.5, female: 58.5 },
+        ageBands: [
+          { label: "16-24", pct: 27 },
+          { label: "25-34", pct: 33 },
+          { label: "35-44", pct: 19 },
+          { label: "45-54", pct: 15 },
+          { label: "55-64", pct: 6.1 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Bogotá D.C. y Cundinamarca", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesada en eventos en vivo, como festivales de música", pct: 100 },
+      ],
+      barriers: [
+        { label: "Se considera sensible al precio de los boletos", pct: 35, index: 115 },
+      ],
+      digitalInterests: [
+        { label: "Prefiere comprar online", pct: 51, index: 118 },
+        { label: "Pagó una suscripción a streaming musical en el último mes", pct: 47, index: 189 },
+        { label: "Usó Netflix en el último mes", pct: 81, index: 125 },
+        { label: "Interés por el teatro", index: 185 },
+        { label: "Interés por la danza, incluida la salsa", index: 176 },
+        { label: "Uso de programas de fidelidad o recompensas", index: 167 },
+      ],
+      media: [
+        { label: "Usa Instagram más de una vez al día", pct: 50, index: 145 },
+        { label: "Usa redes sociales para ver contenido de sus marcas favoritas", pct: 41, index: 176 },
+        { label: "Usa redes sociales para encontrar comunidades afines", pct: 27, index: 148 },
+        { label: "Usa un televisor para ver TV en directo o canales", pct: 86, index: 103 },
+        { label: "Está interesada en la televisión", pct: 61, index: 118 },
+        { label: "Es usuaria intensiva de radio", pct: 27, index: 115 },
+        { label: "Descubre marcas a través de anuncios en radio", pct: 14, index: 120 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Universidad / oficina", "Redes sociales", "Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Restaurantes / oficina", "Redes sociales", "Instagram, WhatsApp", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Radio y redes sociales", "Radio, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV y streaming", "TV, Netflix", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa / bares", "Streaming musical y TV", "Spotify, Netflix", "47% pagó una suscripción a streaming musical en el último mes (índice 189) — canal natural para activación nocturna.", [
+          { label: "Pagó una suscripción a streaming musical en el último mes", pct: 47, index: 189 },
+        ]),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
 const CATEGORIES = [
@@ -7413,7 +7684,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_FERXXXO_BOGOTA_GWI_AUTO_20261212],
   },
   {
     id: "deportes",
@@ -7452,7 +7723,7 @@ const CATEGORIES = [
       { id: "abiertoCambiar", label: "Abierto a cambiar de proveedor" },
       { id: "migraEfectivo", label: "Viene de efectivo / banca tradicional" },
     ],
-    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021],
+    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021, CASE_FINTECH_EVENTOS_VIVO_GWI_AUTO_20261212, CASE_FINTECH_EVENTOS_VIVO_BOGOTA_GWI_AUTO_20261212],
   },
   {
     id: "alcohol",
@@ -7599,4 +7870,7 @@ const PERSONA_RELATED_TRAITS = {
   "usuario-mastercard-colombia": ["usaAppsFin", "migraEfectivo"],
   "usuario-visa-colombia": ["abiertoCambiar", "pruebaMultiples"],
   "entusiasta-cultural-colombia-nacional": ["afinidadGenero", "turismo"],
+  "entusiasta-fintech-eventos-vivo-colombia": ["usaAppsFin"],
+  "camila-bogota-fintech-eventos-vivo": ["usaAppsFin"],
+  "fan-ferxxxo-musica-latina-bogota": ["afinidadGenero"],
 };

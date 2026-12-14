@@ -4211,17 +4211,21 @@ const CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927 = {
   source: "gwi-auto-draft",
   sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-09-27)",
   insightNote:
-    "Audiencia real de GWI ('Páramo (co) CarlosVives_Bogotanos', audience_id f3d79096-700e-4a23-8950-2d70da628c41): bogotanos sin hijos de 6 a 18 años, apasionados por un rango amplio de artistas de música latina/rock, interesados en eventos en vivo y que compraron o planean comprar boletos de concierto.",
+    "Audiencia real de GWI ('Páramo (co) CarlosVives_Bogotanos', audience_id f3d79096-700e-4a23-8950-2d70da628c41): bogotanos sin hijos de 6 a 18 años, apasionados por un rango amplio de artistas de música latina/rock, interesados en eventos en vivo y que compraron o planean comprar boletos de concierto. Ampliado el 2026-12-14 con su contraparte real de GWI ('Páramo (co) CarlosVives_BogHijos', audience_id 29736513-9ca7-4adc-92ff-262c11415ea8): el mismo perfil musical pero con hijos de 6 a 18 años en el hogar — ambas audiencias son mutuamente excluyentes entre sí (tener o no tener hijos en ese rango de edad) y juntas representan el universo completo de este perfil de fans en Bogotá/Cundinamarca.",
   funnelSteps: [
-    { label: "Universo real de la audiencia 'CarlosVives_Bogotanos' en GWI (615,796) sobre la población digital de Colombia (31.06M)", pct: 2 },
+    { label: "Universo combinado de las 2 audiencias reales de GWI (CarlosVives_Bogotanos sin hijos 6-18 + CarlosVives_BogHijos con hijos 6-18) sobre la población digital de Colombia (universos reales de GWI: 615,796 + 1,333,438 ≈ 1.95M sobre 31.06M)", pct: 6.3 },
   ],
   footnotes: [
-    "2% ≈ universo real de la audiencia en GWI (615,796, verificado vía explore_insight_gwi sobre la pregunta de género) sobre la población digital total de Colombia (31.06M, ya usada en MARKETS).",
-    "Demografía, motivaciones, barreras, intereses digitales y medios tomados 1:1 de esta audiencia real vía chat_gwi/explore_insight_gwi.",
-    "GWI solo devolvió con muestra suficiente 3 bandas de edad (25-34: 23.2%, 45-54: 27.5%, 55-64: 25.5%, que suman 76.2%); las bandas 16-24, 35-44 y 65+ no tuvieron muestra suficiente para desagregarse y se dejan en 0 en vez de inventar un valor.",
-    "Top ciudades: la audiencia está definida por GWI como residente del Distrito Capital (Bogotá), así que la ciudad es 100% Bogotá D.C. por definición de la propia audiencia, no un dato adicional descubierto.",
-    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
-    "Borrador generado automáticamente — pendiente de revisión editorial.",
+    "6.3% ≈ suma de los universos reales de las 2 audiencias en GWI (Bogotanos sin hijos 6-18: 615,796; BogHijos con hijos 6-18: 1,333,438; total 1,949,234, verificados vía explore_insight_gwi sobre la pregunta de género de cada una) sobre la población digital total de Colombia (31.06M, ya usada en MARKETS). Son 2 audiencias definidas de forma independiente en GWI, mutuamente excluyentes por tenencia de hijos de 6-18 años.",
+    "sharePct de cada persona = participación real de cada audiencia dentro del universo combinado (31.6% sin hijos / 68.4% con hijos), calculada directamente de los universos verificados.",
+    "Demografía, motivaciones, barreras, intereses digitales y medios de 'Bogotanos' (sin hijos) tomados 1:1 de esta audiencia real vía chat_gwi/explore_insight_gwi.",
+    "GWI solo devolvió con muestra suficiente 3 bandas de edad para 'Bogotanos' (25-34: 23.2%, 45-54: 27.5%, 55-64: 25.5%, que suman 76.2%); las bandas 16-24, 35-44 y 65+ no tuvieron muestra suficiente para desagregarse y se dejan en 0 en vez de inventar un valor.",
+    "Top ciudades de 'Bogotanos': la audiencia está definida por GWI como residente del Distrito Capital (Bogotá), así que la ciudad es 100% Bogotá D.C. por definición de la propia audiencia, no un dato adicional descubierto.",
+    "Demografía, motivaciones, barreras, intereses digitales y medios de 'BogHijos' (con hijos 6-18) tomados 1:1 de esta audiencia real vía chat_gwi/explore_insight_gwi (muestra de ~509 respuestas en la pregunta de género).",
+    "Bandas de edad de 'BogHijos' suman ~102% por redondeo propio de GWI (3.6 + 27 + 40 + 26 + 5.4); se dejan tal como las devolvió la herramienta, sin forzar el ajuste a 100%, en vez de inventar un ajuste.",
+    "El customer journey de ambas personas ubica estadísticas reales de comportamiento general (no necesariamente desglosadas por franja horaria exacta por GWI) en el bloque del día donde son más plausibles; los bloques sin ninguna cifra real disponible quedan con descripción genérica y sin actividades.",
+    "Las citas de ambas personas son placeholders pendientes de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial. Persona 'BogHijos' añadida el 2026-12-14 por la automatización diaria de GWI.",
   ],
   personas: [
     {
@@ -4239,7 +4243,7 @@ const CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927 = {
           { label: "Es una consumidora heavy de streaming, no solo de redes", detail: "Índice 138 en heavy user de streaming de música e índice 137 en streaming de video tipo Netflix — vale la pena activar pauta también dentro de esos entornos (audio ads, video pre-roll), no únicamente en redes sociales." },
         ]
       ),
-      sharePct: 100,
+      sharePct: 31.6,
       demographics: {
         genderSplit: { male: 40.1, female: 59.9 },
         ageBands: [
@@ -4284,6 +4288,182 @@ const CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927 = {
         daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "Instagram, Facebook, TikTok", "Recordatorio de preventa / checkout simplificado.", []),
         daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming y redes", "Netflix, Instagram", "CTA directo a compra con checkout de un clic.", []),
         daypart("Noche", "8 a 11 pm", "Casa", "Streaming de video y redes", "Netflix, Disney+, Instagram", "Últimas entradas / urgencia de compra.", []),
+      ],
+    },
+    {
+      id: "fan-carlosvives-boghijos-bogota",
+      name: "Diana Patricia Gómez",
+      archetype: "La Mamá Melómana",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en Bogotá o Cundinamarca y tiene hijos entre 6 y 18 años en casa. A diferencia de la bogotana sin hijos de esta misma base de fans, su conversión de interés a compra real es más alta (34% compró boletos de concierto en los últimos 3-6 meses), aunque buena parte de esa compra no pasa por el canal online: solo 15% compró específicamente en línea. Es una consumidora intensa de TV y streaming de música, con la pantalla compartida del hogar como ancla de consumo familiar.",
+      aiInsight: aiInsight(
+        "Cruza con la tendencia de consumo familiar compartido: a diferencia de la bogotana sin hijos de la misma base de fans (persona 'La Melómana Bogotana'), este segmento de padres de familia muestra una conversión de compra real más alta (34% compró boletos en los últimos 3-6 meses vs. 26% en la contraparte sin hijos), pero con una brecha marcada entre comprar por cualquier canal (34%) y comprar específicamente en línea (15%) — sugiere que la decisión de compra en esta audiencia pasa más por canales offline o grupales (taquilla, referidos familiares) que por el checkout digital directo.",
+        [
+          { label: "La familia compra, pero no solo en línea", detail: "34% compró boletos de concierto en los últimos 3-6 meses, pero solo 15% lo hizo específicamente en línea — casi la mitad de esa compra pasa por otro canal (taquilla física, referidos, grupos familiares) que una estrategia 100% digital puede no estar capturando." },
+          { label: "La TV grande sigue siendo el ancla de este hogar", detail: "91% usa el TV set para ver streaming/on-demand y 61% es heavy user de streaming de música — en un hogar con hijos, la pantalla compartida de la sala sigue siendo el medio dominante, no solo el celular individual." },
+          { label: "Interés más alto que el promedio, pero búsqueda activa aún moderada", detail: "Solo 30% está siempre en búsqueda de nuevos eventos de música en vivo (72% más que el padre de familia promedio, pero lejos de ser mayoría) — el contenido debe generar el descubrimiento, no asumir que esta audiencia ya está buscando activamente." },
+        ]
+      ),
+      sharePct: 68.4,
+      demographics: {
+        genderSplit: { male: 44.7, female: 55.3 },
+        ageBands: [
+          { label: "16-24", pct: 3.6 },
+          { label: "25-34", pct: 27 },
+          { label: "35-44", pct: 40 },
+          { label: "45-54", pct: 26 },
+          { label: "55-64", pct: 5.4 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Bogotá D.C. o Cundinamarca (criterio de definición de la audiencia)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesada en eventos en vivo como festivales de música", pct: 85 },
+        { label: "Le encanta apoyar artistas locales o ir a conciertos locales", pct: 46 },
+        { label: "Compró boletos de concierto en los últimos 3-6 meses", pct: 34 },
+        { label: "Planea comprar boletos en los próximos 3-6 meses", pct: 34 },
+        { label: "Siempre está en búsqueda de nuevos eventos de música en vivo", pct: 30 },
+      ],
+      barriers: [
+        { label: "De esa compra reciente, solo una fracción fue específicamente en línea (vs. 34% por cualquier canal)", pct: 15 },
+        { label: "22% dice que no siempre busca nuevos eventos de música en vivo", pct: 22 },
+        { label: "Prioriza un checkout rápido y sencillo — señal de fricción en el proceso de compra", pct: 48 },
+        { label: "Se declara sensible al precio", pct: 33 },
+      ],
+      digitalInterests: [
+        { label: "Usó un sitio o app de boletos/eventos en el último mes", index: 219 },
+        { label: "Interés en gadgets", index: 176 },
+        { label: "Usa redes sociales para hacer nuevos contactos", index: 141 },
+        { label: "Usa redes sociales para encontrar comunidades afines", index: 134 },
+        { label: "Usa redes sociales para encontrar contenido", index: 129 },
+        { label: "Interés en tecnología", index: 120 },
+      ],
+      media: [
+        { label: "Vio TV en vivo en el último mes", pct: 98 },
+        { label: "Usa el TV set para ver TV/streaming on-demand", pct: 91 },
+        { label: "Usó Spotify en el último mes", pct: 70 },
+        { label: "Heavy user de streaming de música", pct: 61 },
+        { label: "Transmite música todos los días o casi todos los días", pct: 52 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / llevando a los hijos al colegio", "Radio y redes", "Radio, WhatsApp", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo", "Streaming de música", "Spotify", "70% usó Spotify en el último mes — el streaming de música acompaña la rutina de la mañana/trabajo.", [
+          { label: "Usó Spotify en el último mes", pct: 70, index: 141 },
+        ]),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / casa", "Redes sociales", "Instagram, Facebook", "46% usa redes sociales para encontrar contenido y 28% para hacer nuevos contactos.", [
+          { label: "Usa redes sociales para encontrar contenido", pct: 46, index: 129 },
+          { label: "Usa redes sociales para hacer nuevos contactos", pct: 28, index: 141 },
+        ]),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Apps de tecnología y boletos", "Sitios/apps de boletos y eventos", "21% usó un sitio o app de boletos/eventos en el último mes — ventana de activación de venta directa.", [
+          { label: "Usó un sitio o app de boletos/eventos en el último mes", pct: 21, index: 219 },
+        ]),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa, con los hijos", "TV abierta", "TV set", "98% vio TV en vivo en el último mes — bloque familiar frente al televisor, sin índice específico reportado por GWI para esta cifra.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming de video y de música", "TV set, Spotify", "91% usa el TV set para ver streaming/on-demand y 61% es heavy user de streaming de música — la noche combina TV grande con streaming de música de fondo.", [
+          { label: "Usa el TV set para ver streaming/on-demand", pct: 91, index: 114 },
+          { label: "Heavy user de streaming de música", pct: 61, index: 152 },
+        ]),
+      ],
+    },
+  ],
+};
+
+const CASE_CARLOSVIVES_SANTANDER_GWI_AUTO_20261214 = {
+  id: "carlos-vives-fans-santander-colombia",
+  name: "Fans de Carlos Vives en Santander (Colombia)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-14)",
+  insightNote:
+    "Audiencia real de GWI ('Páramo (co) CarlosVives_Santander', audience_id 649a7813-bd3f-4e43-b9a1-aaa4b73e5045): residentes de Santander apasionados por un rango amplio de artistas de música latina/rock, interesados en eventos en vivo y que compraron o planean comprar boletos de concierto — recorte geográfico a Santander de la misma campaña 'CarlosVives' ya procesada para Bogotá (ver caso carlos-vives-fans-bogota-colombia).",
+  funnelSteps: [
+    { label: "Universo real de la audiencia 'CarlosVives_Santander' en GWI (333,504) sobre la población digital de Colombia (31.06M)", pct: 1.1 },
+  ],
+  footnotes: [
+    "1.1% ≈ universo real de la audiencia en GWI (333,504, verificado vía explore_insight_gwi sobre la pregunta de género) sobre la población digital total de Colombia (31.06M, ya usada en MARKETS).",
+    "Esta audiencia es un recorte geográfico (Santander) de la misma campaña 'CarlosVives' ya procesada para Bogotá. Se trata como un caso separado en vez de una segunda persona del caso de Bogotá porque no son mutuamente excluyentes con esa base de fans a nivel nacional — mismo patrón que 'champions-league-fans-bogota-colombia'.",
+    "Muestra pequeña para esta audiencia (~65 respuestas en la pregunta de género); los resultados deben leerse con esa limitación en mente, especialmente por franja de edad.",
+    "GWI no devolvió una desagregación de edad más fina que 'aged 16-64' con muestra suficiente para esta audiencia; las bandas de edad se dejan en 0 en vez de inventar una distribución.",
+    "Top ciudades: la audiencia está definida por GWI como residente del departamento de Santander, así que la ubicación es 100% Santander por definición de la propia audiencia, no un dato adicional descubierto.",
+    "Demografía, motivaciones, barreras, intereses digitales y medios tomados 1:1 de esta audiencia real vía chat_gwi/explore_insight_gwi.",
+    "El customer journey distribuye estadísticas reales de comportamiento general (no desglosadas por franja horaria exacta por GWI) en el bloque del día donde son más plausibles.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "fan-carlos-vives-santander",
+      name: "Laura Ximena Rueda",
+      archetype: "La Melómana Santandereana",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en Santander y su identidad gira alrededor de la música: prefiere un rango amplio de artistas, apoya a los músicos locales y es mayoritariamente mujer (62%). Su interés declarado en eventos en vivo es casi unánime (91%), pero —igual que en la base de fans de Bogotá— la compra real de boletos se queda muy por debajo de ese interés, y de esa compra, solo una fracción pasa específicamente por canales en línea.",
+      aiInsight: aiInsight(
+        "Cruza con la misma brecha estructural entre pasión declarada y compra real que aparece en la base de fans de Bogotá: 91% se declara interesada en eventos como festivales de música, pero solo 28% compró boletos en los últimos 3-6 meses, y de esa compra apenas 19% fue específicamente en línea — la oportunidad de medios está en cerrar ese tramo final del funnel con canales mixtos (online + taquilla/referidos), no en generar más interés, que ya es casi universal.",
+        [
+          { label: "El cuello de botella es la conversión, no el descubrimiento", detail: "Con 91% de interés declarado y solo 28% de compra reciente, la mayoría del interés se pierde antes del checkout — un checkout rápido y sencillo (49% lo prioriza al comprar online) puede convertir más que más awareness." },
+          { label: "La compra real no es solo digital", detail: "De ese 28% que compró boletos, apenas 19% lo hizo específicamente en línea — una parte de la conversión pasa por canales offline que una estrategia 100% digital puede no estar capturando." },
+          { label: "Cree en la música como agente de cambio, no solo entretenimiento", detail: "73% cree que la música puede ser un agente poderoso de cambio social — el mensaje de marca puede apoyarse en causas y comunidad, no solo en el line-up del artista." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 37.9, female: 62.1 },
+        ageBands: [
+          { label: "16-24", pct: 0 },
+          { label: "25-34", pct: 0 },
+          { label: "35-44", pct: 0 },
+          { label: "45-54", pct: 0 },
+          { label: "55-64", pct: 0 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Santander (criterio de definición de la audiencia)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesada en eventos en vivo como festivales de música", pct: 91 },
+        { label: "Le encanta apoyar artistas locales o ir a conciertos locales", pct: 46 },
+        { label: "Cree que la música puede ser un agente poderoso de cambio social", pct: 73 },
+        { label: "Le gusta la música de una amplia variedad de países", pct: 65 },
+      ],
+      barriers: [
+        { label: "Solo compró boletos de concierto en los últimos 3-6 meses pese al 91% de interés declarado", pct: 28 },
+        { label: "De esa compra, solo una fracción fue específicamente en línea", pct: 19 },
+        { label: "Prioriza un checkout rápido y sencillo — señal de fricción en el proceso de compra", pct: 49 },
+      ],
+      digitalInterests: [
+        { label: "Encuentra fácil descubrir nueva música", index: 149 },
+        { label: "Disfruta buscar nuevos artistas, bandas o canciones", index: 159 },
+        { label: "Usa internet para acceder o escuchar música", index: 119 },
+        { label: "Planea comprar boletos de concierto en los próximos 3-6 meses", index: 235 },
+      ],
+      media: [
+        { label: "Navega redes sociales todos los días o casi todos los días", pct: 68 },
+        { label: "Usa Instagram diario", pct: 23 },
+        { label: "Usa Facebook diario", pct: 26 },
+        { label: "Ve streaming todos los días o casi todos los días", pct: 32 },
+        { label: "Usó YouTube en el último mes", pct: 74 },
+        { label: "Es usuaria media de radio", pct: 23 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes y radio", "Instagram, Facebook, radio", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo", "Streaming y redes sociales", "Streaming de video, Instagram", "68% navega redes todos los días o casi todos los días y 32% ve streaming con esa misma frecuencia.", [
+          { label: "Navega redes sociales todos los días o casi todos los días", pct: 68, index: 109.8 },
+          { label: "Ve streaming todos los días o casi todos los días", pct: 32, index: 114 },
+        ]),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Búsqueda de música", "Apps de música", "63% encuentra fácil descubrir nueva música — momento de exploración musical activa.", [
+          { label: "Encuentra fácil descubrir nueva música", pct: 63, index: 149 },
+        ]),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Instagram y Facebook", "Instagram, Facebook", "23% usa Instagram diario y 26% usa Facebook diario.", [
+          { label: "Usa Instagram diario", pct: 23, index: 103.2 },
+          { label: "Usa Facebook diario", pct: 26, index: 109.3 },
+        ]),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "YouTube", "YouTube", "74% usó YouTube en el último mes — bloque de consumo de video bajo demanda.", [
+          { label: "Usó YouTube en el último mes", pct: 74, index: 128 },
+        ]),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming en laptop/desktop y radio", "Laptop/desktop, radio", "49% usa laptop o desktop para ver TV/streaming on-demand y 23% es usuaria media de radio.", [
+          { label: "Usa laptop/desktop para ver TV/streaming on-demand", pct: 49, index: 168 },
+          { label: "Es usuaria media de radio", pct: 23, index: 130 },
+        ]),
       ],
     },
   ],
@@ -7413,7 +7593,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_CARLOSVIVES_SANTANDER_GWI_AUTO_20261214],
   },
   {
     id: "deportes",

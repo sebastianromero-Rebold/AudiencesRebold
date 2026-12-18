@@ -7399,6 +7399,286 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
 };
 
 // ---------------------------------------------------------------------------
+// CASO — COMPRADORES TECH/HOGAR BODEGA AURRERA (México) — borrador automático GWI
+// ---------------------------------------------------------------------------
+const CASE_BODEGA_AURRERA_TECH_MEXICO_GWI_AUTO_20261218 = {
+  id: "bodega-aurrera-tech-mexico",
+  name: "Compradores de tecnología y hogar con intención de compra (Bodega Aurrera, México)",
+  market: "MEX",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-18)",
+  insightNote:
+    "Audiencia real de GWI ('GrupoWalmart>BA>Comprador habitual con Intención de compra V3 (1)', audience_id ac1db435-c31f-4400-9b2f-a1acd66f7d37): mexicanos que planean comprar o compraron dispositivos electrónicos, electrodomésticos o muebles en los últimos 3-6 meses y compran en Bodega Aurrera semanalmente, mensualmente o con menor frecuencia.",
+  funnelSteps: [
+    { label: "Planean comprar o compraron electrónicos/electrodomésticos/muebles en 3-6 meses y compran en Bodega Aurrera (México)", pct: 85.1 },
+  ],
+  footnotes: [
+    "85.1% = universo real de GWI (~66.41M, suma de 33.93M mujeres + 32.48M hombres, verificado vía explore_insight_gwi) sobre la población digital de México (78.05M, MARKETS). El criterio 'compra en Bodega Aurrera semanalmente, mensualmente o con menor frecuencia' es muy amplio (incluye compradores ocasionales), lo que explica un universo tan grande.",
+    "Demografía (género exacto, generación), intereses digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "GWI no devolvió desglose por ciudad para esta audiencia.",
+    "Las 'barreras de compra' que devolvió GWI para esta audiencia correspondían a un cruce con profesionales de negocios B2B (dataset GWI Work), no relevante para un comprador de hogar — se omiten del perfil salvo el dato de sensibilidad al precio (32%), que sí aplica a toda la audiencia.",
+    "Customer journey: GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — los 6 bloques quedan con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas (salvo el bloque Noche, con el dato real de consumo de Liga MX en streaming).",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "comprador-bodega-aurrera-mexico",
+      name: "Mariana Gómez",
+      archetype: "La Cazadora Omnicanal de Ofertas",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Mexicana que ya decidió renovar algo de tecnología, electrodomésticos o muebles en el corto plazo y compra habitualmente en Bodega Aurrera, aunque sin lealtad exclusiva: también compra en Walmart, Coppel y Soriana según la oferta. Es consciente del precio, pero su consumo de entretenimiento (música, cine, TV, streaming) es alto y constante.",
+      aiInsight: aiInsight(
+        "Cruza con la tendencia de 'retail sin fronteras de marca': esta audiencia compra indistintamente en Walmart (58%), Coppel (40%) y Soriana (39%) en el mismo trimestre — la lealtad no es al banner sino a la oferta puntual, así que competir solo con branding de marca retail tiene poco efecto frente a mensajes de descuento bien cronometrados.",
+        [
+          { label: "El cross-shopping es la norma, no la excepción", detail: "Con 58%/40%/39% de superposición entre tres retailers distintos en 3 meses, ninguna cadena tiene exclusividad real sobre esta audiencia — el presupuesto de medios debe pensarse por categoría de producto y momento de decisión, no por lealtad de marca de la tienda." },
+          { label: "Interés de entretenimiento como gancho de bundle", detail: "63% interés en tecnología, 73% en música y 71% en cine — una campaña de electrónicos/TV que se apoye en contenido de entretenimiento (streaming, música) tiene más resonancia que un mensaje puramente funcional de precio." },
+          { label: "El streaming deportivo local es un canal subutilizado", detail: "25% ve la Liga MX en vivo por streaming y 19% usa Mercado Play — dos canales más baratos y menos saturados que Instagram/Facebook para pautar durante temporada de fútbol." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 48.9, female: 51.1 },
+        ageBands: [
+          { label: "Generación X", pct: 30 },
+          { label: "Millennials (Gen Y)", pct: 33 },
+          { label: "Generación Z", pct: 36 },
+        ],
+        topCities: [{ city: "México — sin desagregación por ciudad disponible en GWI", pct: 100 }],
+      },
+      motivations: [
+        { label: "Valora descuentos por comprar más de un producto", pct: 17 },
+        { label: "Interés en tecnología", pct: 63 },
+        { label: "Interés en cocina", pct: 65 },
+        { label: "Interés en música", pct: 73 },
+        { label: "Interés en cine", pct: 71 },
+      ],
+      barriers: [
+        { label: "Se considera consciente del precio", pct: 32 },
+      ],
+      digitalInterests: [
+        { label: "Prefiere comprar por internet", pct: 50 },
+        { label: "Compró en Walmart en los últimos 3 meses", pct: 58 },
+        { label: "Compró en Coppel en los últimos 3 meses", pct: 40 },
+        { label: "Compró en Soriana en los últimos 3 meses", pct: 39 },
+        { label: "Más interés en esports que el promedio", index: 108 },
+      ],
+      media: [
+        { label: "Usó redes sociales en el último mes", pct: 99 },
+        { label: "Usa principalmente redes sociales para buscar marcas/productos", pct: 53 },
+        { label: "Usa TV para ver TV en vivo o canales", pct: 84 },
+        { label: "Usa internet para ver videos, series o películas", pct: 59 },
+        { label: "Usuario intensivo de streaming (Netflix, Hulu)", pct: 40 },
+        { label: "Usó Mercado Play en el último mes", pct: 19 },
+        { label: "Usó Claro Video en el último mes", pct: 16 },
+        { label: "Ve partidos de Liga MX en vivo por streaming", pct: 25 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes sociales, radio", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo / casa", "Redes sociales", "Instagram, Facebook, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Trabajo / comercio", "Redes sociales, búsqueda", "Google, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa / comercio (Bodega Aurrera, Walmart, Coppel, Soriana)", "TV, streaming", "TV abierta, Mercado Play, Claro Video", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "TV, streaming, Liga MX en vivo", "TV, Mercado Play, Claro Video", "25% ve partidos de Liga MX en vivo por streaming — canal natural de este bloque.", [
+          { label: "Ve partidos de Liga MX en vivo por streaming", pct: 25, index: 106 },
+        ]),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// CASO — EARLY ADOPTERS TCL (México) — borrador automático GWI
+// ---------------------------------------------------------------------------
+const CASE_TCL_TECH_EARLY_ADOPTERS_MEXICO_GWI_AUTO_20261218 = {
+  id: "tcl-tech-early-adopters-mexico",
+  name: "Early adopters de tecnología (TCL, México)",
+  market: "MEX",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-18)",
+  insightNote:
+    "Audiencia real de GWI ('TCL>TCL>Institucional', audience_id a834cce1-3aca-433e-bd99-25968111c5d6): mexicanos de 16 a 54 años interesados en tecnología/gadgets, que confían en usar tecnología nueva, compran productos apenas salen, siguen tendencias tecnológicas, disfrutan probar cosas primero o investigan productos en línea antes de comprarlos.",
+  funnelSteps: [
+    { label: "Interés en tecnología + perfil de early adopter (confianza, compra temprana, investigación online), 16-54 años (México)", pct: 47.3 },
+  ],
+  footnotes: [
+    "47.3% = universo real de GWI (~36.91M, suma de 21.46M hombres + 15.46M mujeres, verificado vía explore_insight_gwi) sobre la población digital de México (78.05M, MARKETS).",
+    "Demografía, motivaciones, barreras, intereses digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "Ciudades: GWI solo devolvió Distrito Federal (16%) y Querétaro (2%) con datos suficientes; el resto no se desagregó.",
+    "Varias cifras de motivaciones/barreras que devolvió GWI para esta audiencia venían cruzadas con el subgrupo de 'profesionales de negocios responsables de decisiones de compra de hardware/software' dentro de la misma audiencia (dataset GWI Work) — se usan porque GWI confirmó que corresponden a personas de esta audiencia, no a una población externa.",
+    "Customer journey: GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — los 6 bloques quedan con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas (salvo el bloque Noche, con el dato real de consumo de Liga MX en streaming).",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "early-adopter-tcl-mexico",
+      name: "Diego Hernández",
+      archetype: "El Early Adopter Pragmático",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Mexicano de 16 a 54 años que se identifica como early adopter de tecnología: compra productos apenas salen, sigue tendencias y confía en su capacidad de usar tecnología nueva. Pese a su perfil 'innovador', sus criterios reales de compra son muy prácticos: precio, facilidad de uso, confiabilidad del proveedor y seguridad de los datos pesan tanto como la novedad.",
+      aiInsight: aiInsight(
+        "Cruza con la paradoja del 'early adopter prudente': se autodefine como pionero tecnológico (96% interés en tecnología, compra apenas sale el producto), pero al momento de decidir prioriza precio (63%), facilidad de uso (64%) y confiabilidad del proveedor (65%) casi tanto como la innovación misma — el mensaje de marca no puede ser solo 'lo nuevo primero', tiene que resolver también la ansiedad práctica de la compra.",
+        [
+          { label: "Novedad + confianza, no novedad sola", detail: "65% considera muy importante que el proveedor sea confiable y 55% valora que tenga reputación de innovador — ambos mensajes deben coexistir en la comunicación, no competir." },
+          { label: "La seguridad de datos es un argumento de venta real", detail: "69% de este grupo considera de suma importancia proteger los datos de su empresa — para una marca de hardware/TV conectada, el argumento de privacidad/seguridad puede diferenciar frente a competidores más baratos." },
+          { label: "Gaming como terreno fértil cruzado con tecnología", detail: "58% tiene interés en gaming y 23% en esports (52% más que el promedio) — el solapamiento entre 'amante de la tecnología' y 'gamer' sugiere que especificaciones de pantalla/latencia pueden ser un diferenciador de producto más persuasivo que el precio solo." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 58.1, female: 41.9 },
+        ageBands: [
+          { label: "16-24", pct: 27 },
+          { label: "25-34", pct: 29 },
+          { label: "35-44", pct: 25 },
+          { label: "45-54", pct: 19 },
+        ],
+        topCities: [
+          { city: "Distrito Federal", pct: 16 },
+          { city: "Querétaro", pct: 2 },
+        ],
+      },
+      motivations: [
+        { label: "Considera muy importante la facilidad de uso", pct: 64 },
+        { label: "Considera muy importante mejorar la productividad/eficiencia", pct: 66 },
+        { label: "Considera muy importante el precio al comprar tecnología", pct: 63 },
+        { label: "Valora la reputación del proveedor como innovador", pct: 55 },
+        { label: "Valora la reputación del proveedor como experto/líder", pct: 53 },
+      ],
+      barriers: [
+        { label: "Prioriza reducir costos al comprar tecnología", pct: 63 },
+        { label: "Considera muy importante la seguridad de los datos", pct: 69 },
+        { label: "Considera muy importante que el proveedor sea confiable", pct: 65 },
+        { label: "Presupuesto limitado como reto de compra B2B", pct: 30 },
+      ],
+      digitalInterests: [
+        { label: "Interés en tecnología", pct: 96 },
+        { label: "Interés en gadgets", pct: 25 },
+        { label: "Interés en computadoras/programación", pct: 46 },
+        { label: "Interés en gaming", pct: 58 },
+        { label: "Interés en esports", pct: 23 },
+      ],
+      media: [
+        { label: "Usó redes sociales en el último mes", pct: 100 },
+        { label: "Usa principalmente redes sociales para buscar marcas/productos", pct: 64 },
+        { label: "Usa TV para ver TV en vivo o canales", pct: 85 },
+        { label: "Usa internet para ver videos, programas o películas", pct: 62 },
+        { label: "Usuario intensivo de streaming (Netflix, Hulu)", pct: 43 },
+        { label: "Usó Mercado Play en el último mes", pct: 21 },
+        { label: "Ve partidos de Liga MX en vivo por streaming", pct: 28 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes sociales, noticias tech", "Instagram, X, apps de noticias tech", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo", "Redes sociales, búsqueda", "Google, LinkedIn", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Trabajo", "Reviews y foros tech", "YouTube, foros, redes sociales", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Gaming, streaming", "Consola/PC, Mercado Play", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "TV, streaming, gaming", "TV, Netflix, Liga MX streaming", "28% ve partidos de Liga MX en vivo por streaming — canal natural de este bloque.", [
+          { label: "Ve partidos de Liga MX en vivo por streaming", pct: 28, index: 119 },
+        ]),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// CASO — GAMERS MULTIPLATAFORMA LENOVO (España) — borrador automático GWI
+// ---------------------------------------------------------------------------
+const CASE_LENOVO_GAMERS_ESPANA_GWI_AUTO_20261218 = {
+  id: "lenovo-gamers-espana",
+  name: "Gamers multiplataforma (Lenovo, España)",
+  market: "ESP",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-18)",
+  insightNote:
+    "Audiencia real de GWI ('Lenovo>Lenovo>Gamers', audience_id f80399eb-9d07-44de-b7f2-d33685637ce5): españoles que usan distintos dispositivos para jugar y dedican diferentes cantidades de tiempo a las consolas.",
+  funnelSteps: [
+    { label: "Gamers multiplataforma (consolas + otros dispositivos), España", pct: 35.5 },
+  ],
+  footnotes: [
+    "35.5% = universo real de GWI (~13.57M, suma de 7.99M hombres + 5.58M mujeres, verificado vía explore_insight_gwi) sobre la población digital de España (38.2M, MARKETS).",
+    "Demografía, motivaciones de juego, barreras/frustraciones, intereses digitales y medios verificados 1:1 vía chat_gwi sobre esta audiencia real.",
+    "GWI no devolvió ciudades ni rangos de edad estándar (16-24, 25-34...) para esta audiencia, solo el desglose de género.",
+    "Customer journey: a diferencia de otros casos recientes, GWI sí devolvió franjas horarias reales de juego para esta audiencia (pregunta específica de 'time of day'). Esas franjas reales (9am-mediodía fin de semana, mediodía-2pm fin de semana, 5-7pm entre semana, 7-10pm entre semana, 10pm-medianoche entre semana) no coinciden exactamente con los 6 bloques fijos de la app — se asignaron al bloque más cercano y se aclara la franja horaria real de GWI en el texto de cada bloque con datos. Los bloques sin franja GWI razonablemente cercana (inicio de la mañana, la tarde) quedan genéricos.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "gamer-multiplataforma-espana",
+      name: "Pablo Serrano",
+      archetype: "El Gamer de Desconexión Nocturna",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Español que juega en distintos dispositivos (consola, PC, móvil) sobre todo por diversión y para desconectar, no por competir. Es un gamer mayoritariamente casual-social: la frustración le llega más por el rendimiento técnico del juego o el dispositivo que por el nivel de dificultad, y juega sobre todo por las noches entre semana y los fines de semana.",
+      aiInsight: aiInsight(
+        "Cruza con la tendencia de 'gaming como descompresión, no como deporte': solo 12% juega para competir online, mientras 61% juega por diversión y 49% para relajarse/desconectar — un mensaje de marca centrado en specs competitivas (fps, ranking) tiene menos resonancia aquí que uno centrado en la experiencia fluida y sin fricciones.",
+        [
+          { label: "La frustración es técnica, no solo de diseño de juego", detail: "29% se frustra cuando el juego no corre con fluidez en su dispositivo (el frustrador #1, por encima incluso de la dificultad del juego) — para una marca de hardware como Lenovo, el argumento de rendimiento/fluidez pesa más que el de gráficos o potencia bruta." },
+          { label: "La ventana de medios es nocturna y de fin de semana", detail: "41% juega de 7 a 10 pm entre semana y 39% en ese mismo horario los fines de semana — la pauta digital dirigida a este público rinde más concentrada en el prime time nocturno que en horario laboral." },
+          { label: "El segundo pantalla social es un hábito ya instalado", detail: "65% usa redes sociales mientras ve TV en línea y 50% juega mientras ve TV — una campaña de doble pantalla (red social + contenido en vivo) puede alcanzar a este gamer sin competir directamente por su atención principal." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 58.9, female: 41.1 },
+        ageBands: [{ label: "España — GWI no devolvió desglose de edad por rango estándar para esta audiencia", pct: 100 }],
+        topCities: [{ city: "España — sin desagregación por ciudad disponible en GWI", pct: 100 }],
+      },
+      motivations: [
+        { label: "Juega por diversión", pct: 61 },
+        { label: "Juega para pasar el tiempo", pct: 52 },
+        { label: "Juega para relajarse y desconectar", pct: 49 },
+        { label: "Juega para entrenar la mente", pct: 27 },
+        { label: "Juega para evadirse de la realidad", pct: 25 },
+      ],
+      barriers: [
+        { label: "Se frustra cuando el juego no funciona con fluidez en su dispositivo", pct: 29 },
+        { label: "Se frustra cuando un juego es demasiado difícil", pct: 28 },
+        { label: "Se frustra por anuncios y ventanas emergentes intrusivas", pct: 28 },
+        { label: "Se frustra cuando progresar en el juego resulta demasiado caro", pct: 23 },
+        { label: "Se frustra por comunidades tóxicas o acoso", pct: 18 },
+      ],
+      digitalInterests: [
+        { label: "Interés en videojuegos", pct: 58 },
+        { label: "Interés en esports", pct: 19 },
+        { label: "Interés en tecnología", pct: 57 },
+        { label: "Interés en informática/programación", pct: 40 },
+        { label: "Accede a internet desde 5 dispositivos o más", pct: 27 },
+      ],
+      media: [
+        { label: "Usa redes sociales a diario o casi a diario", pct: 62 },
+        { label: "Usa redes sociales mientras ve TV en línea", pct: 65 },
+        { label: "Juega en línea mientras ve la TV", pct: 50 },
+        { label: "Vio servicios de streaming a diario o casi a diario", pct: 38 },
+        { label: "Usa un televisor para ver TV en directo o canales", pct: 83 },
+        { label: "Vio canales de TV abierta a diario o casi a diario", pct: 44 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes sociales", "Instagram, X", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Casa (fin de semana) / trabajo-estudio", "Gaming casual, redes sociales", "Móvil, consola", "12% de los gamers juega de 9 am a mediodía los fines de semana (franja real de GWI).", [
+          { label: "Juega de 9 am a mediodía (fin de semana)", pct: 12, index: 123 },
+        ]),
+        daypart("Medio día", "12 m a 3 pm", "Casa (fin de semana) / trabajo-estudio", "Gaming casual", "Móvil, consola", "15% de los gamers juega de mediodía a 2 pm los fines de semana (franja real de GWI).", [
+          { label: "Juega de mediodía a 2 pm (fin de semana)", pct: 15, index: 137 },
+        ]),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / estudio / transporte", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Gaming, TV", "Consola, PC, TV", "24% de los gamers juega de 5 a 7 pm entre semana (franja real de GWI, parcialmente dentro de este bloque).", [
+          { label: "Juega de 5 a 7 pm entre semana", pct: 24, index: 122 },
+        ]),
+        daypart("Noche", "8 a 11 pm", "Casa", "Gaming, TV, redes sociales en segunda pantalla", "Consola, PC, TV, redes sociales", "41% de los gamers juega de 7 a 10 pm entre semana — la franja de mayor concentración de la audiencia (franja real de GWI, con cola hacia este bloque).", [
+          { label: "Juega de 7 a 10 pm entre semana", pct: 41, index: 123 },
+          { label: "Juega de 10 pm a medianoche entre semana", pct: 27, index: 107 },
+        ]),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
 const CATEGORIES = [
@@ -7439,7 +7719,7 @@ const CATEGORIES = [
       { id: "sigueMarcas", label: "Sigue marcas o creadores de moda" },
       { id: "sensibilidadPrecio", label: "Alta sensibilidad a precio / reseñas" },
     ],
-    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020],
+    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020, CASE_BODEGA_AURRERA_TECH_MEXICO_GWI_AUTO_20261218],
   },
   {
     id: "fintech",
@@ -7491,7 +7771,7 @@ const CATEGORIES = [
       { id: "pagaPremiumMarca", label: "Dispuesto a pagar premium por marca" },
       { id: "compraPorNecesidad", label: "Compra por necesidad/durabilidad, no por hype" },
     ],
-    cases: [CASE_CONSUMER_TECH, CASE_TECNOMOBILE_GWI_AUTO_20260924, CASE_ASUS_LATAM_GWI_AUTO_20261015],
+    cases: [CASE_CONSUMER_TECH, CASE_TECNOMOBILE_GWI_AUTO_20260924, CASE_ASUS_LATAM_GWI_AUTO_20261015, CASE_TCL_TECH_EARLY_ADOPTERS_MEXICO_GWI_AUTO_20261218],
   },
   {
     id: "gaming",
@@ -7504,7 +7784,7 @@ const CATEGORIES = [
       { id: "compraDlcSuscripciones", label: "Compra contenido/DLC o suscripciones gaming" },
       { id: "juegaMobileCasual", label: "Juega en mobile en sesiones cortas" },
     ],
-    cases: [CASE_GAMING],
+    cases: [CASE_GAMING, CASE_LENOVO_GAMERS_ESPANA_GWI_AUTO_20261218],
   },
   {
     id: "lujo",
@@ -7599,4 +7879,7 @@ const PERSONA_RELATED_TRAITS = {
   "usuario-mastercard-colombia": ["usaAppsFin", "migraEfectivo"],
   "usuario-visa-colombia": ["abiertoCambiar", "pruebaMultiples"],
   "entusiasta-cultural-colombia-nacional": ["afinidadGenero", "turismo"],
+  "comprador-bodega-aurrera-mexico": ["compraOnline", "sensibilidadPrecio"],
+  "early-adopter-tcl-mexico": ["compraGadgetsAnual", "sigueReviewsTech"],
+  "gamer-multiplataforma-espana": ["juegaSemanal", "sigueEsports"],
 };

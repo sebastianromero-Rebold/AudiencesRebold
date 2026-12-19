@@ -7399,6 +7399,241 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
 };
 
 // ---------------------------------------------------------------------------
+// CASO — CONQUILLA, FESTIVAL DE EVENTOS EN VIVO (Atlántico, Colombia)
+// Borrador automático GWI — combina 2 audiencias reales de la misma campaña
+// "Corferias>Conquilla", segmentadas por edad.
+// ---------------------------------------------------------------------------
+const CASE_CONQUILLA_ATLANTICO_GWI_AUTO_20261219 = {
+  id: "conquilla-eventos-atlantico-colombia",
+  name: "Festival Conquilla — audiencia de eventos en vivo (Atlántico, Colombia)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-19)",
+  insightNote:
+    "2 audiencias reales de GWI de la campaña 'Corferias>Conquilla' (Atlántico, Colombia), segmentadas por edad: Conocedores (28-64) y Aventureros (18-24).",
+  funnelSteps: [
+    { label: "Interés en eventos en vivo / festivales de música, residentes en Atlántico (Colombia)", pct: 2.6 },
+  ],
+  footnotes: [
+    "Combina 2 audiencias reales de GWI de la misma campaña 'Corferias>Conquilla': 'Corferias>Conquilla>Conocedores' (audience_id dbbf2adb-e91c-4720-a8f3-e8bb30fe02d6, 28-64 años, universo 612,226) y 'Corferias>Conquilla>Aventureros' (audience_id 79e794cd-0073-4de5-a21e-2efb38878029, 18-24 años, universo 193,899), ambas residentes en el departamento de Atlántico, Colombia — verificado vía explore_insight_gwi.",
+    "El 2.6% del mapa de demanda está calculado sobre la población digital total de Colombia (31.06M, MARKETS: suma de los 2 universos, 806,125 / 31,060,000), no sobre la población de Atlántico específicamente, porque GWI no entregó el universo digital del departamento por separado.",
+    "Demografía, motivaciones, intereses digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de cada audiencia.",
+    "GWI no devolvió barreras o frenos específicos para ninguna de las 2 audiencias — no se inventaron cifras para ese campo.",
+    "GWI no devolvió desglose por ciudad, solo a nivel de departamento (Atlántico).",
+    "El customer journey usa datos reales de franjas horarias de consumo de TV internacional (vía chat_gwi), pero sin índice de afinidad confirmado vía explore_insight_gwi — esas cifras se mencionan en la narrativa de cada bloque ('activacion') y no como actividades estructuradas (pct/index), siguiendo la regla de no inventar cifras de actividades sin verificar.",
+    "La cita de cada persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "conocedor-eventos-atlantico-colombia",
+      name: "Marcela Pacheco",
+      archetype: "La Conocedora Cultural Costeña",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Adulta de 28 a 64 años en el departamento de Atlántico con interés consolidado en eventos en vivo y festivales de música. Prioriza gastar en experiencias sobre productos, consume TV internacional de forma intensa y usa las redes sociales activamente como segunda pantalla mientras ve televisión.",
+      aiInsight: aiInsight(
+        "Cruza con la tendencia de 'experiencialismo adulto costeño': este segmento 28-64 ya no compra boletos por impulso, prioriza gastar en experiencias (70%) sobre productos, consume TV internacional de forma intensa en las franjas de media mañana y tarde-noche, y usa activamente redes sociales como segunda pantalla (79%) mientras ve TV — la pauta más eficiente combina TV paga/streaming con retargeting simultáneo en redes durante esas mismas franjas.",
+        [
+          { label: "TV paga como ventana de alcance real", detail: "85% usa un televisor para ver canales en vivo y 78% lo usa también para streaming bajo demanda — un patrón de 'doble uso' del televisor que hace rentable combinar spots en TV paga con pauta programática dirigida al mismo hogar." },
+          { label: "La segunda pantalla es el gancho, no la distracción", detail: "79% usa redes sociales mientras ve TV — la activación más eficiente no compite con la TV, la acompaña: contenido sincronizado en redes durante los bloques de mayor consumo (9am-12m y 5-7pm) multiplica el alcance sin presupuesto adicional de medios." },
+          { label: "Sin barreras reportadas, la oportunidad es awareness, no fricción", detail: "GWI no devolvió barreras de compra o asistencia para este segmento — a diferencia de audiencias con fricción de precio o logística, aquí el reto no es remover objeciones sino ganar top-of-mind temprano, dado que solo 17% está 'siempre pendiente' de nuevos eventos." },
+        ]
+      ),
+      sharePct: 76,
+      demographics: {
+        genderSplit: { male: 49, female: 51 },
+        ageBands: [
+          { label: "16-24", pct: 20 },
+          { label: "25-34", pct: 27 },
+          { label: "35-44", pct: 26 },
+          { label: "45-54", pct: 19 },
+          { label: "55-64", pct: 7.8 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Atlántico (departamento) — sin desagregación por ciudad disponible en GWI", pct: 100 }],
+      },
+      motivations: [
+        { label: "Prefiere gastar dinero en experiencias (vs. productos nuevos)", pct: 70 },
+        { label: "Interés en la música", pct: 76 },
+        { label: "Disfruta apoyar artistas locales o asistir a conciertos locales", pct: 33 },
+        { label: "Interés en museos y galerías", pct: 39 },
+      ],
+      barriers: [],
+      digitalInterests: [
+        { label: "Usa redes sociales como segunda pantalla mientras ve TV", pct: 79 },
+        { label: "Ha usado 5 o más redes sociales distintas", pct: 44 },
+        { label: "Interés en tecnología", pct: 71 },
+        { label: "Usa redes para encontrar comunidades afines", pct: 22 },
+        { label: "Usa TikTok a diario", pct: 22 },
+      ],
+      media: [
+        { label: "Usa un TV set para ver canales en vivo", pct: 85 },
+        { label: "Usa un TV para streaming bajo demanda", pct: 78 },
+        { label: "Streaming intensivo (Netflix, Hulu)", pct: 41 },
+        { label: "Radio (uso intensivo)", pct: 33 },
+        { label: "Usó redes sociales en el último mes", pct: 99 },
+        { label: "Instagram a diario", pct: 25 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "TV internacional, radio", "TV abierta, radio matutina", "Bajo consumo de TV internacional en este bloque (34% la ve temprano en la mañana) — no es la franja prioritaria de activación.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Casa / trabajo", "TV internacional", "TV paga / streaming", "Uno de los bloques de mayor consumo de canales internacionales (41%-62% los ve en esta franja) — ventana útil para pauta en TV paga/streaming.", []),
+        daypart("Medio día", "12 m a 3 pm", "Trabajo / restaurantes", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / casa", "TV internacional, redes", "TV paga, Instagram", "40%-45% prefiere ver canales internacionales en esta franja (2-5pm).", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV internacional, segunda pantalla", "TV + redes sociales simultáneas", "50%-55% ve canales internacionales entre 5-7pm, con alto uso simultáneo de redes como segunda pantalla (79% en general usa redes mientras ve TV).", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming, radio", "Netflix/Hulu, radio", "Sin dato específico de GWI para este bloque horario; 41% es usuario intensivo de streaming como Netflix/Hulu en general.", []),
+      ],
+    },
+    {
+      id: "aventurera-eventos-atlantico-colombia",
+      name: "Valentina Campo",
+      archetype: "La Exploradora Festivalera Costeña",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Joven de 18 a 24 años en el departamento de Atlántico, nativa digital con TikTok como su plataforma favorita. Descubre música nueva con facilidad, sigue activamente a los artistas que le gustan y concentra su consumo de medios en la tarde-noche.",
+      aiInsight: aiInsight(
+        "Cruza con la tendencia de 'descubrimiento musical nativo digital': a diferencia del segmento adulto de la misma campaña, estos jóvenes de 18-24 declaran TikTok como su red favorita (42%, muy por encima del promedio de su mercado) y la usan activamente para descubrir música y mantenerse informados — el canal de activación más natural no es la TV tradicional sino contenido corto y viral alineado al line-up del evento.",
+        [
+          { label: "TikTok no es solo entretenimiento, es su fuente de noticias", detail: "66% de los usuarios de TikTok de este grupo lo usa para 'mantenerse al día con las noticias y el mundo' — anunciar el lineup o la preventa ahí tiene una lectura informativa, no solo promocional, lo que puede mejorar el recall del mensaje." },
+          { label: "Descubrimiento de música como motivador central", detail: "59% dice que le resulta fácil descubrir música nueva y 55% disfruta buscar nuevos artistas — el contenido de activación debería priorizar 'descubrir quién toca' sobre 'quién ya conocen', a diferencia de campañas basadas solo en el headliner." },
+          { label: "La franja de mayor consumo es la tarde-noche, no la mañana", detail: "73% ve contenido internacional entre 5-7pm (el pico más alto del día para este grupo) — coordinar el lanzamiento de contenido pagado en esa franja aprovecha un momento de atención ya elevado en vez de competir con la rutina matutina." },
+        ]
+      ),
+      sharePct: 24,
+      demographics: {
+        genderSplit: { male: 39, female: 61 },
+        ageBands: [
+          { label: "16-24", pct: 100 },
+          { label: "25-34", pct: 0 },
+          { label: "35-44", pct: 0 },
+          { label: "45-54", pct: 0 },
+          { label: "55-64", pct: 0 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Atlántico (departamento) — sin desagregación por ciudad disponible en GWI", pct: 100 }],
+      },
+      motivations: [
+        { label: "Prefiere gastar dinero en experiencias (vs. productos nuevos)", pct: 66 },
+        { label: "Interés en la música", pct: 81 },
+        { label: "Disfruta apoyar artistas locales o asistir a conciertos locales", pct: 41 },
+        { label: "Le resulta fácil descubrir música nueva o que le gusta", pct: 59 },
+      ],
+      barriers: [],
+      digitalInterests: [
+        { label: "Usa internet para ver videos, programas de TV o películas", pct: 73 },
+        { label: "Usa redes para encontrar comunidades afines", pct: 25 },
+        { label: "Usa redes para encontrar contenido", pct: 49 },
+        { label: "Usa Instagram más de una vez al día", pct: 43 },
+        { label: "Interés en tecnología", pct: 64 },
+      ],
+      media: [
+        { label: "TikTok es su plataforma favorita", pct: 42 },
+        { label: "Usa TikTok para mantenerse al día con noticias (entre usuarios TikTok)", pct: 66 },
+        { label: "Heavy user de streaming (Netflix, Hulu)", pct: 41 },
+        { label: "Usa un TV set para ver canales en vivo", pct: 80 },
+        { label: "Usa laptop/PC para streaming bajo demanda", pct: 40 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa", "TikTok, redes sociales", "TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Casa / universidad", "TV internacional", "Streaming / TV paga", "52% ve canales internacionales en esta franja (9am-12m) — la más alta del día reportada para este grupo.", []),
+        daypart("Medio día", "12 m a 3 pm", "Universidad / casa", "Redes sociales", "TikTok, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Casa", "TV internacional, TikTok", "TikTok, streaming", "58% ve canales internacionales en esta franja (2-5pm, días laborables).", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV internacional, redes", "TikTok, Instagram", "73% ve canales internacionales entre 5-7pm algún día de la semana — franja de mayor consumo combinado del día.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming, redes sociales", "TikTok, Netflix", "47% ve TV/canales internacionales entre 10pm y medianoche; 74% usa redes sociales a diario sin horario específico reportado por GWI.", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// CASO — FANS DE FEID ("FERXXXO") EN BOGOTÁ Y CUNDINAMARCA
+// Borrador automático GWI.
+// ---------------------------------------------------------------------------
+const CASE_FERXXXO_BOGOTA_GWI_AUTO_20261219 = {
+  id: "ferxxxo-fans-bogota-colombia",
+  name: "Fans de Feid (Ferxxxo) en Bogotá y Cundinamarca",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-19)",
+  insightNote:
+    "Audiencia real de GWI ('Paramo>Ferxxxo>Bogotá', audience_id e28e2be5-d905-4c72-932d-32094761f4a1): aficionados a la música latina interesados en eventos en vivo, con compra o intención de compra de boletos de concierto, residentes en el Distrito Capital o Cundinamarca.",
+  funnelSteps: [
+    { label: "Interés en música latina + eventos en vivo + compra/intención de compra de boletos de concierto (Bogotá/Cundinamarca)", pct: 3.3 },
+  ],
+  footnotes: [
+    "3.3% = universo real de GWI (1,035,525, verificado vía explore_insight_gwi) sobre la población digital de Colombia (31.06M, MARKETS) — esta audiencia es específica de Bogotá/Cundinamarca, no nacional, pero GWI no entregó el universo digital de ese territorio por separado.",
+    "Demografía, motivaciones, intereses digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "El desglose de género tiene una base muestral pequeña (72 encuestados, universo 761,954 para esa pregunta específica) — distinta del universo del criterio principal (1,035,525). Tratar con cautela antes de usar como dato definitivo de planeación de medios; se sugiere verificar con una consulta adicional a GWI antes de comprometer presupuesto alto.",
+    "GWI no devolvió barreras o frenos específicos para comprar boletos de concierto en esta audiencia — no se inventaron cifras para ese campo.",
+    "GWI no devolvió desglose por ciudad, solo a nivel de Distrito Capital / Cundinamarca.",
+    "El customer journey usa datos reales de franjas horarias de consumo de TV internacional y de actividades generales (vía chat_gwi), pero sin índice de afinidad confirmado vía explore_insight_gwi para cada bloque — esas cifras se mencionan en la narrativa de cada bloque ('activacion') y no como actividades estructuradas (pct/index).",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "fan-ferxxxo-bogota-colombia",
+      name: "Andrés Beltrán",
+      archetype: "El Fan Multigeneracional de Feid",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Habitante de Bogotá o Cundinamarca, aficionado a la música latina con interés activo en eventos en vivo y compra o intención de compra de boletos de concierto. Su pasión no se concentra en una sola generación: se reparte de forma relativamente pareja entre Gen Z, millennials y Gen X, y la música acompaña buena parte de su rutina diaria.",
+      aiInsight: aiInsight(
+        "Cruza con la tendencia de 'fandom musical transgeneracional': esta audiencia no se concentra en un solo grupo de edad (27% tiene 16-24, 33% 25-34, 19% 35-44) sino que reparte su pasión por el artista de forma relativamente pareja entre generaciones — el mensaje no debe asumir un único lenguaje generacional, sino anclarse en el artista mismo como punto común.",
+        [
+          { label: "La música acompaña, no interrumpe, su día", detail: "85% escucha música mientras hace sus actividades diarias y 69% es usuario intensivo de streaming musical — el canal de mayor fricción mínima para activación es el audio (playlists patrocinadas, pre-roll en streaming musical), no solo video." },
+          { label: "Fans de 'amplio espectro', no solo de un artista", detail: "71% siente pasión por una amplia variedad de artistas o bandas, no solo por Feid — el posicionamiento debe evitar tratarlos como fans exclusivos de un solo acto y en cambio integrarlos a un calendario más amplio de eventos en vivo en Bogotá." },
+          { label: "Base muestral pequeña: verificar antes de escalar presupuesto", detail: "La muestra de esta audiencia es reducida (72 encuestados para género, 368 para el criterio principal) — antes de comprometer presupuesto alto, vale la pena una segunda consulta a GWI con un corte más amplio para confirmar estabilidad de las cifras." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 50, female: 50 },
+        ageBands: [
+          { label: "16-24", pct: 27 },
+          { label: "25-34", pct: 33 },
+          { label: "35-44", pct: 19 },
+          { label: "45-54", pct: 15 },
+          { label: "55-64", pct: 6.1 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Distrito Capital / Cundinamarca — sin desagregación por ciudad disponible en GWI", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interés en eventos en vivo como festivales de música", pct: 100 },
+        { label: "Pasión por una amplia variedad de artistas o bandas", pct: 71 },
+        { label: "Disfruta el proceso de buscar nuevos artistas, bandas o canciones", pct: 48 },
+        { label: "Disfruta apoyar artistas locales o asistir a conciertos locales", pct: 34 },
+        { label: "Siempre está pendiente de nuevos eventos de música en vivo", pct: 25 },
+      ],
+      barriers: [],
+      digitalInterests: [
+        { label: "Escucha música mientras realiza sus actividades diarias", pct: 85 },
+        { label: "Pasión por una amplia variedad de artistas/bandas", pct: 71 },
+        { label: "Prefiere escuchar amplia variedad de canciones de sus artistas favoritos", pct: 70 },
+        { label: "Sigue en redes las cuentas de los eventos a los que asistirá", pct: 28 },
+        { label: "Interés en gadgets", pct: 18 },
+      ],
+      media: [
+        { label: "Heavy user de streaming musical", pct: 69 },
+        { label: "Heavy user de redes sociales (posts, historias, ads)", pct: 64 },
+        { label: "Heavy user de video corto (reels/TikTok)", pct: 56 },
+        { label: "Heavy user de streaming de video (Netflix, Hulu)", pct: 43 },
+        { label: "Escucha podcasts de entrevistas o conversación", pct: 21 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes sociales, música en streaming", "Instagram, TikTok, Spotify", "Sin dato específico de GWI para este bloque horario temprano.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Casa / trabajo", "TV internacional", "TV paga / streaming", "60% ve canales internacionales entre 9am y mediodía entre semana (54% los fines de semana).", []),
+        daypart("Medio día", "12 m a 3 pm", "Trabajo / restaurantes", "Redes sociales, búsqueda en internet", "Google, Instagram", "78% usa internet para buscar información en general (sin franja horaria específica reportada por GWI).", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "TV internacional", "TV paga / streaming", "67% ve canales internacionales entre las 2 y las 5 pm.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV internacional, segunda pantalla", "TV + redes sociales simultáneas", "51% ve canales internacionales entre las 5 y las 7 pm entre semana.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming de música y video, apps de compra", "Spotify, Netflix, apps de e-commerce", "Sin franja horaria específica: 69% es usuario intensivo de streaming musical y 43% de streaming de video (Netflix/Hulu); 55% ha comprado un producto o servicio online recientemente.", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
 const CATEGORIES = [
@@ -7413,7 +7648,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_CONQUILLA_ATLANTICO_GWI_AUTO_20261219, CASE_FERXXXO_BOGOTA_GWI_AUTO_20261219],
   },
   {
     id: "deportes",
@@ -7599,4 +7834,7 @@ const PERSONA_RELATED_TRAITS = {
   "usuario-mastercard-colombia": ["usaAppsFin", "migraEfectivo"],
   "usuario-visa-colombia": ["abiertoCambiar", "pruebaMultiples"],
   "entusiasta-cultural-colombia-nacional": ["afinidadGenero", "turismo"],
+  "conocedor-eventos-atlantico-colombia": ["afinidadGenero"],
+  "aventurera-eventos-atlantico-colombia": ["afinidadGenero", "viajanIntl"],
+  "fan-ferxxxo-bogota-colombia": ["afinidadGenero"],
 };

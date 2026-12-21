@@ -313,6 +313,10 @@ const GWI_AUDIENCE_CATALOG = [
   { id: "4fa856ae-c03f-4f0d-960c-2f03b492424f", title: "OMODA>OMODASA>B2C>HIGHPROPENSITY>CHILE", client: "OMODA", type: "shared", datasets: ["ds-core"], description: "" },
   { id: "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a", title: "Jagger>SubCulturas>MODA2", client: "Jagger", type: "authored", datasets: ["ds-core"], description: "" },
   { id: "ebda5c56-716e-496d-8607-821c96cb2367", title: "Paramo (co) ReggaetonGeneral", client: "Paramo", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia, have an interest in live events like music festivals, and like listening to Latin music." },
+  // Añadidas por la automatización diaria de GWI (borrador 2026-12-21).
+  { id: "b5ac3735-cc6c-4733-a4d0-78b75726ea8e", title: "REBOLDCL>Fintechile>Eligefintech>Stakeholders", client: "REBOLDCL", type: "shared", datasets: ["ds-core"], description: "" },
+  { id: "43ad27ae-81c9-41bc-8702-e7ac500d8461", title: "Páramo (co) LFC_ROCK", client: "Páramo", type: "authored", datasets: ["ds-core"], description: "This audience consists of individuals who live in the Capital District or Cundinamarca, have purchased or are planning to purchase concert tickets in the last or next 3-6 months or are interested in live events like music festivals, prefer listening to a wide range of songs from the music artists/bands they are passionate about or typically hear about new music from various sources or are always on the lookout for new live music events, and like listening to rock music but do not like listening to Reggae/Ska." },
+  { id: "a834cce1-3aca-433e-bd99-25968111c5d6", title: "TCL>TCL>Institucional", client: "TCL", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Mexico, are between 16 and 54 years old, have interests in technology or gadgets, and are confident using new technology, buy new tech products as soon as they are available, follow the latest technology trends and news, like to be the first to try new things, or research products online before buying them." },
 ];
 
 // Enlaza un audience_id real del catálogo con un caso/persona ya construido
@@ -404,4 +408,8 @@ const CATALOG_ANALYSIS_LINKS = {
   "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a": { categoryId: "retail", caseId: "subcultura-fashion-bogota-colombia", personaId: "fashionista-subcultura-bogota-colombia", analyzedAt: "2026-10-20" },
   "ebda5c56-716e-496d-8607-821c96cb2367": { categoryId: "entretenimiento", caseId: "reggaeton-musica-latina-colombia", personaId: "fan-musica-latina-eventos-vivo-colombia", analyzedAt: "2026-10-20" },
   "328aa2ab-d268-4a1f-a76b-5b9683559806": { categoryId: "fintech", caseId: "interes-financiero-amplio-colombia", personaId: "colombiano-interes-financiero-amplio", analyzedAt: "2026-10-21" },
+  // Añadidas por la automatización diaria de GWI (borrador 2026-12-21).
+  "b5ac3735-cc6c-4733-a4d0-78b75726ea8e": { categoryId: "fintech", caseId: "fintechile-stakeholders-chile", personaId: "stakeholder-fintech-chile", analyzedAt: "2026-12-21" },
+  "43ad27ae-81c9-41bc-8702-e7ac500d8461": { categoryId: "entretenimiento", caseId: "lfc-rock-fans-bogota-colombia", personaId: "fan-rock-lfc-bogota", analyzedAt: "2026-12-21" },
+  "a834cce1-3aca-433e-bd99-25968111c5d6": { categoryId: "consumer-tech", caseId: "tcl-institucional-mexico", personaId: "entusiasta-tecnologia-tcl-mexico", analyzedAt: "2026-12-21" },
 };

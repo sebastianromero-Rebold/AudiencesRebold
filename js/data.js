@@ -7399,6 +7399,250 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
 };
 
 // ---------------------------------------------------------------------------
+// CASO — FINTECHILE STAKEHOLDERS (Chile, borrador automático 2026-12-21)
+// ---------------------------------------------------------------------------
+const CASE_FINTECHILE_STAKEHOLDERS_GWI_AUTO_20261221 = {
+  id: "fintechile-stakeholders-chile",
+  name: "Stakeholders de Fintech (Chile)",
+  market: "CHL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-21)",
+  insightNote:
+    "Audiencia real de GWI ('REBOLDCL>Fintechile>Eligefintech>Stakeholders', audience_id b5ac3735-cc6c-4733-a4d0-78b75726ea8e): ejecutivos, alta gerencia y mandos medios en Chile de gobierno, banca, servicios financieros/inversión o medios/periodismo, interesados en economía y finanzas — el target de stakeholders de la campaña 'Eligefintech' de Rebold Chile.",
+  funnelSteps: [
+    { label: "Stakeholders de fintech en Chile (ejecutivos/gerencia en gobierno, banca, financiero o medios)", pct: 0.4 },
+  ],
+  footnotes: [
+    "0.4% = universo real de la audiencia en GWI (~55,600 personas) sobre la población digital total de Chile (15.6M) — cifra derivada de los universos reales devueltos por explore_insight_gwi (4 cruces de atributos consistentes entre ~55,500 y ~55,700 personas).",
+    "La muestra real de esta audiencia es muy pequeña (4 a 17 encuestados según la pregunta) por tratarse de un nicho ejecutivo/B2B muy específico — GWI no devolvió datos demográficos propios (edad/género/ciudad) para esta audiencia pese a varios intentos. Por eso la demografía de esta persona usa como proxy cifras reales de GWI Core Chile para población general interesada en economía/finanzas/inversiones (no son exclusivas de esta audiencia).",
+    "Motivaciones, barreras y medios sí son datos reales y exclusivos de esta audiencia (vía chat_gwi/explore_insight_gwi docked a su audience_id), aunque con muestras pequeñas (n=4 a n=17) — deben leerse como una señal direccional, no como una cifra de alta confianza estadística.",
+    "GWI no devolvió un customer journey por franja horaria para esta audiencia — los bloques del journey reutilizan los canales/medios reales identificados arriba, pero la secuencia horaria y el texto de activación son un borrador editorial, no un dato de GWI.",
+    "Borrador generado automáticamente — pendiente de revisión editorial, especialmente la cita de la persona y el customer journey.",
+  ],
+  personas: [
+    {
+      id: "stakeholder-fintech-chile",
+      name: "Francisca Vidal",
+      archetype: "La Ejecutiva Financiera Escéptica de la Tecnología",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Ejecutiva, alta gerencia o mando medio en banca, gobierno, servicios financieros/inversión o medios en Chile. Está profundamente inmersa en el mundo financiero — usa internet para gestionar sus finanzas muy por encima del promedio — pero paradójicamente desconfía de la tecnología nueva. Es el público que decide o influye en la adopción de fintech dentro de su organización, no el usuario final.",
+      aiInsight: aiInsight(
+        "Cruza con la paradoja del 'stakeholder experto pero tecnológicamente cauteloso': esta audiencia gestiona sus finanzas en línea muy por encima del promedio (65% usa internet para administrar finanzas/ahorros), pero solo 18% se declara confiada usando nueva tecnología —46% menos que el chileno promedio— y es además el grupo que más preocupación expresa por el uso de sus datos personales (51%). Vender un producto fintech a este stakeholder no puede apoyarse solo en 'innovación': primero hay que resolver la fricción de confianza tecnológica y de datos.",
+        [
+          { label: "La confianza tecnológica es la barrera, no el conocimiento financiero", detail: "Solo 18% se dice confiado usando nueva tecnología (46% menos que el promedio chileno), pese a que domina el tema financiero — el material de venta debe simplificar la narrativa técnica (UX, soporte humano, pruebas guiadas) antes de hablar de funcionalidades avanzadas." },
+          { label: "La privacidad de datos es un gatillo de objeción, no un detalle legal", detail: "51% de este stakeholder se preocupa activamente por cómo las empresas usan sus datos personales, y solo 27% siente que tiene control sobre ellos — cualquier propuesta fintech necesita liderar con transparencia y cumplimiento normativo explícito, no dejarlo en letra pequeña." },
+          { label: "Ya gestiona sus finanzas en línea — compite por reemplazar un hábito, no por crear uno nuevo", detail: "65% ya usa internet para gestionar finanzas o ahorros — el reto no es la adopción digital en sí, sino desplazar herramientas o proveedores ya instalados; el mensaje debe mostrar una migración de bajo riesgo (pruebas gratuitas, soporte dedicado), no solo beneficios abstractos." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 60, female: 40 },
+        ageBands: [
+          { label: "16-24", pct: 19 },
+          { label: "25-34", pct: 29 },
+          { label: "35-44", pct: 25 },
+          { label: "45-54", pct: 16 },
+        ],
+        topCities: [],
+      },
+      motivations: [
+        { label: "Interesados en economía/finanzas", pct: 66.6 },
+        { label: "Usan internet para gestionar sus finanzas o ahorros", pct: 65.0 },
+        { label: "Interesados en inversiones", pct: 46.5 },
+        { label: "Siguen las últimas tendencias y noticias de tecnología", pct: 49.7 },
+      ],
+      barriers: [
+        { label: "Preocupación por cómo las empresas usan sus datos personales en línea", pct: 51.0 },
+        { label: "Se declaran confiados usando nueva tecnología (muy por debajo del promedio chileno)", pct: 18.1 },
+        { label: "Sienten que tienen control sobre sus datos personales en línea", pct: 26.8 },
+      ],
+      digitalInterests: [],
+      media: [
+        { label: "Uso medio de redes sociales", pct: 39.6 },
+        { label: "Uso medio de streaming de música", pct: 54.3 },
+        { label: "Uso ocasional de radio", pct: 36.4 },
+        { label: "Prefieren pagar sin efectivo", pct: 50.0 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Prensa económica, email", "LinkedIn, portales financieros", "Titular o nota de thought leadership sobre fintech/transformación digital financiera.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina", "LinkedIn, email corporativo", "LinkedIn Ads, email marketing B2B", "Caso de uso o whitepaper sobre adopción fintech institucional.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Prensa económica, redes", "Portales de noticias financieras, Google Display", "Nota de prensa o comparativa de seguridad/cumplimiento normativo.", []),
+        daypart("La tarde", "3 a 6 pm", "Oficina", "Radio, redes sociales", "Radio, Display", "Testimonio de otro stakeholder financiero (prueba social entre pares).", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Transporte / casa", "Radio, TV abierta", "Radio, TV", "Mensaje de confianza y cumplimiento normativo (no solo innovación).", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming de música, TV abierta", "Audio digital, Display", "Retargeting con invitación a demo/soporte guiado (reduce fricción de adopción tecnológica).", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// CASO — LFC_ROCK (Bogotá D.C./Cundinamarca, borrador automático 2026-12-21)
+// ---------------------------------------------------------------------------
+const CASE_LFC_ROCK_GWI_AUTO_20261221 = {
+  id: "lfc-rock-fans-bogota-colombia",
+  name: "Fans del rock en vivo — LFC (Bogotá D.C. / Cundinamarca)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-21)",
+  insightNote:
+    "Audiencia real de GWI ('Páramo (co) LFC_ROCK', audience_id 43ad27ae-81c9-41bc-8702-e7ac500d8461): bogotanos/cundinamarqueses que compraron o planean comprar boletos de concierto, buscan descubrir música activamente, y les gusta el rock pero no el reggae/ska.",
+  funnelSteps: [
+    { label: "Fans de rock en vivo con intención real de compra de boletos (Bogotá D.C./Cundinamarca)", pct: 5.4 },
+  ],
+  footnotes: [
+    "5.4% = universo real de la audiencia en GWI (~1,692,000 personas) sobre la población digital total de Colombia (31.06M) — cifra derivada de los universos reales devueltos por explore_insight_gwi (consistente en los 3 cruces de atributos explorados, entre ~1.69M y ~1.69M).",
+    "Demografía, motivaciones, barreras, intereses digitales y medios son datos reales y exclusivos de esta audiencia (muestras de 150 a 510 encuestados según la pregunta), vía chat_gwi/explore_insight_gwi docked a su audience_id.",
+    "GWI no devolvió un customer journey por franja horaria para esta audiencia — los bloques del journey reutilizan los canales/medios reales identificados arriba, pero la secuencia horaria y el texto de activación son un borrador editorial, no un dato de GWI.",
+    "Borrador generado automáticamente — pendiente de revisión editorial, especialmente la cita de la persona y el customer journey.",
+  ],
+  personas: [
+    {
+      id: "fan-rock-lfc-bogota",
+      name: "Camilo Rengifo",
+      archetype: "El Comprador Comprometido de Rock en Vivo",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en Bogotá D.C. o Cundinamarca, le apasiona el rock (no el reggae/ska) y no solo escucha: compra boletos de concierto de forma activa —126% más propenso que el colombiano promedio a haberlo hecho en los últimos 3-6 meses—, con una intención de compra futura igual de alta. Es mitad hombre mitad mujer, transversal en edad, y combina su pasión musical con un consumo cultural amplio (cine, museos).",
+      aiInsight: aiInsight(
+        "Cruza con el patrón de 'comprador cultural recurrente': esta audiencia no es un fan pasivo de rock, es uno de los pocos segmentos de GWI con intención de compra de boletos declarada y reciente a la vez (30% planea comprar en los próximos 3-6 meses, 119% más que el promedio) — y ese comportamiento convive con un consumo cultural amplio (84% interesado en cine, 54% en museos/galerías) que sugiere que el concierto compite y se beneficia de un circuito cultural más grande, no solo de la oferta musical.",
+        [
+          { label: "Ya tiene el hábito de comprar boletos — no hay que generar la categoría, hay que ganarla", detail: "35% ya compró boletos de concierto en los últimos 3-6 meses (126% más que el promedio) y 30% planea comprar en los próximos 3-6 meses — el reto de medios es ganar el share of wallet dentro de una categoría ya activa, no educar sobre el hábito de ir a conciertos." },
+          { label: "El cine y los museos son puerta de entrada, no solo la música", detail: "84% interesado en cine y 54% en museos/galerías (43% más que el promedio) — pautar en circuitos culturales amplios (boletería de cine, museos) puede capturar a esta audiencia antes que la pauta puramente musical." },
+          { label: "Es sensible al precio, pero no es la barrera principal", detail: "32% se declara price-conscious, una cifra moderada frente a su alto nivel de interés en música (83%) y eventos en vivo (81%) — el mensaje puede priorizar la oferta/experiencia sobre el descuento, reservando el precio como gancho secundario." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 49.7, female: 50.3 },
+        ageBands: [
+          { label: "16-24", pct: 23.2 },
+          { label: "25-34", pct: 26.6 },
+          { label: "35-44", pct: 23.4 },
+          { label: "45-54", pct: 20.0 },
+          { label: "55-64", pct: 6.9 },
+        ],
+        topCities: [{ city: "Bogotá D.C. / Cundinamarca", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesados en eventos en vivo como festivales de música", pct: 80.9 },
+        { label: "Interesados en música", pct: 83.0 },
+        { label: "Creen que la música puede ser un agente de cambio en la sociedad", pct: 72.0 },
+        { label: "Siempre en búsqueda de nuevos eventos de música en vivo", pct: 26.0 },
+      ],
+      barriers: [
+        { label: "Se declaran price-conscious / sensibles al precio al momento de comprar", pct: 32.1 },
+        { label: "No están siempre en búsqueda activa de nuevos eventos — gran parte de la demanda es reactiva a un lanzamiento puntual, no proactiva", pct: 26.0 },
+      ],
+      digitalInterests: [
+        { label: "Interesados en cine/películas", index: 119.0 },
+        { label: "Interesados en museos/galerías", index: 142.7 },
+        { label: "Interesados en gaming", index: 125.0 },
+        { label: "Interesados en esports", index: 131.0 },
+      ],
+      media: [
+        { label: "Uso pesado de streaming de música", pct: 61.2 },
+        { label: "Uso pesado de redes sociales", pct: 50.0 },
+        { label: "Usan redes sociales mientras ven TV online", pct: 77.0 },
+        { label: "Usan el celular mientras ven televisión", pct: 93.0 },
+        { label: "Uso pesado de servicios de streaming (Netflix, Hulu)", pct: 36.4 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Streaming de música, redes sociales", "Spotify, Instagram", "Playlist o clip del artista como contenido de descubrimiento matutino.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / universidad", "Redes sociales, prensa online", "Instagram, portales de noticias culturales", "Nota o reseña sobre el concierto/evento como parte de la agenda cultural de la ciudad.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes y streaming de video", "TikTok, YouTube", "Clip en vivo o detrás de cámaras del artista.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales, cine/entretenimiento", "Instagram, Google Display, boletería de cine", "Retargeting a quienes buscaron boletos o contenido cultural (cine, museos).", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming de video, redes", "Netflix, Instagram", "Testimonios de asistentes a conciertos anteriores (prueba social).", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Redes sociales, streaming de música", "Instagram, Spotify, TikTok", "CTA de compra directa con oferta o urgencia (últimas entradas).", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// CASO — TCL INSTITUCIONAL (México, borrador automático 2026-12-21)
+// ---------------------------------------------------------------------------
+const CASE_TCL_INSTITUCIONAL_GWI_AUTO_20261221 = {
+  id: "tcl-institucional-mexico",
+  name: "TCL Institucional — Entusiastas de la tecnología (México)",
+  market: "MEX",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-21)",
+  insightNote:
+    "Audiencia real de GWI ('TCL>TCL>Institucional', audience_id a834cce1-3aca-433e-bd99-25968111c5d6): mexicanos de 16 a 54 años interesados en tecnología/gadgets, confiados usando nueva tecnología, early adopters, que siguen tendencias tech o investigan productos en línea antes de comprar.",
+  funnelSteps: [
+    { label: "Entusiastas/early adopters de tecnología en México (16-54 años)", pct: 47.8 },
+  ],
+  footnotes: [
+    "47.8% = universo real de la audiencia en GWI (~37.3M personas) sobre la población digital total de México (78.05M) — cifra derivada de los universos reales devueltos por explore_insight_gwi (promedio de 5 cruces de atributos, entre ~36.9M y ~38.2M). Es una audiencia amplia porque GWI la define con criterios combinados por 'OR' (interés en tecnología, confianza tecnológica, ser early adopter, seguir tendencias o investigar productos online) — no es un nicho, es el segmento general interesado en tecnología de México.",
+    "Demografía, motivaciones, barreras, intereses digitales y medios son datos reales y exclusivos de esta audiencia (muestras de ~2,000 a ~11,000 encuestados según la pregunta, la muestra más grande de este batch), vía chat_gwi/explore_insight_gwi docked a su audience_id.",
+    "GWI no devolvió un customer journey por franja horaria para esta audiencia — los bloques del journey reutilizan los canales/medios reales identificados arriba, pero la secuencia horaria y el texto de activación son un borrador editorial, no un dato de GWI.",
+    "Borrador generado automáticamente — pendiente de revisión editorial, especialmente la cita de la persona y el customer journey.",
+  ],
+  personas: [
+    {
+      id: "entusiasta-tecnologia-tcl-mexico",
+      name: "Rodrigo Esparza",
+      archetype: "El Early Adopter Pragmático",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Mexicano de 16 a 54 años con interés genuino en tecnología: investiga antes de comprar, sigue tendencias y se siente cómodo probando productos nuevos. Es mayoritariamente hombre (58%), compra online de forma habitual y antepone seguridad, confiabilidad y precio por igual al momento de decidir — no es un comprador impulsivo ni exclusivamente guiado por marca.",
+      aiInsight: aiInsight(
+        "Cruza con el patrón de 'decisión racional, no por hype': aunque esta audiencia se define por ser early adopter y seguir tendencias, al momento de decidir una compra tecnológica para su empresa pondera casi por igual productividad (65.9%), confiabilidad del proveedor (64.9%), seguridad (64.8%) y precio (63.3%) — y la mitad está abierta a cambiar de proveedor si cumple sus necesidades, sin importar reputación de marca. El mensaje no puede depender solo de 'somos los primeros' o 'somos conocidos': debe demostrar seguridad, confiabilidad y relación precio-valor con la misma fuerza.",
+        [
+          { label: "La apertura a cambiar de proveedor es una oportunidad real, no solo un riesgo", detail: "50% está abierto a comprarle a cualquier proveedor que cumpla sus necesidades sin importar su reputación de marca — una marca retadora como TCL puede ganar terreno aquí si comunica con evidencia (reviews, comparativas) en lugar de depender de la notoriedad de marca." },
+          { label: "Seguridad y confiabilidad pesan casi lo mismo que el precio", detail: "64.8% considera la seguridad muy importante y 64.9% la confiabilidad del proveedor, casi empatado con el 63.3% que prioriza el precio — un mensaje centrado solo en precio bajo deja sobre la mesa dos atributos igual de decisivos para esta audiencia." },
+          { label: "Ya compra online por default — el canal no es la barrera, la decisión sí", detail: "57% prefiere comprar en línea y 60% compró o exploró productos en línea en la última semana — la inversión de medios debe enfocarse en contenido que resuelva la decisión (comparativas, especificaciones, reviews), no en convencerlos de comprar por internet." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 58.1, female: 41.9 },
+        ageBands: [
+          { label: "16-24", pct: 26.8 },
+          { label: "25-34", pct: 28.8 },
+          { label: "35-44", pct: 25.2 },
+          { label: "45-54", pct: 19.2 },
+        ],
+        topCities: [{ city: "México — sin desagregación geográfica disponible en GWI para esta audiencia", pct: 100 }],
+      },
+      motivations: [
+        { label: "Prefieren comprar en línea en general", pct: 56.5 },
+        { label: "Compraron o exploraron productos en línea en la última semana", pct: 60.0 },
+        { label: "Consideran la productividad/eficiencia muy importante al comprar tecnología para su empresa", pct: 65.9 },
+        { label: "Abiertos a comprarle a cualquier proveedor que cumpla sus necesidades, sin importar su reputación de marca", pct: 50.0 },
+      ],
+      barriers: [
+        { label: "Consideran el precio muy importante al comprar tecnología/software para su empresa", pct: 63.3 },
+        { label: "Consideran la seguridad muy importante al comprar tecnología/software para su empresa", pct: 64.8 },
+        { label: "Consideran la confiabilidad del proveedor muy importante", pct: 64.9 },
+      ],
+      digitalInterests: [
+        { label: "Compra de laptop en línea (últimos 3-6 meses)", index: 147.6 },
+        { label: "Compra de monitor en línea (últimos 3-6 meses)", index: 159.4 },
+        { label: "Compra de consola de videojuegos en línea (últimos 3-6 meses)", index: 159.1 },
+        { label: "Compra de Desktop PC en línea (últimos 3-6 meses)", index: 154.5 },
+      ],
+      media: [
+        { label: "Ven YouTube más de una vez al día", pct: 61.6 },
+        { label: "Usan Facebook más de una vez al día", pct: 52.0 },
+        { label: "Usan Instagram más de una vez al día", pct: 35.0 },
+        { label: "Usan un televisor para ver TV en vivo/canales", pct: 85.1 },
+        { label: "Son usuarios pesados de servicios de streaming (Netflix, Hulu)", pct: 43.0 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "TV en vivo, redes sociales", "TV abierta, Facebook", "Contenido de producto en formato breve (specs, comparativa).", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina", "YouTube, búsqueda", "YouTube Ads, Google Search", "Review o unboxing en video.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes y e-commerce", "Instagram, marketplaces online", "Oferta o comparativa de precio-beneficio.", []),
+        daypart("La tarde", "3 a 6 pm", "Oficina / transporte", "Redes sociales, prensa tech", "Facebook, portales de tecnología", "Contenido de confiabilidad/seguridad del proveedor.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming de video, YouTube", "Netflix, YouTube", "Testimonios o reviews de otros compradores.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "TV en vivo + segunda pantalla, redes", "TV abierta, Instagram", "Retargeting con CTA de compra directa (oferta/garantía).", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
 const CATEGORIES = [
@@ -7413,7 +7657,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_LFC_ROCK_GWI_AUTO_20261221],
   },
   {
     id: "deportes",
@@ -7452,7 +7696,7 @@ const CATEGORIES = [
       { id: "abiertoCambiar", label: "Abierto a cambiar de proveedor" },
       { id: "migraEfectivo", label: "Viene de efectivo / banca tradicional" },
     ],
-    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021],
+    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021, CASE_FINTECHILE_STAKEHOLDERS_GWI_AUTO_20261221],
   },
   {
     id: "alcohol",
@@ -7491,7 +7735,7 @@ const CATEGORIES = [
       { id: "pagaPremiumMarca", label: "Dispuesto a pagar premium por marca" },
       { id: "compraPorNecesidad", label: "Compra por necesidad/durabilidad, no por hype" },
     ],
-    cases: [CASE_CONSUMER_TECH, CASE_TECNOMOBILE_GWI_AUTO_20260924, CASE_ASUS_LATAM_GWI_AUTO_20261015],
+    cases: [CASE_CONSUMER_TECH, CASE_TECNOMOBILE_GWI_AUTO_20260924, CASE_ASUS_LATAM_GWI_AUTO_20261015, CASE_TCL_INSTITUCIONAL_GWI_AUTO_20261221],
   },
   {
     id: "gaming",

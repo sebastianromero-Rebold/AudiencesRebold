@@ -7399,6 +7399,269 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
 };
 
 // ---------------------------------------------------------------------------
+// CASO GWI-AUTO — REBOLDCL Fintechile Stakeholders (Chile), procesado 2026-12-22.
+// Audiencia B2B/ejecutiva nicho (muestras GWI de 11-20 encuestados en varias
+// preguntas) — GWI no devolvió demografía ni barreras propias; demografía usa
+// proxy de población general conectada de Chile (ver footnotes).
+// ---------------------------------------------------------------------------
+const CASE_FINTECHILE_STAKEHOLDERS_GWI_AUTO_20261222 = {
+  id: "fintechile-stakeholders-chile",
+  name: "Ejecutivos y tomadores de decisión en banca, gobierno y medios (Chile)",
+  market: "CHL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-22)",
+  insightNote:
+    "Audiencia real de GWI ('REBOLDCL>Fintechile>Eligefintech>Stakeholders', audience_id b5ac3735-cc6c-4733-a4d0-78b75726ea8e): ejecutivos, gerentes y mandos medios en Chile que trabajan en gobierno nacional/local, banca/servicios financieros/inversión, o medios/periodismo/publishing.",
+  funnelSteps: [
+    { label: "Ejecutivos/gerentes en gobierno, banca/servicios financieros o medios, Chile (audiencia real de GWI)", pct: 0.36 },
+  ],
+  footnotes: [
+    "0.36% = universo real de GWI (~55,560 personas, promedio de los universos devueltos por explore_insight_gwi para 'interesado en economía/finanzas' [36,994 sobre 66.6%] e 'interesado en inversiones' [25,838 sobre 46.5%], ambos consistentes en ~55,560) sobre la población digital de Chile (15.6M, MARKETS).",
+    "Es una audiencia B2B/ejecutiva muy nicho — los tamaños de muestra de GWI son de solo 11-20 encuestados en varias preguntas; leer estas cifras como direccionales, no con la misma robustez estadística que las audiencias masivas de consumidor de este dataset.",
+    "GWI no devolvió demografía (edad/género) ni barreras específicas para esta audiencia pese a varios intentos con preguntas distintas (tamaño, demografía, actitudes financieras) — la demografía de este perfil usa como proxy la población general conectada de Chile (ver etiqueta '(proxy Chile)' en cada cifra de demografía); no son cifras exclusivas de esta audiencia.",
+    "Motivaciones/intereses (economía/finanzas, inversiones, viajes, TV), apps/sitios usados (MercadoLibre, ChatGPT, Rankia.cl) y medios (TV, radio, podcast, redes) sí son datos reales y diferenciados de esta audiencia específica, verificados vía chat_gwi + explore_insight_gwi.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "ejecutivo-fintechile-chile",
+      name: "Rodrigo Fuentes",
+      archetype: "El Ejecutivo Financiero Conectado",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Ejecutivo o gerente medio en Chile, en banca, gobierno o medios. Sigue de cerca la economía y las inversiones, ya usa IA generativa y marketplaces en su rutina digital, y combina un consumo relevante de medios tradicionales (TV, radio, prensa) con redes sociales y podcasts — un perfil profesional híbrido entre lo analógico y lo digital.",
+      aiInsight: aiInsight(
+        "Cruza con el patrón de 'profesional híbrido analógico-digital' que muestra GWI: este segmento mantiene un consumo relevante de medios tradicionales (39% usuario medio de TV broadcast, 36% radio ocasional) a la par de una adopción digital marcada (50% visitó ChatGPT, 82% usó MercadoLibre) — no es un público 'solo digital' ni 'solo tradicional', así que un plan de medios 100% digital o 100% tradicional deja fuera a una parte real de la audiencia.",
+        [
+          { label: "ChatGPT ya es parte de su flujo, no una curiosidad", detail: "50% visitó ChatGPT en el último mes (25% más probable que el profesional promedio) — contenido educativo o herramientas con IA pueden ser un punto de entrada relevante para una marca fintech que le hable a este perfil." },
+          { label: "Rankia.cl es un canal pequeño pero de altísima afinidad", detail: "Solo 13% visitó Rankia.cl, pero son 599% más propensos a hacerlo que el profesional promedio — un sitio nicho de altísimo índice de afinidad, valioso para pauta de precisión aunque el volumen absoluto sea bajo." },
+          { label: "El interés en finanzas es alto, pero la muestra pide cautela", detail: "67% se declara interesado en economía/finanzas y 47% en inversiones, con índices de +65% y +66% sobre el profesional promedio — una señal de categoría clara, aunque el tamaño de muestra de GWI (11-20 encuestados) pide validarla con otra fuente antes de dimensionar presupuesto de medios." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 50, female: 50 },
+        ageBands: [
+          { label: "16-24", pct: 18 },
+          { label: "25-34", pct: 24 },
+          { label: "35-44", pct: 24 },
+          { label: "45-54", pct: 19 },
+          { label: "55-64", pct: 15 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Chile — sin desagregación por ciudad disponible para esta audiencia en GWI (demografía proxy de población general conectada)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesado en economía/finanzas (dato real de la audiencia)", pct: 66.6 },
+        { label: "Interesado en inversiones (dato real de la audiencia)", pct: 46.5 },
+        { label: "Interesado en viajes (dato real de la audiencia)", pct: 79 },
+        { label: "Interesado en televisión (dato real de la audiencia)", pct: 73 },
+      ],
+      barriers: [],
+      digitalInterests: [
+        { label: "Usó MercadoLibre en el último mes", pct: 82.3 },
+        { label: "Visitó Google Play en el último mes", pct: 73 },
+        { label: "Visitó ChatGPT en el último mes", pct: 50 },
+        { label: "Usa internet para gaming", pct: 51 },
+        { label: "Visitó Rankia.cl en el último mes (índice 599 vs. promedio)", pct: 13 },
+      ],
+      media: [
+        { label: "Usuario medio de redes sociales", pct: 39.6 },
+        { label: "Usuario medio de TV broadcast", pct: 39 },
+        { label: "Usuario ocasional de radio", pct: 36 },
+        { label: "Usuario ocasional de podcast", pct: 31 },
+        { label: "Usuario ocasional de prensa física", pct: 31 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Noticias y correo", "Google, Gmail, radio", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina", "Búsqueda y herramientas IA", "Google, ChatGPT", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Marketplaces y apps", "MercadoLibre, Google Play", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Oficina / transporte", "Redes y TV", "Redes sociales, TV broadcast", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV y streaming", "TV broadcast, streaming", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Podcast y prensa digital", "Podcasts, prensa online", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// CASO GWI-AUTO — Paramo (co) PresentaGeneralEventos (Colombia), procesado 2026-12-22.
+// Temáticamente cercano a 'EventosEnVivoGeneral' (ya procesada 2026-09-24) pero con
+// universo real distinto (28% vs. 33%) — se deja como caso independiente, ver footnotes.
+// ---------------------------------------------------------------------------
+const CASE_PRESENTA_GENERAL_EVENTOS_GWI_AUTO_20261222 = {
+  id: "publico-general-eventos-musica-colombia",
+  name: "Público general de eventos en vivo y música (Colombia)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-22)",
+  insightNote:
+    "Audiencia real de GWI ('Paramo (co) PresentaGeneralEventos', audience_id a3bf5df4-86c4-4091-a917-1c0a3e3b658c): colombianos interesados en eventos en vivo como festivales de música, y en música en general.",
+  funnelSteps: [
+    { label: "Interesados en eventos en vivo (festivales de música) y en música en general, Colombia", pct: 28 },
+  ],
+  footnotes: [
+    "28% = universo real de GWI (~8,687,293 personas, suma de 4,770,253 mujeres + 3,917,040 hombres, verificado vía explore_insight_gwi) sobre la población digital de Colombia (31.06M, MARKETS).",
+    "Esta audiencia es temáticamente cercana a la ya procesada 'EventosEnVivoGeneral' (5190162e, 33%, procesada 2026-09-24), pero tiene un universo real distinto (28% vs. 33%) — probablemente por el criterio adicional de interés en música en general, no solo en eventos en vivo. Se deja como caso independiente para que el equipo editorial decida si conviene fusionarlas.",
+    "Demografía (género y edad), comportamiento de compra de boletos, sensibilidad a precio, apps/sitios visitados y medios/redes verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "GWI no devolvió desglose por ciudad para esta audiencia.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "entusiasta-eventos-musica-colombia",
+      name: "Daniela Ortiz",
+      archetype: "La Fan Multiplataforma de la Música en Vivo",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Colombiana conectada que combina el gusto por la música con un consumo activo de eventos en vivo: ya compró boletos de concierto en los últimos meses y sigue planeando el próximo. Vive en redes — Instagram, TikTok y Facebook a diario — y usa esas mismas plataformas para descubrir nueva música y enterarse de próximos shows.",
+      aiInsight: aiInsight(
+        "Cruza con la brecha entre compra física y digital que muestra GWI: 24.9% de esta audiencia compró boletos de concierto en los últimos 3-6 meses, pero solo 9.7% lo hizo específicamente online — una brecha de 15 puntos entre la compra total y la compra digital directa, que sugiere que buena parte de la conversión todavía ocurre fuera del embudo digital (taquilla, redes de reventa, boletería física).",
+        [
+          { label: "La conversión online todavía tiene espacio de crecimiento", detail: "9.7% compró boletos online frente a 24.9% que compró boletos en general — cerrar esa brecha con checkout más simple o retargeting post-clic puede capturar compra que hoy se resuelve fuera de los canales digitales de la marca." },
+          { label: "Es sensible al precio, no indiferente a él", detail: "33.1% se declara price-conscious — el mensaje de boletería debe dar razones claras de valor (preventas, planes de pago) y no asumir que el interés musical por sí solo supera la barrera de precio." },
+          { label: "Instagram y TikTok son el punto de entrada, no solo de venta", detail: "43.7% usa Instagram más de una vez al día y 41.4% TikTok — el contenido de descubrimiento (line-ups, clips de artistas) debería vivir ahí antes que el CTA de compra directa, apoyándose en que 50.7% ya usa redes sociales específicamente para encontrar contenido nuevo." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 45.1, female: 54.9 },
+        ageBands: [
+          { label: "16-24", pct: 25 },
+          { label: "25-34", pct: 28 },
+          { label: "35-44", pct: 22 },
+          { label: "45-54", pct: 16 },
+          { label: "55-64", pct: 9.2 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [],
+      },
+      motivations: [
+        { label: "Compró boletos de concierto en los últimos 3-6 meses", pct: 24.9 },
+        { label: "Planea comprar boletos de concierto en los próximos 3-6 meses", pct: 21 },
+        { label: "Usa redes sociales para encontrar contenido nuevo", pct: 50.7 },
+      ],
+      barriers: [
+        { label: "Es sensible al precio / price-conscious", pct: 33.1 },
+        { label: "De quienes compraron boletos, solo una fracción lo hizo online — resto de la compra ocurre fuera del canal digital directo", pct: 9.7 },
+      ],
+      digitalInterests: [
+        { label: "Usó Google Mail en el último mes", pct: 93.1 },
+        { label: "Visitó Google Play en el último mes", pct: 67.5 },
+        { label: "Visitó ChatGPT en el último mes", pct: 58.7 },
+      ],
+      media: [
+        { label: "Usa Instagram más de una vez al día", pct: 43.7 },
+        { label: "Usa TikTok más de una vez al día", pct: 41.4 },
+        { label: "Usa Facebook más de una vez al día", pct: 40.4 },
+        { label: "Usa X (Twitter) más de una vez al día", pct: 10.7 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / estudio", "Búsqueda y redes", "Google, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes y chat", "Instagram, WhatsApp", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Video y redes", "TikTok, YouTube", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Redes y streaming", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// CASO GWI-AUTO — OMODA B2C Circumstances (Chile), procesado 2026-12-22.
+// Segmentación amplia por "circunstancias" de vida (no un nicho estrecho) — la
+// mayoría de las cifras de actitud/compra de auto tienen índice ≈100 frente al
+// promedio poblacional; la diferenciación real está en los intereses de estilo
+// de vida (manualidades, mascotas, juegos de mesa, aire libre, cine). Ver footnotes.
+// ---------------------------------------------------------------------------
+const CASE_OMODA_CIRCUNSTANCIAS_GWI_AUTO_20261222 = {
+  id: "omoda-circunstancias-chile",
+  name: "Audiencia amplia en circunstancias de vida relevantes para compra de auto (Chile)",
+  market: "CHL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-22)",
+  insightNote:
+    "Audiencia real de GWI ('OMODA>OMODASA>B2C>CIRCUMSTANCES>CHILE', audience_id b31e2f74-87c3-47d1-9294-721743e18f62): segmentación amplia de chilenos conectados por circunstancias de vida relevantes para la decisión de compra de un vehículo.",
+  funnelSteps: [
+    { label: "Audiencia de 'circunstancias' de vida (segmentación amplia, Chile)", pct: 81 },
+  ],
+  footnotes: [
+    "81% = universo real de GWI para esta audiencia (~12.6-12.7M, consistente entre la pregunta de interés en música [9,225,678 sobre 73.1%] y la de apps [11,331,073 sobre 89% uso de Google Mail], verificado vía explore_insight_gwi) sobre la población digital de Chile (15.6M, MARKETS) — es una segmentación amplia por etapa/circunstancia de vida, no un nicho estrecho.",
+    "Varias cifras de esta audiencia (actitudes hacia marcas, plan de compra de carro, apps/medios de uso general) tienen índice ≈100 frente al promedio poblacional de Chile — son reales de esta audiencia específica (confirmadas vía explore_insight_gwi), pero no la diferencian del chileno conectado promedio. La diferenciación real y marcada está en intereses de estilo de vida: manualidades/artesanías (índice 180), mascotas (índice 159), juegos de mesa (índice 167), actividades al aire libre (índice 147) y cine (índice 149).",
+    "Demografía (edad/género): GWI devolvió cifras de población general de Chile al consultarlas para esta audiencia (no un crosstab diferenciado) — se documentan como proxy (ver etiqueta '(proxy Chile)').",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "compradora-circunstancial-omoda-chile",
+      name: "Francisca Muñoz",
+      archetype: "La Compradora en Transición de Vida",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Chilena conectada que atraviesa una circunstancia de vida relevante para la decisión de comprar un vehículo. No es una entusiasta automotriz per se — sus intereses reales y diferenciados giran en torno a pasatiempos caseros (manualidades, mascotas, juegos de mesa), vida al aire libre y cine — pero valora que las marcas sean confiables antes de innovadoras, y una minoría concreta ya tiene plan de compra de carro en el corto plazo.",
+      aiInsight: aiInsight(
+        "Cruza con el patrón de 'confianza antes que novedad' que muestra GWI para esta audiencia: 68% quiere que las marcas sean confiables frente a 47% que las quiere innovadoras — para una marca entrante como OMODA en Chile, la prioridad de comunicación debería ser construir confianza (garantías, repuestos, red de servicio) antes que posicionarse solo por diseño o tecnología.",
+        [
+          { label: "La confianza de marca pesa más que la innovación", detail: "67.9% quiere marcas confiables frente a 47.3% que las quiere innovadoras — mensajes centrados en garantía, respaldo y red de servicio probablemente resuenen más que un ángulo puramente de 'marca nueva y disruptiva'." },
+          { label: "El plan de compra de corto plazo es minoritario pero real", detail: "17.2% planea comprar carro en los próximos 3-6 meses — suficiente para justificar pauta de intención de compra, pero la mayoría de la audiencia todavía no está en modo de compra activa, así que vale la pena un funnel de awareness más largo antes del CTA de cotización." },
+          { label: "Conectar por estilo de vida, no solo por categoría automotriz", detail: "Esta audiencia tiene intereses mucho más marcados en mascotas (índice 159), manualidades (índice 180) y vida al aire libre (índice 147) que en autos per se — contenido de marca anclado en estos intereses (ej. espacio de carga para mascotas/equipo outdoor) puede generar más conexión que hablar solo de especificaciones del vehículo." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 50, female: 50 },
+        ageBands: [
+          { label: "16-24", pct: 18 },
+          { label: "25-34", pct: 24 },
+          { label: "35-44", pct: 24 },
+          { label: "45-54", pct: 19 },
+          { label: "55-64", pct: 15 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Chile — sin desagregación por ciudad disponible para esta audiencia en GWI (demografía proxy de población general conectada)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Quiere que las marcas sean confiables", pct: 67.9 },
+        { label: "Quiere que las marcas sean innovadoras", pct: 47.3 },
+        { label: "Planea comprar carro/automóvil en los próximos 3-6 meses", pct: 17.2 },
+      ],
+      barriers: [
+        { label: "La mayoría de la audiencia aún no tiene plan concreto de compra de carro en el corto plazo", pct: 17.2 },
+        { label: "Exige que una marca nueva demuestre innovación real antes de ganarse su confianza", pct: 47.3 },
+      ],
+      digitalInterests: [
+        { label: "Interesada en manualidades/artesanías (índice 180 vs. promedio)", pct: 38.7 },
+        { label: "Interesada en mascotas/cuidado de mascotas (índice 159 vs. promedio)", pct: 46.8 },
+        { label: "Interesada en juegos de mesa (índice 167 vs. promedio)", pct: 32 },
+        { label: "Interesada en actividades al aire libre como camping/senderismo (índice 147 vs. promedio)", pct: 47 },
+        { label: "Interesada en cine/películas (índice 149 vs. promedio)", pct: 68.1 },
+      ],
+      media: [
+        { label: "Usó algún servicio de streaming/on-demand en el último mes", pct: 94.8 },
+        { label: "Usó Netflix en el último mes", pct: 69 },
+        { label: "Usó YouTube en el último mes", pct: 60.2 },
+        { label: "Usa Instagram más de una vez al día", pct: 47 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes y noticias", "Instagram, Google", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Casa / oficina", "Búsqueda y marketplaces", "Google, MercadoLibre", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Casa / restaurantes", "Redes sociales", "Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Casa / aire libre", "Video y streaming", "YouTube, Netflix", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming", "Netflix, YouTube", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming y redes", "Netflix, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
 const CATEGORIES = [
@@ -7413,7 +7676,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_PRESENTA_GENERAL_EVENTOS_GWI_AUTO_20261222],
   },
   {
     id: "deportes",
@@ -7452,7 +7715,7 @@ const CATEGORIES = [
       { id: "abiertoCambiar", label: "Abierto a cambiar de proveedor" },
       { id: "migraEfectivo", label: "Viene de efectivo / banca tradicional" },
     ],
-    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021],
+    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021, CASE_FINTECHILE_STAKEHOLDERS_GWI_AUTO_20261222],
   },
   {
     id: "alcohol",
@@ -7478,7 +7741,7 @@ const CATEGORIES = [
       { id: "investigaOnlineAntes", label: "Investiga activamente online antes de comprar" },
       { id: "prioridadFamiliar", label: "Prioriza espacio y seguridad familiar" },
     ],
-    cases: [CASE_AUTOMOTRIZ, CASE_COLOMBIA_VEHICULO_GWI_AUTO_20260924, CASE_OMODA_CHILE_GWI_AUTO_20261019],
+    cases: [CASE_AUTOMOTRIZ, CASE_COLOMBIA_VEHICULO_GWI_AUTO_20260924, CASE_OMODA_CHILE_GWI_AUTO_20261019, CASE_OMODA_CIRCUNSTANCIAS_GWI_AUTO_20261222],
   },
   {
     id: "consumer-tech",

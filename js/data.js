@@ -7398,6 +7398,235 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
   ],
 };
 
+const CASE_CORFERIAS_CONQUILLA_ATLANTICO_GWI_AUTO_20261224 = {
+  id: "corferias-conquilla-atlantico-colombia",
+  name: "Asistentes a eventos en vivo de Corferias Conquilla (Atlántico)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-24)",
+  insightNote:
+    "2 audiencias reales de GWI de la misma campaña 'Corferias>Conquilla': 'Conocedores' (audience_id dbbf2adb-e91c-4720-a8f3-e8bb30fe02d6, 28 a 64 años) y 'Aventureros' (audience_id 79e794cd-0073-4de5-a21e-2efb38878029, 18 a 24 años) — personas en Atlántico, Colombia, interesadas en eventos en vivo como festivales de música.",
+  funnelSteps: [
+    { label: "Universo real combinado de las 2 audiencias en GWI (770,281) sobre la población digital de Colombia (31.06M)", pct: 2.48 },
+  ],
+  footnotes: [
+    "2.48% ≈ universo real combinado de las 2 audiencias en GWI (576,382 de 'Conocedores' 28-64 + 193,899 de 'Aventureros' 18-24 = 770,281, ambos verificados vía explore_insight_gwi sobre la pregunta de género) sobre la población digital total de Colombia (31.06M).",
+    "sharePct de cada persona calculado sobre el universo combinado de las 2 audiencias reales (74.8% / 25.2%), no sobre una encuesta única — son 2 audience_id distintos de la misma campaña 'Conquilla', segmentados por edad.",
+    "Demografía (género, bandas de edad), motivaciones, actitudes de marca/precio, intereses digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre los insight_id reales de cada audiencia.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para ninguna de las 2 audiencias — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas, salvo el bloque de noche que sí usa una cifra real de uso de medios.",
+    "Top ciudades: ambas audiencias están definidas por residir en Atlántico, por lo que no aplica desagregación adicional por ciudad.",
+    "La cita de cada persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial, sobre todo el customer journey.",
+  ],
+  personas: [
+    {
+      id: "conocedor-eventos-corferias-atlantico",
+      name: "Marcela Pacheco",
+      archetype: "La Conocedora de Eventos",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en Atlántico, tiene entre 28 y 64 años y ya tiene criterio formado sobre eventos en vivo: apoya artistas locales, prioriza experiencias sobre productos y es leal a las marcas que le gustan. Es una compradora digital activa (apps, delivery, e-commerce) y usa InDrive muy por encima del promedio como su forma preferida de movilizarse.",
+      aiInsight: aiInsight(
+        "Cruza una audiencia adulta ya 'curada' en gustos de eventos (34.6% apoya artistas locales, índice 139) con un comportamiento de movilidad muy concentrado en InDrive (65%, índice 205, muy por encima de otras apps) y un consumo digital omnicanal (60% compró online la última semana, 49% pidió domicilio de comida) — es una audiencia que ya decidió sus lealtades de marca (61% leal a marcas que le gustan) pero sigue comparando precio activamente (48% busca las mejores ofertas).",
+        [
+          { label: "InDrive domina su movilidad, no las apps genéricas de transporte", detail: "65% usó InDrive el último mes, 205% más probable que el promedio de Colombia — una activación en el venue o patrocinio de trayecto hacia el evento rinde mejor vía InDrive que vía apps de transporte genéricas." },
+          { label: "Es leal mas no indiferente al precio", detail: "61% es leal a las marcas que le gustan, pero 48% sigue buscando las mejores ofertas y 33% se considera sensible al precio — un descuento solo para clientes ya fieles (no uno masivo) capitaliza mejor esta tensión." },
+          { label: "Ya resuelve logística de comida y compras desde el celular", detail: "49% pidió domicilio de comida y 60% compró online en la última semana — una alianza de domicilios o checkout integrado dentro de la experiencia del evento reduce fricción para una audiencia que ya vive así todos los días." },
+        ]
+      ),
+      sharePct: 74.8,
+      demographics: {
+        genderSplit: { male: 50.1, female: 49.9 },
+        ageBands: [
+          { label: "16-24", pct: 0 },
+          { label: "25-34", pct: 34.3 },
+          { label: "35-44", pct: 31.6 },
+          { label: "45-54", pct: 21.2 },
+          { label: "55-64", pct: 12.8 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Atlántico, Colombia — 100% por definición de la audiencia", pct: 100 }],
+      },
+      motivations: [
+        { label: "Prefiere gastar dinero en experiencias", pct: 69.4 },
+        { label: "Prefiere tener el control de la música que escucha", pct: 60.9 },
+        { label: "Apoya artistas locales o va a conciertos locales", pct: 34.6 },
+        { label: "Siempre busca nuevos eventos de música en vivo", pct: 24.2 },
+      ],
+      barriers: [
+        { label: "Se considera sensible al precio", pct: 32.9 },
+        { label: "Busca activamente las mejores ofertas", pct: 48.3 },
+      ],
+      digitalInterests: [
+        { label: "Ha usado InDrive el último mes", pct: 64.7, index: 205.2 },
+        { label: "Compró un producto o servicio online la última semana", pct: 60.3, index: 131.8 },
+        { label: "Pidió domicilio de comida la última semana", pct: 49.2, index: 148.2 },
+        { label: "Ha visitado Google Play el último mes", pct: 68.6, index: 110.8 },
+      ],
+      media: [
+        { label: "Usa Facebook más de una vez al día", pct: 47.0, index: 120.6 },
+        { label: "Usa Instagram más de una vez al día", pct: 40.6, index: 119.5 },
+        { label: "Usa TikTok más de una vez al día", pct: 34.3, index: 93.2 },
+        { label: "Usa X más de una vez al día", pct: 13.4, index: 155.7 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Transporte (InDrive)", "Apps de movilidad", "InDrive, Google Maps", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / casa", "Correo y redes", "Gmail, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Restaurantes / oficina", "Apps de domicilios", "Apps de delivery de comida", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / compras online", "E-commerce", "Google Play, tiendas online", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Redes sociales", "Facebook, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa / evento en vivo", "Redes sociales", "Facebook, Instagram", "47% usa Facebook más de una vez al día — canal natural de recordación y conversación post-evento en este bloque.", [
+          { label: "Usa Facebook más de una vez al día", pct: 47.0, index: 120.6 },
+        ]),
+      ],
+    },
+    {
+      id: "aventurero-eventos-corferias-atlantico",
+      name: "Valeria Jiménez",
+      archetype: "La Aventurera Digital Joven",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en Atlántico, tiene entre 18 y 24 años y es mayoritariamente mujer. Está entrando en su etapa de consumo activo de eventos en vivo, con un fuerte interés paralelo en videojuegos, cine y comer fuera — una audiencia más de entretenimiento omnívoro joven que de nicho musical puro, con TikTok como su canal dominante.",
+      aiInsight: aiInsight(
+        "Cruza una audiencia joven (18-24, 61% mujeres) con un interés en videojuegos inusualmente alto para una campaña de eventos en vivo (66%, índice 161) y un dominio claro de TikTok (64% más de una vez al día, índice 170) muy por encima de Instagram (43%) — sugiere que el gancho de entrada no es solo el line-up musical, sino el entretenimiento digital amplio (gaming, cine) y el formato de contenido corto.",
+        [
+          { label: "El gaming es un interés casi tan fuerte como el evento en vivo mismo", detail: "66% interesada en videojuegos (índice 161) y 53% usa internet para jugar (índice 157) — una colaboración con streamers o un espacio gaming dentro de la feria puede atraer tráfico adicional más allá del público puramente musical." },
+          { label: "Es sensible al precio pero prioriza experiencias", detail: "66% prefiere gastar en experiencias, pero 61% prefiere esperar a que los productos estén en oferta — una preventa con descuento por tiempo limitado convierte mejor que un precio único sin urgencia." },
+          { label: "TikTok domina muy por encima de Instagram", detail: "64% usa TikTok más de una vez al día (índice 170) frente a 43% en Instagram (índice 127) — el presupuesto de contenido debe priorizar formato corto nativo de TikTok (tendencias, clips) sobre posts estáticos." },
+        ]
+      ),
+      sharePct: 25.2,
+      demographics: {
+        genderSplit: { male: 38.6, female: 61.4 },
+        ageBands: [
+          { label: "16-24", pct: 100 },
+          { label: "25-34", pct: 0 },
+          { label: "35-44", pct: 0 },
+          { label: "45-54", pct: 0 },
+          { label: "55-64", pct: 0 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Atlántico, Colombia — 100% por definición de la audiencia", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesada en la música", pct: 81.3 },
+        { label: "Prefiere tener el control de la música que escucha", pct: 72.7 },
+        { label: "Prefiere gastar dinero en experiencias", pct: 65.7 },
+        { label: "Apoya artistas locales o va a conciertos locales", pct: 40.8 },
+      ],
+      barriers: [
+        { label: "Prefiere esperar a que los productos estén en oferta", pct: 61.3 },
+        { label: "Busca activamente las mejores ofertas", pct: 46.2 },
+      ],
+      digitalInterests: [
+        { label: "Interesada en videojuegos", pct: 66.2, index: 161.1 },
+        { label: "Interesada en cine/películas", pct: 89.4, index: 130.9 },
+        { label: "Interesada en comer fuera", pct: 68.0, index: 110.7 },
+      ],
+      media: [
+        { label: "Usa TikTok más de una vez al día", pct: 63.9, index: 169.9 },
+        { label: "Usa Instagram más de una vez al día", pct: 42.8, index: 127.1 },
+        { label: "Usa Instagram a diario", pct: 26.1, index: 117.7 },
+        { label: "Usa Facebook a diario", pct: 20.5, index: 86.3 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa", "Redes y mensajería", "TikTok, WhatsApp", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Universidad / casa", "Videojuegos y streaming", "Apps de gaming, YouTube", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Restaurantes / casa", "Redes sociales", "TikTok, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Casa / universidad", "Cine y entretenimiento", "Plataformas de streaming de cine", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Redes sociales", "TikTok, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa / evento en vivo", "TikTok", "TikTok", "64% usa TikTok más de una vez al día, el canal dominante de esta persona — mejor ventana para contenido en vivo o detrás de cámaras del evento.", [
+          { label: "Usa TikTok más de una vez al día", pct: 63.9, index: 169.9 },
+        ]),
+      ],
+    },
+  ],
+};
+
+const CASE_GENEROS_ATLANTICO_GWI_AUTO_20261224 = {
+  id: "generos-atlantico-colombia",
+  name: "Entusiastas de eventos en vivo y cultura en Atlántico (Páramo>Generos>Atlántico)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-24)",
+  insightNote:
+    "Audiencia real de GWI 'Paramo>Generos>Atlantico' (audience_id 4558eb03-cac0-4aed-9f57-a1633f96f7eb): personas de 18 a 50 años en Atlántico interesadas en eventos en vivo como festivales de música o streaming de eventos, y siempre atentas a nuevos eventos de música en vivo — es la versión en Atlántico de la misma campaña 'Generos' ya analizada en Bogotá ('generos-bogota-colombia') y a nivel nacional ('generos-colombia-nacional').",
+  funnelSteps: [
+    { label: "Universo real de la audiencia en GWI (680,405) sobre la población digital de Colombia (31.06M)", pct: 2.19 },
+  ],
+  footnotes: [
+    "2.19% ≈ universo real de la audiencia en GWI (401,418 hombres + 278,987 mujeres = 680,405, verificado vía explore_insight_gwi sobre la pregunta de género) sobre la población digital total de Colombia (31.06M).",
+    "Demografía (género y bandas de edad), motivaciones, actitudes de marca/precio, intereses digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre los insight_id reales de la audiencia. Las muestras de género (35+26 encuestados) son más pequeñas que en otras audiencias ya procesadas de esta campaña; se reportan igual por venir de una llamada real a explore_insight_gwi, no por mayor confianza estadística.",
+    "Bandas de edad 55-64 y 65+: no aplican por definición de la audiencia (18 a 50 años) y se dejan en 0.",
+    "Top ciudades: la audiencia está definida por residir en Atlántico, por lo que no aplica desagregación adicional por ciudad.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial, sobre todo el customer journey.",
+  ],
+  personas: [
+    {
+      id: "entusiasta-cultural-atlantico-colombia",
+      name: "Karen Altamar",
+      archetype: "La Entusiasta en Ascenso",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en Atlántico, tiene entre 18 y 50 años y está siempre atenta a nuevos eventos de música en vivo. Combina ese interés cultural con un hábito activo de mejora profesional (cursos online) y una lealtad de marca marcada — trata los eventos en vivo como parte de un estilo de vida de crecimiento personal, no solo de ocio.",
+      aiInsight: aiInsight(
+        "Cruza un interés fuerte en eventos en vivo (67.6%, índice 179) con un comportamiento poco esperado para esta categoría: 47% está tomando cursos online para mejorar sus habilidades laborales (índice 166) — la segunda cifra más alta de todo su perfil explorado. En paralelo, es más leal a las marcas que le gustan (54.6%) que sensible al precio (31.3%), y su uso de redes está repartido casi por igual entre TikTok, Instagram y Facebook (todos entre 38% y 40% 'más de una vez al día'), sin un canal dominante único.",
+        [
+          { label: "El crecimiento profesional pesa casi tanto como el ocio cultural", detail: "47% toma cursos online para mejorar habilidades laborales (índice 166) — un mensaje de marca anclado en 'superación personal' o 'invertir en ti' puede conectar tan bien como uno puramente festivo." },
+          { label: "Es más leal que cazadora de ofertas", detail: "54.6% es leal a las marcas que le gustan frente a 31.3% que se considera sensible al precio — programas de membresía o beneficios recurrentes rinden más que descuentos agresivos de entrada." },
+          { label: "No hay una sola red social dominante", detail: "TikTok (40.3%), Instagram (38.8%) y Facebook (38.2%) están casi empatados en uso 'más de una vez al día' — el presupuesto de medios debe repartirse entre las 3 plataformas en vez de concentrarse en una sola." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 59.0, female: 41.0 },
+        ageBands: [
+          { label: "16-24", pct: 26.1 },
+          { label: "25-34", pct: 33.2 },
+          { label: "35-44", pct: 28.3 },
+          { label: "45-54", pct: 12.4 },
+          { label: "55-64", pct: 0 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Atlántico, Colombia — 100% por definición de la audiencia", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesada en eventos en vivo como festivales de música", pct: 67.6 },
+        { label: "Prefiere escuchar música con la mayor calidad de audio posible", pct: 64.0 },
+        { label: "Prefiere tener el control de la música que escucha", pct: 61.9 },
+        { label: "Apoya artistas locales o va a conciertos locales", pct: 41.3 },
+      ],
+      barriers: [
+        { label: "Busca activamente las mejores ofertas", pct: 48.0 },
+        { label: "Se considera sensible al precio", pct: 31.3 },
+      ],
+      digitalInterests: [
+        { label: "Está tomando cursos online para mejorar sus habilidades laborales", pct: 46.7, index: 165.7 },
+        { label: "Es leal a las marcas que le gustan", pct: 54.6, index: 105.5 },
+        { label: "Confía en las reseñas online", pct: 34.1, index: 117.7 },
+      ],
+      media: [
+        { label: "Usa TikTok más de una vez al día", pct: 40.3, index: 115.0 },
+        { label: "Usa Instagram más de una vez al día", pct: 38.8, index: 111.8 },
+        { label: "Usa Facebook más de una vez al día", pct: 38.2, index: 99.2 },
+        { label: "Usa X más de una vez al día", pct: 12.5, index: 137.4 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes sociales", "TikTok, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / cursos online", "Plataformas de aprendizaje", "Cursos online de habilidades laborales", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes sociales", "Facebook, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "TikTok, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa / evento en vivo", "Redes sociales repartidas", "TikTok, Instagram, Facebook", "Uso casi parejo entre TikTok (40.3%), Instagram (38.8%) y Facebook (38.2%) más de una vez al día — sin canal dominante en este bloque.", [
+          { label: "Usa TikTok más de una vez al día", pct: 40.3, index: 115.0 },
+          { label: "Usa Instagram más de una vez al día", pct: 38.8, index: 111.8 },
+        ]),
+      ],
+    },
+  ],
+};
+
 // ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
@@ -7413,7 +7642,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_CORFERIAS_CONQUILLA_ATLANTICO_GWI_AUTO_20261224, CASE_GENEROS_ATLANTICO_GWI_AUTO_20261224],
   },
   {
     id: "deportes",

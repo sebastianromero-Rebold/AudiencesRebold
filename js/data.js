@@ -7398,6 +7398,280 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
   ],
 };
 
+const CASE_FERXXXO_BOGOTA_GWI_AUTO_20261226 = {
+  id: "ferxxxo-reggaeton-bogota-colombia",
+  name: "Fans de Ferxxxo (reggaetón) en Bogotá y Cundinamarca",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-26)",
+  insightNote:
+    "Audiencia real de GWI ('Paramo>Ferxxxo>Bogotá', audience_id e28e2be5-d905-4c72-932d-32094761f4a1): residentes del Distrito Capital o Cundinamarca a quienes les gusta la música Latina, interesados en eventos en vivo como festivales, que compraron boletos de concierto en los últimos 3-6 meses o planean comprarlos en los próximos 3-6 meses.",
+  funnelSteps: [
+    { label: "Universo real de la audiencia 'Ferxxxo>Bogotá' en GWI (~1,036,900) sobre la población digital de Colombia (31.06M)", pct: 3.3 },
+  ],
+  footnotes: [
+    "3.3% ≈ universo real de la audiencia en GWI (~1,036,900, promedio de los universos verificados vía explore_insight_gwi sobre las preguntas de edad 16-24 y 25-34) sobre la población digital total de Colombia (31.06M, ya usada en MARKETS).",
+    "Demografía, motivaciones, intereses digitales y medios tomados 1:1 de esta audiencia real vía chat_gwi/explore_insight_gwi.",
+    "GWI no identificó barreras explícitas de abandono de compra para esta audiencia; se documentan en su lugar actitudes reales de sensibilidad a precio/búsqueda de descuentos, que sí son un dato verificado (vía explore_insight_gwi) y relevante para diseñar ofertas.",
+    "Top ciudades: la audiencia está definida por GWI como residente del Distrito Capital o Cundinamarca, así que la ubicación es 100% ese criterio de definición, no un dato adicional descubierto.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey de 6 bloques queda con lugar/medios genéricos inferidos del perfil y sin cifras propias de actividades, pendiente de criterio del equipo creativo.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "fan-ferxxxo-reggaeton-bogota",
+      name: "Valentina Suárez",
+      archetype: "La Fan de Reggaetón Urbano",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en Bogotá o Cundinamarca, tiene entre 16 y 34 años en su mayoría (60% de la audiencia) y su gusto por la música Latina es total: el 100% de la audiencia declara que le gusta este género y está interesada en eventos en vivo. La compra de boletos de concierto ya es un hábito real y no solo una intención: 68% compró boletos en los últimos 3-6 meses, muy por encima del promedio de Colombia.",
+      aiInsight: aiInsight(
+        "Cruza la pasión declarada por la música Latina y los eventos en vivo (100% de interés, índice 265 frente al promedio de Colombia) con un comportamiento de compra ya consolidado, no solo aspiracional: 68% compró boletos de concierto en los últimos 3-6 meses (índice 443.7) — la oportunidad de medios aquí no es generar demanda, que ya existe, sino capturarla antes que la competencia con ofertas y códigos de descuento, que esta audiencia busca activamente.",
+        [
+          { label: "La compra ya es un hábito, no una aspiración", detail: "68% ya compró boletos de concierto en los últimos 3-6 meses (índice 443.7 frente al promedio de Colombia) — el mensaje puede apuntar directo a conversión/urgencia en vez de generar awareness desde cero." },
+          { label: "Los descuentos son un gatillo real de decisión", detail: "60% busca las mejores ofertas y 45% usa códigos de descuento o cupones — una preventa con descuento por tiempo limitado probablemente convierte mejor que un precio fijo desde el día uno." },
+          { label: "TikTok domina su consumo de contenido de entretenimiento", detail: "89% usa TikTok para contenido divertido (por encima de Instagram con 69% y Facebook con 53%) — el primer dólar de medios de un lanzamiento de boletos debería ir ahí, no a Instagram o Facebook como canal principal." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 50, female: 50 },
+        ageBands: [
+          { label: "16-24", pct: 26.9 },
+          { label: "25-34", pct: 33.2 },
+          { label: "35-44", pct: 18.9 },
+          { label: "45-54", pct: 14.8 },
+          { label: "55-64", pct: 6.1 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Bogotá D.C. y Cundinamarca (criterio de definición de la audiencia)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesados en eventos en vivo como festivales de música", pct: 100 },
+        { label: "Compraron boletos de concierto en los últimos 3-6 meses", pct: 68 },
+        { label: "Interesados en música", pct: 90 },
+        { label: "Les gusta la música Latina", pct: 100 },
+        { label: "Les encanta apoyar artistas locales o ir a conciertos locales", pct: 34 },
+        { label: "Siempre están buscando nuevos eventos de música en vivo", pct: 25 },
+      ],
+      barriers: [
+        { label: "Buscan las mejores ofertas antes de comprar", pct: 60.1 },
+        { label: "Usan códigos de descuento o cupones", pct: 45 },
+        { label: "Prefieren comprar online cuando hay cupones o descuentos disponibles", pct: 54 },
+        { label: "Se describen como price-conscious (sensibles al precio)", pct: 35 },
+      ],
+      digitalInterests: [
+        { label: "Pagaron por películas digitales en el último mes", pct: 12, index: 301 },
+        { label: "Pagaron por una app móvil en el último mes", pct: 18, index: 192 },
+        { label: "Se identifican como compradores/shoppers", pct: 37, index: 181 },
+        { label: "Usan navegación privada regularmente", pct: 34, index: 163 },
+        { label: "Interesados en gadgets", pct: 18, index: 151 },
+      ],
+      media: [
+        { label: "TikTok para contenido divertido/entretenido", pct: 88.5 },
+        { label: "TV en vivo (TV set)", pct: 86 },
+        { label: "Instagram para publicar fotos o videos", pct: 78 },
+        { label: "Instagram para seguir marcas/productos", pct: 73 },
+        { label: "Facebook Messenger para mensajear amigos/familia", pct: 67 },
+        { label: "Instagram para mensajear amigos/familia", pct: 66 },
+        { label: "TikTok para seguir marcas/productos", pct: 65 },
+        { label: "X (Twitter) para noticias", pct: 65 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "TikTok, Instagram", "TikTok, Instagram Ads", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / universidad", "TikTok, redes sociales", "TikTok, Instagram", "Clips cortos de Ferxxxo / reggaetón en tendencia.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes sociales, TV", "TikTok, TV abierta", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Instagram, X", "Instagram, X Ads", "Contenido de preventa con código de descuento.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV en vivo, redes", "TV abierta, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "TikTok, Instagram, Facebook Messenger", "TikTok Ads, Instagram Ads", "Recordatorio de últimas entradas / urgencia de compra con descuento.", []),
+      ],
+    },
+  ],
+};
+
+const CASE_CARLOSVIVES_SANTANDER_GWI_AUTO_20261226 = {
+  id: "carlos-vives-santander-colombia",
+  name: "Fans de Carlos Vives en Santander (Colombia)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-26)",
+  insightNote:
+    "Audiencia real de GWI ('Páramo (co) CarlosVives_Santander', audience_id 649a7813-bd3f-4e43-b9a1-aaa4b73e5045): residentes de Santander apasionados por un rango amplio de artistas/bandas, que buscan nueva música en vivo o apoyan artistas locales, compraron boletos de concierto online o planean comprarlos, y les gusta la música Latina o rock — recorte geográfico de Santander de la misma campaña 'CarlosVives' ya procesada para Bogotá (ver caso carlos-vives-fans-bogota-colombia).",
+  funnelSteps: [
+    { label: "Universo real de la audiencia 'CarlosVives_Santander' en GWI (~333,550) sobre la población digital de Colombia (31.06M)", pct: 1.1 },
+  ],
+  footnotes: [
+    "1.1% ≈ universo real de la audiencia en GWI (~333,550, promedio de los universos verificados vía explore_insight_gwi sobre la pregunta de género) sobre la población digital total de Colombia (31.06M).",
+    "Esta audiencia es un recorte geográfico (Santander) de la misma campaña 'CarlosVives' ya procesada para Bogotá (audience_id f3d79096, ver caso carlos-vives-fans-bogota-colombia). Se trata como caso separado porque Santander y Bogotá no son mutuamente excluyentes entre sí como audiencias, y cada una tiene datos demográficos y de comportamiento propios verificados en GWI.",
+    "Demografía, motivaciones, barreras, intereses digitales y medios tomados 1:1 de esta audiencia real vía chat_gwi/explore_insight_gwi.",
+    "Top ciudades: la audiencia está definida por GWI como residente de Santander, así que la ubicación es 100% ese criterio de definición, no un dato adicional descubierto.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey de 6 bloques queda con lugar/medios genéricos inferidos del perfil y sin cifras propias de actividades, pendiente de criterio del equipo creativo.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "fan-carlos-vives-santander",
+      name: "Daniela Pico",
+      archetype: "La Vallenata de Santander",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en Santander, es mayoritariamente mujer (62%) y joven: 32% tiene entre 16 y 24 años (índice 142 frente al promedio de Colombia) y 46% pertenece a la Generación Z. Su identidad musical es amplia y activa: 90% prefiere escuchar un rango amplio de canciones de los artistas que le apasionan y cree que la música puede ser un agente de cambio social (82%).",
+      aiInsight: aiInsight(
+        "Cruza la pasión musical amplia de esta audiencia (90% prefiere un rango amplio de canciones de sus artistas favoritos, índice 182) con su perfil generacional joven (46% Gen Z, 32% de 16-24 años) — a diferencia del perfil de Bogotá de la misma campaña (mayoritariamente 45-64 años), Santander es una oportunidad de conectar con una base más joven que todavía está construyendo su identidad musical, no solo reafirmándola.",
+        [
+          { label: "Es más joven que su contraparte bogotana", detail: "32% tiene 16-24 años (índice 142) y 46% es Gen Z — el mismo artista necesita un ángulo de comunicación distinto en Santander (descubrimiento, comunidad) frente a Bogotá (nostalgia, identidad consolidada)." },
+          { label: "Los descuentos pesan en la decisión de compra", detail: "53% busca las mejores ofertas y 44% usa códigos de descuento — una preventa con beneficio claro probablemente convierte mejor que un precio único desde el lanzamiento." },
+          { label: "Ve TV en vivo más que su contraparte joven promedio", detail: "81% usa un televisor para ver TV en vivo — un plan de medios 100% digital/social deja fuera un canal todavía relevante para esta audiencia en una ciudad intermedia como Santander." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 37.9, female: 62.1 },
+        ageBands: [
+          { label: "16-24", pct: 32 },
+          { label: "25-34", pct: 24 },
+          { label: "35-44", pct: 24 },
+          { label: "45-54", pct: 14 },
+          { label: "55-64", pct: 6.9 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Santander (criterio de definición de la audiencia)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesados en eventos en vivo como festivales de música", pct: 94 },
+        { label: "Interesados en música", pct: 85 },
+        { label: "Prefieren escuchar un rango amplio de canciones de los artistas que les apasionan", pct: 89.9 },
+        { label: "Creen que la música puede ser un agente de cambio social", pct: 81.8 },
+        { label: "Suelen tener música sonando mientras hacen sus actividades diarias", pct: 76.6 },
+        { label: "Les encanta apoyar artistas locales o ir a conciertos locales", pct: 34.1 },
+      ],
+      barriers: [
+        { label: "Buscan las mejores ofertas antes de comprar", pct: 52.9 },
+        { label: "Usan códigos de descuento o cupones", pct: 44 },
+        { label: "Investigan productos online antes de comprar", pct: 66.3 },
+      ],
+      digitalInterests: [
+        { label: "Interesados en gadgets", pct: 23, index: 198 },
+        { label: "Usan internet para networking de negocios", pct: 31, index: 190 },
+        { label: "Usan internet para investigación de negocios", pct: 45, index: 164 },
+        { label: "Usan laptop/desktop para ver streaming on-demand", pct: 47, index: 177 },
+        { label: "Usan navegación privada regularmente", pct: 26, index: 133 },
+      ],
+      media: [
+        { label: "TikTok para contenido divertido/entretenido", pct: 86 },
+        { label: "TV en vivo (TV set)", pct: 80.9 },
+        { label: "Instagram para seguir marcas/productos", pct: 79 },
+        { label: "Instagram para mensajear amigos/familia", pct: 76 },
+        { label: "Instagram para publicar fotos o videos", pct: 71 },
+        { label: "X (Twitter) para noticias", pct: 65 },
+        { label: "Facebook Messenger para mensajear amigos/familia", pct: 63 },
+        { label: "Facebook para contenido divertido/entretenido", pct: 61 },
+        { label: "TikTok para seguir marcas/productos", pct: 58 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "TikTok, Instagram", "TikTok, Instagram Ads", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / universidad", "Redes sociales", "Instagram, TikTok", "Clips de Carlos Vives y anuncios de conciertos.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Streaming on-demand", "Laptop/desktop streaming", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales, X", "Instagram, X Ads", "Recordatorio de preventa con descuento.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "TV en vivo", "TV abierta", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "TV, Instagram, Facebook Messenger", "TV abierta, Instagram Ads", "CTA directo a compra con oferta por tiempo limitado.", []),
+      ],
+    },
+  ],
+};
+
+const CASE_SPORTING_GOODS_GLOBAL_GWI_AUTO_20261226 = {
+  id: "consumidores-articulos-deportivos-global",
+  name: "Consumidores de ropa y calzado deportivo (audiencia global)",
+  market: "USA",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-26)",
+  insightNote:
+    "Audiencia real de GWI ('Dig>Consumers of Sporting Goods', audience_id 1aaf91ff-0fee-4b8a-b85b-9907f4d6a6c2): personas que compraron tenis/ropa o equipo deportivo online en el último mes, o que practican alguno de un listado amplio de deportes, o que están interesadas en practicar deporte o en fitness y ejercicio — audiencia global de GWI (56 países) sin recorte geográfico propio.",
+  funnelSteps: [
+    { label: "Consumidores reales de artículos deportivos (audiencia global de GWI, sin desglose por país) sobre una estimación de la población mundial de internautas (~5.3 mil millones)", pct: 49 },
+  ],
+  footnotes: [
+    "Mercado del caso asignado como Estados Unidos (USA) de forma nominal, por ser el mercado más grande de los 7 disponibles en este aplicativo — esta audiencia es real pero GWI no la segmenta por país (abarca 56 mercados), así que no hay un desglose de 'participación real en USA' como sí existe en otros casos multi-mercado (ver footnotes de gstar-fashion-latam para ese patrón). El 49% del funnel es una estimación ilustrativa (universo real ~2,604M sobre una población mundial de internautas de referencia ~5.3 mil millones), no un porcentaje sobre la población digital de un mercado específico — léase con ese límite.",
+    "Universo real verificado vía explore_insight_gwi sobre las preguntas de edad 16-24 y 25-34 (~2,604 millones de personas, promedio de ambos cálculos).",
+    "Demografía, motivaciones, intereses digitales y medios tomados 1:1 de esta audiencia real vía chat_gwi/explore_insight_gwi. El dato de género solo está disponible para el cruce con 'sports fans' (subconjunto de la audiencia), se documenta con esa aclaración.",
+    "GWI no devolvió una barrera de compra clara para la población general de esta audiencia (solo un dato de 19% entre tomadores de decisión B2B sobre falta de soporte al cliente, un subconjunto muy específico) — se documenta junto con el hallazgo de que el costo, aunque es el tercer factor más citado (54.6%), tiene un índice levemente por debajo del promedio (96.8), es decir esta audiencia no es más sensible al precio que el resto de la población.",
+    "GWI no devolvió datos de franja horaria (time-of-day) ni de ciudades/países específicos para esta audiencia — el customer journey de 6 bloques queda con lugar/medios genéricos inferidos del perfil y sin cifras propias de actividades, pendiente de criterio del equipo creativo.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial. Dado el alcance global y poco segmentado de esta audiencia, se recomienda especial atención editorial antes de usarla en un plan de medios local.",
+  ],
+  personas: [
+    {
+      id: "consumidor-articulos-deportivos-global",
+      name: "Jordan Reyes",
+      archetype: "El Consumidor Deportivo Digital Global",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Compra tenis, ropa o equipo deportivo online o practica activamente algún deporte — un perfil amplio y transversal (23-25% en cada banda de edad de 16 a 44 años) que prioriza calidad (73%) y ajuste/comodidad (70%) por encima del costo (55%, el único factor con índice levemente por debajo del promedio) al momento de comprar.",
+      aiInsight: aiInsight(
+        "Cruza la prioridad real de compra de esta audiencia (calidad 73% e índice 105, por encima de costo 55% con índice 97, por debajo del promedio) con su comportamiento digital ya activo (60% prefiere comprar online, 59% usa retailers online tipo Amazon para investigar) — el mensaje de marca puede priorizar calidad/ajuste sobre precio como gancho principal, sin que eso signifique perder conversión, porque el precio no es el freno dominante para este consumidor.",
+        [
+          { label: "Calidad y comodidad superan al precio como criterio de compra", detail: "73% prioriza calidad y 70% ajuste/comodidad al comprar ropa o calzado deportivo, frente a 55% que prioriza costo (con índice 96.8, ligeramente por debajo del promedio) — comunicar durabilidad/desempeño puede rendir más que liderar con descuentos." },
+          { label: "Investiga antes de comprar, pero ya confía en retailers online", detail: "51% investiga productos online antes de comprar y 59% usa retailers tipo Amazon para esa investigación — un listado de producto completo y bien calificado en marketplaces pesa tanto como la campaña de marca." },
+          { label: "TikTok lidera el consumo de contenido, con uso parejo entre plataformas", detail: "85% usa TikTok para contenido divertido, seguido de Instagram (68%) y Facebook (53%) — a diferencia de audiencias más jóvenes y concentradas, esta audiencia reparte su atención de forma más pareja entre plataformas, por lo que vale la pena un plan multi-canal en vez de apostar todo a una sola red." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 57, female: 43 },
+        ageBands: [
+          { label: "16-24", pct: 23.1 },
+          { label: "25-34", pct: 24.5 },
+          { label: "35-44", pct: 22.6 },
+          { label: "45-54", pct: 15.5 },
+          { label: "55-64", pct: 11 },
+          { label: "65+", pct: 3.4 },
+        ],
+        topCities: [{ city: "Audiencia global de GWI (56 países, sin concentración geográfica dominante reportada)", pct: 100 }],
+      },
+      motivations: [
+        { label: "La calidad es el factor más importante al comprar ropa/calzado para actividades al aire libre", pct: 72.9 },
+        { label: "El ajuste y la comodidad son los factores más importantes", pct: 70.4 },
+        { label: "El costo es el factor más importante", pct: 54.6 },
+        { label: "La marca conocida y ya probada es lo más importante", pct: 28.5 },
+        { label: "El diseño moderno/trendy es lo más importante", pct: 18 },
+        { label: "Que sea eco-friendly es lo más importante", pct: 16 },
+      ],
+      barriers: [
+        { label: "Falta de soporte al cliente durante el proceso de compra (entre tomadores de decisión B2B)", pct: 19 },
+        { label: "El costo, aunque citado, tiene índice por debajo del promedio (no es más sensible al precio que el resto de la población)", pct: 54.6 },
+      ],
+      digitalInterests: [
+        { label: "Prefieren comprar online", pct: 60, index: 104.6 },
+        { label: "Compraron o exploraron productos online en la última semana", pct: 52, index: 105.3 },
+        { label: "Investigan productos online antes de comprar", pct: 51, index: 104.8 },
+        { label: "Usan retailers online tipo Amazon para investigar productos", pct: 59, index: 102.2 },
+        { label: "Pagaron una suscripción de IA en el último mes", pct: 11, index: 117 },
+      ],
+      media: [
+        { label: "TikTok para contenido divertido/entretenido", pct: 85, index: 100.1 },
+        { label: "Instagram para contenido divertido/entretenido", pct: 68.4, index: 100.8 },
+        { label: "TikTok para seguir marcas/productos", pct: 70 },
+        { label: "Instagram para publicar fotos o videos", pct: 71 },
+        { label: "Facebook Messenger para mensajear amigos/familia", pct: 69 },
+        { label: "Facebook para contenido divertido/entretenido", pct: 52.9, index: 97.9 },
+        { label: "Heavy user de prensa/artículos online", pct: 25, index: 106 },
+        { label: "Heavy user de podcasts", pct: 17, index: 112 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / gimnasio", "TikTok, Instagram", "TikTok, Instagram Ads", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina", "Prensa online, redes", "Online press, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Marketplaces, redes", "Amazon, retailers online", "Reseñas y comparación de producto en marketplace.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Podcasts, TikTok", "Podcasts, TikTok Ads", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa / gimnasio", "TikTok, Instagram", "TikTok, Instagram Ads", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "TV broadcast, Facebook", "TV, Facebook Ads", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
 // ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
@@ -7413,7 +7687,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_FERXXXO_BOGOTA_GWI_AUTO_20261226, CASE_CARLOSVIVES_SANTANDER_GWI_AUTO_20261226],
   },
   {
     id: "deportes",
@@ -7439,7 +7713,7 @@ const CATEGORIES = [
       { id: "sigueMarcas", label: "Sigue marcas o creadores de moda" },
       { id: "sensibilidadPrecio", label: "Alta sensibilidad a precio / reseñas" },
     ],
-    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020],
+    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020, CASE_SPORTING_GOODS_GLOBAL_GWI_AUTO_20261226],
   },
   {
     id: "fintech",

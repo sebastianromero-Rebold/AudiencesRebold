@@ -7398,6 +7398,176 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
   ],
 };
 
+const CASE_FINTECH_VIDA_CULTURAL_GWI_AUTO_20261229 = {
+  id: "fintech-vida-cultural-colombia",
+  name: "Interés cruzado en fintech y vida cultural / eventos en vivo (Colombia)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-29)",
+  insightNote:
+    "Audiencia real de GWI ('Paramo>AudienciasFintechLiveEvent>Col', audience_id 3993e2b6-ae7f-4239-baeb-d9e63ea89bb7): colombianos con interés en finanzas/economía que también se interesan en eventos en vivo y vida cultural (arte urbano, moda).",
+  funnelSteps: [
+    { label: "Interés cruzado en fintech + eventos en vivo (Colombia)", pct: 19.2 },
+  ],
+  footnotes: [
+    "19.2% = universo real de GWI (5,974,821) sobre la población digital de Colombia (31.06M, MARKETS) — verificado vía explore_insight_gwi.",
+    "Demografía (género, edad), motivaciones financieras, barreras, intereses digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia.",
+    "GWI no devolvió desglose por ciudad para esta audiencia.",
+    "GWI no devolvió datos de franja horaria (time-of-day) específicos para esta audiencia — el bloque de Noche usa como proxy el dato general de uso de Instagram (45.1%, el medio más usado por esta audiencia), sin inventar cifras nuevas; el resto de bloques queda con lugar/medios genéricos sin cifras de actividades.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "colombiano-fintech-eventos-vivo",
+      name: "Valentina Ríos",
+      archetype: "La Estratega Financiera con Vida Cultural Activa",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Colombiana con interés real en economía, finanzas e inversión que, a la vez, vive una vida cultural activa: le interesa el arte urbano/moderno y usa herramientas de IA como ChatGPT con más frecuencia que el promedio. Prefiere ahorrar y esperar antes de comprar, pero casi 4 de cada 10 todavía no tiene tarjeta de crédito.",
+      aiInsight: aiInsight(
+        "Cruza un perfil financiero disciplinado-pero-con-apetito-de-crecimiento (83% prefiere ahorrar y esperar antes de comprar, pero 42.6% está interesado en inversiones, 60% más probable que el promedio) con un consumo cultural más curioso que el típico target fintech (36.9% interesado en arte urbano/moderno, casi el doble de probable; 55.8% usó ChatGPT el último mes, 96% más probable) — abre espacio para una comunicación que mezcle cultura/tecnología con finanzas, en vez de solo mensajes de producto.",
+        [
+          { label: "Ahorra primero, pero no le faltan ganas de invertir", detail: "83% prefiere ahorrar y esperar antes de comprar un producto (index 117) y, al mismo tiempo, 42.6% está interesado en inversiones (index 160) — no es ahorro pasivo bajo el colchón, es disciplina financiera con apetito real de hacer crecer el dinero." },
+          { label: "Bancarizada pero con brecha de crédito formal", detail: "Solo 7.5% no tiene cuenta bancaria, pero 39% todavía no tiene tarjeta de crédito — el acceso bancario básico ya está resuelto para esta audiencia; la brecha real está en el acceso a crédito formal, no en la bancarización." },
+          { label: "Más cultural que el target fintech típico", detail: "36.9% tiene interés en arte urbano o moderno (97% más probable que el promedio) y 55.8% visitó ChatGPT en el último mes (96% más probable) — un target más curioso y digitalmente adelantado que el usuario fintech genérico, con espacio para mensajes que crucen cultura urbana y finanzas." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 48.5, female: 51.5 },
+        ageBands: [
+          { label: "16-24", pct: 21.3 },
+          { label: "25-34", pct: 28.8 },
+          { label: "35-44", pct: 23.4 },
+          { label: "45-54", pct: 16.4 },
+          { label: "55-64", pct: 10.2 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Colombia — sin desagregación por ciudad disponible en GWI", pct: 100 }],
+      },
+      motivations: [
+        { label: "Prefiere ahorrar y esperar antes de comprar un producto", pct: 83.0 },
+        { label: "Considera importante tener seguridad financiera", pct: 77.9 },
+        { label: "Interesado en economía y finanzas", pct: 56.6 },
+        { label: "Interesado en inversiones", pct: 42.6 },
+      ],
+      barriers: [
+        { label: "No tiene tarjeta de crédito", pct: 39.0 },
+        { label: "No tiene ningún ahorro ni inversión", pct: 15.0 },
+        { label: "No tiene cuenta bancaria", pct: 7.5 },
+      ],
+      digitalInterests: [
+        { label: "Buscó o exploró productos en línea en la última semana", pct: 61.1 },
+        { label: "Visitó ChatGPT en el último mes", pct: 55.8 },
+        { label: "Interés en arte urbano o moderno", pct: 36.9 },
+      ],
+      media: [
+        { label: "Usa Instagram más de una vez al día", pct: 45.1 },
+        { label: "Usa Facebook más de una vez al día", pct: 42.7 },
+        { label: "Usa TikTok más de una vez al día", pct: 40.1 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Apps y notificaciones", "App bancaria, redes sociales", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina", "Búsqueda y redes sociales", "Google, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes sociales y mensajería", "Instagram, WhatsApp", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "Facebook, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Apps y mensajería", "App bancaria, ChatGPT", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Redes sociales", "Instagram, Facebook", "45.1% usa Instagram más de una vez al día — proxy razonable de uso nocturno de medios, sin cifra de GWI atada estrictamente a esta franja horaria.", [
+          { label: "Usa Instagram más de una vez al día", pct: 45.1, index: 157 },
+        ]),
+      ],
+    },
+  ],
+};
+
+const CASE_FESTIVALES_ATLANTICO_GWI_AUTO_20261229 = {
+  id: "festivales-conocedores-atlantico-colombia",
+  name: "Conocedores de festivales y eventos en vivo (Atlántico, Colombia)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-29)",
+  insightNote:
+    "Audiencia real de GWI ('Corferias>Conquilla>Conocedores', audience_id dbbf2adb-e91c-4720-a8f3-e8bb30fe02d6): colombianos de 28 a 64 años residentes en el departamento de Atlántico interesados en eventos en vivo como festivales de música.",
+  funnelSteps: [
+    { label: "Interés en eventos en vivo / festivales, 28-64 años, Atlántico (Colombia)", pct: 1.9 },
+  ],
+  footnotes: [
+    "1.9% = universo real de GWI (576,382 — 288,824 hombres + 287,558 mujeres, consistente con la suma por rango de edad ≈576,383) sobre la población digital de Colombia (31.06M, MARKETS) — verificado vía explore_insight_gwi.",
+    "Demografía (edad, género, zona urbana/rural), motivaciones culturales, actitudes de consumo, intereses digitales y medios verificados 1:1 vía chat_gwi + explore_insight_gwi sobre insight_id reales de esta audiencia, segmentada al departamento de Atlántico (Barranquilla y alrededores) — distinta de los casos de Bogotá ya existentes en esta categoría.",
+    "GWI no devolvió barreras específicas de compra de boletos (precio, tiempo, distancia, desconfianza); se usaron en su lugar actitudes de consumo generales (sensibilidad a precio, búsqueda de ofertas, nivel de ahorro) como proxy razonable, todas con cifra real de GWI.",
+    "Los bloques Inicio de la mañana y Noche usan hábitos generales (lectura de prensa, uso intensivo de radio) como proxy de esos momentos, sin cifras de GWI atadas estrictamente a franja horaria; el resto de bloques queda con lugar/medios genéricos sin cifras inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "conocedor-festivales-atlantico-colombia",
+      name: "Daniel Barraza",
+      archetype: "El Conocedor Cultural del Caribe Colombiano",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Adulto de 28 a 64 años del departamento de Atlántico (89% urbano), con interés genuino en eventos en vivo y festivales de música. Vive la música como identidad y causa social, pero decide sus compras con cabeza fría: compara precios y busca ofertas antes de gastar.",
+      aiInsight: aiInsight(
+        "Cruza la identidad cultural caribeña con un consumo racional: esta audiencia no solo asiste a eventos en vivo, los vive como parte de su identidad (55.7% cree que la música puede ser un agente de cambio social, 34.6% apoya activamente artistas/conciertos locales), pero decide con cabeza fría (48.4% busca las mejores ofertas, 34.2% es sensible al precio) — y, a diferencia de las audiencias bogotanas de esta misma categoría, aquí Facebook (43.8%) le gana a Instagram (39.0%) y TikTok (21.6%).",
+        [
+          { label: "La música es causa, no solo consumo", detail: "55.7% cree que la música puede ser un poderoso agente de cambio social (index 107) y 34.6% apoya activamente a artistas locales o va a conciertos locales (index 139) — una comunicación anclada en comunidad/causa cultural puede pesar más que un mensaje puramente promocional de boletos." },
+          { label: "Comparan antes de comprar, no son de bajo presupuesto", detail: "48.4% busca las mejores ofertas y 34.2% se declara sensible al precio, pero solo 37.2% dice tener pocos ahorros (7.5% menos probable que el promedio) — son compradores racionales que comparan, no un segmento de bajo poder adquisitivo; códigos de descuento por tiempo limitado pueden acelerar la decisión sin bajar el precio base." },
+          { label: "Facebook sigue vivo en el Caribe colombiano", detail: "A diferencia de las audiencias bogotanas ya analizadas en esta categoría (donde Instagram lidera), aquí Facebook (43.8% más de una vez al día) supera a Instagram (39.0%) y TikTok (21.6% a diario) — la pauta debería ajustar el mix de plataformas por región en vez de replicar el de Bogotá." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 50.1, female: 49.9 },
+        ageBands: [
+          { label: "16-24", pct: 0 },
+          { label: "25-34", pct: 34.3 },
+          { label: "35-44", pct: 31.6 },
+          { label: "45-54", pct: 21.2 },
+          { label: "55-64", pct: 12.8 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Atlántico (Colombia) — 88.6% zona urbana, 6.8% rural", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesado en la música", pct: 77.1 },
+        { label: "Disfruta la música latina", pct: 59.3 },
+        { label: "Cree que la música puede ser un agente de cambio social", pct: 55.7 },
+        { label: "Apoya a artistas locales o va a conciertos locales", pct: 34.6 },
+      ],
+      barriers: [
+        { label: "Busca las mejores ofertas antes de comprar", pct: 48.4 },
+        { label: "Declara tener pocos ahorros", pct: 37.2 },
+        { label: "Se considera sensible a los precios", pct: 34.2 },
+      ],
+      digitalInterests: [
+        { label: "Interés en películas y cine", pct: 83.2 },
+        { label: "Interés en cocina", pct: 76.3 },
+        { label: "Interés en viajes", pct: 63.5 },
+        { label: "Usuario intensivo de streaming tipo Netflix/Hulu", pct: 40.7 },
+      ],
+      media: [
+        { label: "Usa Facebook más de una vez al día", pct: 43.8 },
+        { label: "Usa Instagram más de una vez al día", pct: 39.0 },
+        { label: "Usa TikTok a diario", pct: 21.6 },
+        { label: "Usa WhatsApp a diario", pct: 16.0 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa", "Prensa y redes sociales", "Noticias online, Facebook", "27.6% lee prensa o artículos en línea todos los días (41% más probable que el promedio) — proxy razonable de actividad matutina.", [
+          { label: "Lee prensa o artículos en línea todos los días", pct: 27.6, index: 141 },
+        ]),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo", "Redes sociales", "Facebook, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Trabajo / restaurantes", "Redes sociales y streaming", "Facebook, servicios de streaming", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "Facebook, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming y TV", "Netflix/Hulu, canales internacionales", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Radio y música", "Radio, listas de streaming de música", "32.6% es usuario intensivo de radio (42% más probable que el promedio) — proxy razonable de consumo nocturno de medios.", [
+          { label: "Usuario intensivo de radio", pct: 32.6, index: 142 },
+        ]),
+      ],
+    },
+  ],
+};
+
 // ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
@@ -7413,7 +7583,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_FESTIVALES_ATLANTICO_GWI_AUTO_20261229],
   },
   {
     id: "deportes",
@@ -7452,7 +7622,7 @@ const CATEGORIES = [
       { id: "abiertoCambiar", label: "Abierto a cambiar de proveedor" },
       { id: "migraEfectivo", label: "Viene de efectivo / banca tradicional" },
     ],
-    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021],
+    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021, CASE_FINTECH_VIDA_CULTURAL_GWI_AUTO_20261229],
   },
   {
     id: "alcohol",

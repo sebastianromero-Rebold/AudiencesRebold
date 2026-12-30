@@ -4209,18 +4209,20 @@ const CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927 = {
   name: "Fans de Carlos Vives en Bogotá (Colombia)",
   market: "COL",
   source: "gwi-auto-draft",
-  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-09-27)",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-12-30)",
   insightNote:
-    "Audiencia real de GWI ('Páramo (co) CarlosVives_Bogotanos', audience_id f3d79096-700e-4a23-8950-2d70da628c41): bogotanos sin hijos de 6 a 18 años, apasionados por un rango amplio de artistas de música latina/rock, interesados en eventos en vivo y que compraron o planean comprar boletos de concierto.",
+    "Audiencias reales de GWI de la misma campaña 'CarlosVives', segmentadas de forma mutuamente excluyente por si tienen o no hijos entre 6 y 18 años: 'Páramo (co) CarlosVives_Bogotanos' (f3d79096-700e-4a23-8950-2d70da628c41, sin hijos 6-18) y 'Páramo (co) CarlosVives_BogHijos' (29736513-9ca7-4adc-92ff-262c11415ea8, con hijos 6-18, añadida el 2026-12-30). Ambas: bogotanas/cundinamarquesas apasionadas por un rango amplio de artistas de música latina/rock, interesadas en eventos en vivo.",
   funnelSteps: [
-    { label: "Universo real de la audiencia 'CarlosVives_Bogotanos' en GWI (615,796) sobre la población digital de Colombia (31.06M)", pct: 2 },
+    { label: "Universo real combinado de ambas audiencias en GWI (615,796 + 1,088,338 = 1,704,134) sobre la población digital de Colombia (31.06M)", pct: 5.5 },
   ],
   footnotes: [
-    "2% ≈ universo real de la audiencia en GWI (615,796, verificado vía explore_insight_gwi sobre la pregunta de género) sobre la población digital total de Colombia (31.06M, ya usada en MARKETS).",
-    "Demografía, motivaciones, barreras, intereses digitales y medios tomados 1:1 de esta audiencia real vía chat_gwi/explore_insight_gwi.",
-    "GWI solo devolvió con muestra suficiente 3 bandas de edad (25-34: 23.2%, 45-54: 27.5%, 55-64: 25.5%, que suman 76.2%); las bandas 16-24, 35-44 y 65+ no tuvieron muestra suficiente para desagregarse y se dejan en 0 en vez de inventar un valor.",
-    "Top ciudades: la audiencia está definida por GWI como residente del Distrito Capital (Bogotá), así que la ciudad es 100% Bogotá D.C. por definición de la propia audiencia, no un dato adicional descubierto.",
-    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "5.5% ≈ universo real combinado de las 2 audiencias en GWI (615,796 + 1,088,338 = 1,704,134, cada uno verificado vía explore_insight_gwi sobre la pregunta de género) sobre la población digital total de Colombia (31.06M, ya usada en MARKETS).",
+    "sharePct de cada persona = su propio universo real / universo combinado (615,796/1,704,134 = 36.1%; 1,088,338/1,704,134 = 63.9%).",
+    "Demografía, motivaciones, barreras, intereses digitales y medios de cada persona tomados 1:1 de su propia audiencia real vía chat_gwi/explore_insight_gwi.",
+    "GWI solo devolvió con muestra suficiente 3 bandas de edad para 'Bogotanos' (25-34: 23.2%, 45-54: 27.5%, 55-64: 25.5%, que suman 76.2%); las bandas 16-24, 35-44 y 65+ no tuvieron muestra suficiente para desagregarse y se dejan en 0 en vez de inventar un valor.",
+    "Top ciudades: ambas audiencias están definidas por GWI como residentes del Distrito Capital (Bogotá) y, en el caso de 'BogHijos', también de municipios de Cundinamarca; se reporta así por definición de la propia audiencia, sin desagregado adicional por ciudad.",
+    "La cita de cada persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "El customer journey de 'BogHijos' usa lugares/medios genéricos sin cifras de actividad por bloque: GWI no devolvió datos específicos por momento del día para esta audiencia.",
     "Borrador generado automáticamente — pendiente de revisión editorial.",
   ],
   personas: [
@@ -4239,7 +4241,7 @@ const CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927 = {
           { label: "Es una consumidora heavy de streaming, no solo de redes", detail: "Índice 138 en heavy user de streaming de música e índice 137 en streaming de video tipo Netflix — vale la pena activar pauta también dentro de esos entornos (audio ads, video pre-roll), no únicamente en redes sociales." },
         ]
       ),
-      sharePct: 100,
+      sharePct: 36,
       demographics: {
         genderSplit: { male: 40.1, female: 59.9 },
         ageBands: [
@@ -4284,6 +4286,68 @@ const CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927 = {
         daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "Instagram, Facebook, TikTok", "Recordatorio de preventa / checkout simplificado.", []),
         daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming y redes", "Netflix, Instagram", "CTA directo a compra con checkout de un clic.", []),
         daypart("Noche", "8 a 11 pm", "Casa", "Streaming de video y redes", "Netflix, Disney+, Instagram", "Últimas entradas / urgencia de compra.", []),
+      ],
+    },
+    {
+      id: "fan-carlos-vives-bogota-padres",
+      name: "Daniela Rincón",
+      archetype: "La Madre Melómana",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en Bogotá o en municipios de Cundinamarca y tiene hijos entre 6 y 18 años, pero eso no apaga su identidad musical: 84% sigue interesada en eventos en vivo como festivales de música y 75% se declara passionate por un amplio rango de artistas — incluso más alta que la audiencia sin hijos en varios de estos indicadores. La diferencia está en la conversión: solo 35% planea comprar boletos de concierto en los próximos 3-6 meses, frente a un interés casi unánime.",
+      aiInsight: aiInsight(
+        "Cruza con la misma brecha estructural entre pasión declarada y compra real que la persona sin hijos de este caso, pero acentuada por la logística familiar: 84% está interesada en eventos en vivo y 75% es passionate por un amplio rango de artistas, pero solo 35% planea comprar boletos en los próximos 3-6 meses — la decisión de compra choca con la coordinación de agenda y presupuesto familiar (34% se declara price-conscious), no con falta de interés musical.",
+        [
+          { label: "La paternidad no apaga el interés, retrasa la compra", detail: "84% de interés en eventos en vivo vs. solo 35% de intención real de compra en el corto plazo — el mensaje de 'compra ahora' pierde contra la logística de cuadrar una salida nocturna con hijos; vale la pena probar formatos familiares o de preventa con más antelación." },
+          { label: "Es más gamer y tech que el perfil sin hijos", detail: "29.6% se identifica como gamer (índice 159.7) y 73.3% está interesada en tecnología (índice 118.8) — un cruce con contenido gaming/tech puede abrir un ángulo de pauta adicional al puramente musical." },
+          { label: "Heavy user de streaming de música y de video", detail: "Índice 155.7 en heavy user de streaming de música e índice 141.3 en streaming de video tipo Netflix/Hulu — la pauta dentro de esos entornos (audio ads, video pre-roll) compite mejor por su atención que el display tradicional." },
+        ]
+      ),
+      sharePct: 64,
+      demographics: {
+        genderSplit: { male: 50.4, female: 49.6 },
+        ageBands: [
+          { label: "16-24", pct: 0 },
+          { label: "25-34", pct: 28 },
+          { label: "35-44", pct: 43 },
+          { label: "45-54", pct: 25 },
+          { label: "55-64", pct: 4.5 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Bogotá D.C. o municipios de Cundinamarca (criterio de definición de la audiencia, sin desagregado adicional en GWI)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesada en eventos en vivo como festivales de música", pct: 84 },
+        { label: "Prefiere escuchar un rango amplio de canciones de los artistas que le apasionan", pct: 79 },
+        { label: "Passionate por un amplio rango de artistas/bandas", pct: 75 },
+        { label: "Apoya artistas locales / va a conciertos locales", pct: 44 },
+        { label: "Planea comprar boletos de concierto en los próximos 3-6 meses", pct: 35 },
+      ],
+      barriers: [
+        { label: "Se declara price-conscious", pct: 34 },
+        { label: "Brecha interés-compra: 84% interesada en eventos en vivo vs. solo 35% planea comprar boletos pronto", pct: 35 },
+      ],
+      digitalInterests: [
+        { label: "Heavy user de streaming de música", index: 155.7 },
+        { label: "Heavy user de streaming de video tipo Netflix/Hulu", index: 141.3 },
+        { label: "Se identifica como gamer", index: 159.7 },
+        { label: "Interesada en tecnología", index: 118.8 },
+      ],
+      media: [
+        { label: "Heavy user de redes sociales (posts/stories/ads)", pct: 54 },
+        { label: "Heavy user de video corto (reels/TikTok)", pct: 46.9 },
+        { label: "Instagram (más de una vez al día)", pct: 43 },
+        { label: "Facebook (más de una vez al día)", pct: 43 },
+        { label: "YouTube (suscritos que lo ven más de una vez al día)", pct: 61 },
+        { label: "X / Twitter (uso diario)", pct: 16 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / llevando a los hijos", "Redes y streaming de música", "Instagram, streaming de música", "Contenido de anuncio de lineup con ángulo familiar/preventa.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina", "Redes sociales", "Instagram, Facebook", "Clips de artistas y recordatorio de preventa.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / casa", "Streaming de música y video", "Streaming de música, YouTube", "Contenido de marca dentro de streaming de audio/video.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / recogiendo a los hijos", "Redes sociales", "Instagram, Facebook, TikTok", "Retargeting con opción de compra flexible/planificada.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming y redes", "Netflix, Instagram", "CTA a compra con checkout simple, sin presión de urgencia excesiva.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming de video y redes", "Netflix, Instagram, gaming", "Recordatorio de últimas entradas / planes familiares para el evento.", []),
       ],
     },
   ],

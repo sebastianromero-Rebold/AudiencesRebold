@@ -313,6 +313,10 @@ const GWI_AUDIENCE_CATALOG = [
   { id: "4fa856ae-c03f-4f0d-960c-2f03b492424f", title: "OMODA>OMODASA>B2C>HIGHPROPENSITY>CHILE", client: "OMODA", type: "shared", datasets: ["ds-core"], description: "" },
   { id: "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a", title: "Jagger>SubCulturas>MODA2", client: "Jagger", type: "authored", datasets: ["ds-core"], description: "" },
   { id: "ebda5c56-716e-496d-8607-821c96cb2367", title: "Paramo (co) ReggaetonGeneral", client: "Paramo", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia, have an interest in live events like music festivals, and like listening to Latin music." },
+  // Agregadas por la automatización diaria de GWI el 2027-01-01.
+  { id: "29736513-9ca7-4adc-92ff-262c11415ea8", title: "Páramo (co) CarlosVives_BogHijos", client: "Páramo", type: "authored", datasets: ["ds-core"], description: "This audience consists of individuals who currently reside in Colombia, prefer listening to a wide range of songs from the music artists/bands they are passionate about or are always on the lookout for new live music events or love to support local artists or go to local gigs, have purchased concert tickets online in the last 3-6 months or are planning to purchase concert tickets in the next 3-6 months or are interested in live events like music festivals, like listening to Latin music or like listening to rock music, live in the Capital District or live in Cundinamarca, and have children aged between 6 and 18 years old." },
+  { id: "1aaf91ff-0fee-4b8a-b85b-9907f4d6a6c2", title: "Dig>Consumers of Sporting Goods", client: "Dig", type: "shared", datasets: ["ds-core"], description: "This audience consists of individuals who purchased sneakers/trainers or sports clothing/equipment online in the last month, or who play various sports including American football, badminton, running/jogging, skateboarding, baseball, snooker/pool, soccer, swimming/diving, table tennis, tennis, volleyball, winter sports, gymnastics, basketball, boxing, cricket, cycling, dance and exercise classes, Gaelic football, golf, gym workouts/crossfit, horse-racing/equestrian events, ice hockey, martial arts, motor sports, netball, or rugby, or who are interested in playing sport or fitness and exercise." },
+  { id: "b5d70783-76bf-49c0-8802-35a00d6c20c9", title: "Dig>Financial Products>FinTech Client>Small Business Owners", client: "Dig", type: "shared", datasets: ["ds-core"], description: "" },
 ];
 
 // Enlaza un audience_id real del catálogo con un caso/persona ya construido
@@ -404,4 +408,8 @@ const CATALOG_ANALYSIS_LINKS = {
   "f4b3edf5-5e2c-4755-ad8f-1644dc73ce8a": { categoryId: "retail", caseId: "subcultura-fashion-bogota-colombia", personaId: "fashionista-subcultura-bogota-colombia", analyzedAt: "2026-10-20" },
   "ebda5c56-716e-496d-8607-821c96cb2367": { categoryId: "entretenimiento", caseId: "reggaeton-musica-latina-colombia", personaId: "fan-musica-latina-eventos-vivo-colombia", analyzedAt: "2026-10-20" },
   "328aa2ab-d268-4a1f-a76b-5b9683559806": { categoryId: "fintech", caseId: "interes-financiero-amplio-colombia", personaId: "colombiano-interes-financiero-amplio", analyzedAt: "2026-10-21" },
+  // Añadidas por la automatización diaria de GWI el 2027-01-01.
+  "29736513-9ca7-4adc-92ff-262c11415ea8": { categoryId: "entretenimiento", caseId: "carlos-vives-fans-bogota-colombia", personaId: "fan-carlos-vives-bogota-hijos", analyzedAt: "2027-01-01" },
+  "1aaf91ff-0fee-4b8a-b85b-9907f4d6a6c2": { categoryId: "deportes", caseId: "consumidores-articulos-deportivos-usa", personaId: "consumidor-articulos-deportivos-usa", analyzedAt: "2027-01-01" },
+  "b5d70783-76bf-49c0-8802-35a00d6c20c9": { categoryId: "fintech", caseId: "pequenos-empresarios-fintech-usa", personaId: "pequeno-empresario-fintech-usa", analyzedAt: "2027-01-01" },
 };

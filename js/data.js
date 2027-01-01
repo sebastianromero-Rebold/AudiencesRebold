@@ -4206,21 +4206,23 @@ const CASE_EVENTOS_URBANOS_GWI_AUTO_20260925 = {
 
 const CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927 = {
   id: "carlos-vives-fans-bogota-colombia",
-  name: "Fans de Carlos Vives en Bogotá (Colombia)",
+  name: "Fans de Carlos Vives en Bogotá/Cundinamarca, con y sin hijos (Colombia)",
   market: "COL",
   source: "gwi-auto-draft",
   sourceLabel: "Borrador automático GWI — pendiente de revisión (2026-09-27)",
   insightNote:
-    "Audiencia real de GWI ('Páramo (co) CarlosVives_Bogotanos', audience_id f3d79096-700e-4a23-8950-2d70da628c41): bogotanos sin hijos de 6 a 18 años, apasionados por un rango amplio de artistas de música latina/rock, interesados en eventos en vivo y que compraron o planean comprar boletos de concierto.",
+    "Audiencia real de GWI ('Páramo (co) CarlosVives_Bogotanos', audience_id f3d79096-700e-4a23-8950-2d70da628c41): bogotanos sin hijos de 6 a 18 años, apasionados por un rango amplio de artistas de música latina/rock, interesados en eventos en vivo y que compraron o planean comprar boletos de concierto. Actualizado 2027-01-01 con su contraparte complementaria 'Páramo (co) CarlosVives_BogHijos' (audience_id 29736513-9ca7-4adc-92ff-262c11415ea8): mismo criterio de pasión por la música/eventos en vivo, pero en padres con hijos de 6 a 18 años residentes en Distrito Capital o Cundinamarca.",
   funnelSteps: [
-    { label: "Universo real de la audiencia 'CarlosVives_Bogotanos' en GWI (615,796) sobre la población digital de Colombia (31.06M)", pct: 2 },
+    { label: "Universo combinado de 'CarlosVives_Bogotanos' (615,796) + 'CarlosVives_BogHijos' (1,280,663) en GWI, sobre la población digital de Colombia (31.06M)", pct: 6.11 },
   ],
   footnotes: [
-    "2% ≈ universo real de la audiencia en GWI (615,796, verificado vía explore_insight_gwi sobre la pregunta de género) sobre la población digital total de Colombia (31.06M, ya usada en MARKETS).",
-    "Demografía, motivaciones, barreras, intereses digitales y medios tomados 1:1 de esta audiencia real vía chat_gwi/explore_insight_gwi.",
-    "GWI solo devolvió con muestra suficiente 3 bandas de edad (25-34: 23.2%, 45-54: 27.5%, 55-64: 25.5%, que suman 76.2%); las bandas 16-24, 35-44 y 65+ no tuvieron muestra suficiente para desagregarse y se dejan en 0 en vez de inventar un valor.",
-    "Top ciudades: la audiencia está definida por GWI como residente del Distrito Capital (Bogotá), así que la ciudad es 100% Bogotá D.C. por definición de la propia audiencia, no un dato adicional descubierto.",
-    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "6.11% = universo combinado de las 2 audiencias reales complementarias en GWI (615,796 + 1,280,663 = 1,896,459, verificado vía explore_insight_gwi sobre la pregunta de género de cada una) sobre la población digital total de Colombia (31.06M, ya usada en MARKETS).",
+    "Demografía, motivaciones, barreras, intereses digitales y medios de ambas personas tomados 1:1 de sus audiencias reales respectivas vía chat_gwi/explore_insight_gwi.",
+    "GWI solo devolvió con muestra suficiente 3 bandas de edad para 'Bogotanos' (25-34: 23.2%, 45-54: 27.5%, 55-64: 25.5%, que suman 76.2%); las bandas 16-24, 35-44 y 65+ no tuvieron muestra suficiente para desagregarse y se dejan en 0 en vez de inventar un valor.",
+    "Top ciudades: ambas audiencias están definidas por GWI como residentes del Distrito Capital (Bogotá) o Cundinamarca, así que la ciudad/zona es 100% por definición de la propia audiencia, no un dato adicional descubierto.",
+    "sharePct recalculado 2027-01-01 como proporción de cada universo real dentro del total combinado (32.5% Bogotanos sin hijos / 67.5% BogHijos con hijos de 6-18).",
+    "Para 'CarlosVives_BogHijos' GWI no devolvió desglose de ciudad más fino ni datos de franja horaria (time-of-day) — el customer journey de esa persona queda con lugar/medios genéricos, sin cifras de actividades inventadas.",
+    "La cita de cada persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
     "Borrador generado automáticamente — pendiente de revisión editorial.",
   ],
   personas: [
@@ -4239,7 +4241,7 @@ const CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927 = {
           { label: "Es una consumidora heavy de streaming, no solo de redes", detail: "Índice 138 en heavy user de streaming de música e índice 137 en streaming de video tipo Netflix — vale la pena activar pauta también dentro de esos entornos (audio ads, video pre-roll), no únicamente en redes sociales." },
         ]
       ),
-      sharePct: 100,
+      sharePct: 32.5,
       demographics: {
         genderSplit: { male: 40.1, female: 59.9 },
         ageBands: [
@@ -4284,6 +4286,73 @@ const CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927 = {
         daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "Instagram, Facebook, TikTok", "Recordatorio de preventa / checkout simplificado.", []),
         daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Streaming y redes", "Netflix, Instagram", "CTA directo a compra con checkout de un clic.", []),
         daypart("Noche", "8 a 11 pm", "Casa", "Streaming de video y redes", "Netflix, Disney+, Instagram", "Últimas entradas / urgencia de compra.", []),
+      ],
+    },
+    {
+      id: "fan-carlos-vives-bogota-hijos",
+      name: "Catalina Reyes",
+      archetype: "La Madre Melómana que Concilia Familia y Conciertos",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Vive en el Distrito Capital o Cundinamarca, es madre o padre de hijos entre 6 y 18 años que aún viven en su hogar, y mantiene viva su pasión por la música en vivo (Latin, rock) pese a la carga de la crianza y el trabajo. Su interés en asistir a festivales o conciertos es altísimo (85%, 139% más que el padre promedio), pero la compra real de boletos todavía es minoritaria (35% planea comprarlos en los próximos 3-6 meses) — la logística familiar, no la falta de interés, es el freno principal.",
+      aiInsight: aiInsight(
+        "Cruza con la tensión entre pasión musical y logística familiar: 85% está interesada en eventos en vivo como festivales de música y 82% prefiere escuchar un rango amplio de canciones de sus artistas favoritos, pero solo 35% planea comprar boletos en los próximos 3-6 meses — la misma brecha interés-compra que aparece en 'fan-carlos-vives-bogota', pero aquí agravada por el rol de padre/madre que trabaja y se enfoca en la crianza (49% se describe así, un 42% más que el padre promedio).",
+        [
+          { label: "El tiempo en familia es una barrera real, no una excusa", detail: "88% dice que pasar tiempo con la familia es importante (11% más que el padre promedio) y 88% tiene hijos viviendo en el hogar — un mensaje que ofrezca 'plan familiar' o facilidades de horario/cupos puede convertir mejor que uno puramente aspiracional." },
+          { label: "El trabajo remoto es una ventana de oportunidad", detail: "46% de quienes trabajan remoto reporta que su balance vida-trabajo ha mejorado (20% más que el padre remoto promedio) — la franja de medio día, cuando hay más flexibilidad, puede ser mejor momento para activar compra que solo la noche." },
+          { label: "ChatGPT y Teams ya son parte de su rutina digital", detail: "55% visitó ChatGPT y 46% usó Microsoft Teams en el último mes (37% y 74% más que el padre promedio respectivamente) — son un público digitalmente maduro en herramientas de productividad, no solo en redes sociales, lo que abre canales de medios menos obvios (ej. contenido patrocinado dentro de esas herramientas o sus newsletters)." },
+        ]
+      ),
+      sharePct: 67.5,
+      demographics: {
+        genderSplit: { male: 44.8, female: 55.2 },
+        ageBands: [
+          { label: "16-24", pct: 0 },
+          { label: "25-34", pct: 28 },
+          { label: "35-44", pct: 40 },
+          { label: "45-54", pct: 27 },
+          { label: "55-64", pct: 5.2 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Distrito Capital (Bogotá) o Cundinamarca (criterio de definición de la audiencia)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesada en eventos en vivo como festivales de música", pct: 85 },
+        { label: "Prefiere escuchar un rango amplio de canciones de sus artistas favoritos", pct: 82 },
+        { label: "Disfruta escuchar rock", pct: 69 },
+        { label: "Disfruta descubriendo nuevos artistas, bandas o canciones", pct: 51 },
+        { label: "Prefiere gastar dinero en experiencias", pct: 75 },
+        { label: "Planea comprar boletos de concierto en los próximos 3-6 meses", pct: 35 },
+      ],
+      barriers: [
+        { label: "Tiene hijos de 6 a 18 años viviendo en el hogar", pct: 88 },
+        { label: "Dice que pasar tiempo con la familia es importante", pct: 88 },
+        { label: "Se describe como padre/madre que trabaja y está enfocado en la crianza", pct: 49 },
+        { label: "Se describe como padre/madre enfocado en su carrera", pct: 4.1 },
+      ],
+      digitalInterests: [
+        { label: "Buscó o exploró productos online durante la última semana", pct: 65 },
+        { label: "Compró un producto o servicio nuevo o de segunda mano online la última semana", pct: 66 },
+        { label: "Compró un producto o servicio por internet", pct: 52 },
+        { label: "Pidió comida mediante un servicio de entrega la última semana", pct: 52 },
+        { label: "Visitó ChatGPT durante el último mes", pct: 55 },
+        { label: "Usó un servicio de pago móvil en el último mes", pct: 27 },
+      ],
+      media: [
+        { label: "Usa TV en vivo a través de un televisor", pct: 94 },
+        { label: "Browsea redes sociales a diario o casi a diario", pct: 66 },
+        { label: "Usa Facebook más de una vez al día", pct: 42 },
+        { label: "Usa TikTok más de una vez al día", pct: 40 },
+        { label: "Usa Instagram más de una vez al día", pct: 39 },
+        { label: "Le gusta escuchar podcasts", pct: 45 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / llevando a los hijos al colegio", "Apps y mensajería", "WhatsApp, apps de pago móvil", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / trabajo remoto", "Email y herramientas de trabajo", "Email, Microsoft Teams", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / casa (flexibilidad remota)", "Búsqueda y compra online", "ChatGPT, apps de ecommerce", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Transporte / recogida de los hijos", "Redes sociales", "Instagram, TikTok, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa en familia", "TV en vivo", "Televisor", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Streaming, podcasts y redes", "Podcasts, Instagram, streaming", "Sin dato específico de GWI para este bloque horario.", []),
       ],
     },
   ],
@@ -7398,6 +7467,177 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
   ],
 };
 
+const CASE_SPORTING_GOODS_USA_GWI_AUTO_20270101 = {
+  id: "consumidores-articulos-deportivos-usa",
+  name: "Compradores de artículos deportivos online (Estados Unidos)",
+  market: "USA",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2027-01-01)",
+  insightNote:
+    "Audiencia real de GWI ('Dig>Consumers of Sporting Goods', audience_id 1aaf91ff-0fee-4b8a-b85b-9907f4d6a6c2): personas que compraron zapatillas/ropa o equipamiento deportivo online en el último mes, practican algún deporte, o están interesadas en deporte y fitness. La audiencia no está restringida por país en su definición, pero el 79.1% de su universo real reside en Estados Unidos (verificado vía explore_insight_gwi) — se usa EE.UU. como mercado de referencia.",
+  funnelSteps: [
+    { label: "Universo real de la audiencia residente en EE.UU. (199,886,614) sobre la población digital de EE.UU. (250M)", pct: 79.95 },
+  ],
+  footnotes: [
+    "79.95% = universo real de la porción de la audiencia residente en EE.UU. (199,886,614, verificado vía explore_insight_gwi sobre la pregunta de país de residencia) sobre la población digital de EE.UU. (250M, ya usada en MARKETS). El resto de la audiencia (11.3% Reino Unido, 9.6% Canadá) no se incluye en este funnel por quedar fuera de los mercados de MARKETS salvo EE.UU.",
+    "Demografía, motivaciones, intereses digitales y medios tomados 1:1 de esta audiencia real vía chat_gwi/explore_insight_gwi.",
+    "GWI solo devolvió edad desagregada en 6 bandas con una pregunta específica (16-24: 27%, 25-34: 28%, 35-44: 19%, 45-54: 13%, 55-64: 8.8%, 65+: 4.4%); una pregunta más genérica solo devolvió 'prefiere 16-64' (96%), descartada por no ser granular.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "consumidor-articulos-deportivos-usa",
+      name: "Jordan Mitchell",
+      archetype: "El Comprador Deportivo Sensible al Precio",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Estadounidense que compra regularmente zapatillas y ropa deportiva online, practica o sigue de cerca algún deporte, y disfruta genuinamente del ejercicio (44% siente alegría al hacer deporte). Es un comprador informado y sensible al precio: compara antes de comprar, valora el envío gratis, y usa TikTok e Instagram tanto para descubrir marcas como para seguir tendencias deportivas.",
+      aiInsight: aiInsight(
+        "Cruza el alto interés declarado por el deporte y el fitness (46% interesado en fitness/ejercicio, 44% siente alegría al practicarlo) con una sensibilidad al precio igual de marcada (41% se describe price-sensitive, 45% dice que el precio es un factor clave en la compra de merchandising deportivo) — la oportunidad de marca está en comunicar valor/relación calidad-precio, no solo performance o aspiración.",
+        [
+          { label: "El precio pesa tanto como la pasión deportiva", detail: "41% se declara sensible al precio y 45% dice que el precio es un factor de decisión clave al comprar merchandising deportivo — cualquier estrategia de marca debe equilibrar la narrativa de performance con ofertas y value bien comunicado, no asumir que la pasión por el deporte anula la sensibilidad al precio." },
+          { label: "TikTok ya es un canal deportivo, no solo de entretenimiento", detail: "37% usó TikTok en la última semana y 36% lo usa más de una vez al día (12% y 6.3% más que el promedio) — vale la pena invertir en contenido corto de producto/fitness ahí, no solo en Instagram (32% lo usa más de una vez al día)." },
+          { label: "El merchandising oficial todavía tiene espacio para crecer", detail: "Solo 20% de los aficionados al deporte de esta audiencia compra merchandising deportivo oficial pese al alto interés general — hay oportunidad de conversión en quienes ya compran ropa deportiva genérica pero no necesariamente producto de marca/equipo con licencia." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 54, female: 46 },
+        ageBands: [
+          { label: "16-24", pct: 27 },
+          { label: "25-34", pct: 28 },
+          { label: "35-44", pct: 19 },
+          { label: "45-54", pct: 13 },
+          { label: "55-64", pct: 8.8 },
+          { label: "65+", pct: 4.4 },
+        ],
+        topCities: [{ city: "Estados Unidos — sin desagregación por ciudad disponible en GWI (79.1% del universo total reside en EE.UU.)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesado en el fitness y el ejercicio", pct: 46 },
+        { label: "Siente alegría al hacer ejercicio y deporte", pct: 44 },
+        { label: "Participa en actividades al aire libre por salud y forma física", pct: 55 },
+        { label: "Interesado en practicar deporte", pct: 39 },
+        { label: "Considera que el deporte es culturalmente importante (entre aficionados)", pct: 44 },
+      ],
+      barriers: [
+        { label: "Se considera sensible al precio", pct: 41 },
+        { label: "El precio es un factor de decisión al comprar merchandising deportivo", pct: 45 },
+        { label: "Prefiere el envío gratis al comprar online", pct: 49 },
+        { label: "La rapidez/disponibilidad del envío influye poco en la decisión de compra", pct: 10 },
+      ],
+      digitalInterests: [
+        { label: "Prefiere comprar online", pct: 60 },
+        { label: "Buscó/exploró productos online en la última semana", pct: 52 },
+        { label: "Usa principalmente apps móviles para buscar información de marcas/productos", pct: 32 },
+        { label: "Posee un dispositivo inteligente de muñeca o monitor de actividad física", pct: 20 },
+        { label: "Pagó por una app móvil en el último mes", pct: 19 },
+      ],
+      media: [
+        { label: "Navega redes sociales a diario o casi a diario", pct: 48 },
+        { label: "Usó TikTok en la última semana", pct: 37 },
+        { label: "Usa TikTok más de una vez al día", pct: 36 },
+        { label: "Usa Instagram más de una vez al día", pct: 32 },
+        { label: "Usó YouTube el último mes para ver/descargar TV, películas o videos", pct: 53 },
+        { label: "Usa redes sociales para enterarse de tendencias", pct: 30 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / gimnasio", "Apps de fitness y redes", "Apps de actividad física, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo / traslado", "Redes sociales", "TikTok, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina", "Búsqueda y compra online", "Apps de ecommerce deportivo", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Gimnasio / entrenamiento", "Apps y redes", "TikTok, apps de fitness", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Video online", "YouTube", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Redes sociales y streaming", "TikTok, Instagram, streaming", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
+const CASE_SMB_FINTECH_USA_GWI_AUTO_20270101 = {
+  id: "pequenos-empresarios-fintech-usa",
+  name: "Pequeños empresarios, autónomos y freelancers fintech (Estados Unidos)",
+  market: "USA",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2027-01-01)",
+  insightNote:
+    "Audiencia real de GWI ('Dig>Financial Products>FinTech Client>Small Business Owners', audience_id b5d70783-76bf-49c0-8802-35a00d6c20c9): dueños o fundadores de empresas con menos de 500 empleados que trabajan a tiempo completo o parcial, por cuenta propia o como freelancers. El 76.7% de su universo real reside en Estados Unidos (verificado vía explore_insight_gwi) — se usa EE.UU. como mercado de referencia.",
+  funnelSteps: [
+    { label: "Universo real de la audiencia residente en EE.UU. (11,797,997) sobre la población digital de EE.UU. (250M)", pct: 4.72 },
+  ],
+  footnotes: [
+    "4.72% = universo real de la porción de la audiencia residente en EE.UU. (11,797,997, verificado vía explore_insight_gwi sobre la pregunta de país de residencia) sobre la población digital de EE.UU. (250M, ya usada en MARKETS). El resto de la audiencia (12.4% Reino Unido, 10.9% Canadá) no se incluye en este funnel por quedar fuera de los mercados de MARKETS salvo EE.UU.",
+    "Demografía, motivaciones, barreras financieras, apps de pago y medios tomados 1:1 de esta audiencia real vía chat_gwi/explore_insight_gwi.",
+    "GWI no devolvió datos de franja horaria (time-of-day) para esta audiencia — el customer journey queda con lugar/medios genéricos inferidos del perfil, sin cifras de actividades inventadas.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "pequeno-empresario-fintech-usa",
+      name: "Michael Turner",
+      archetype: "El Emprendedor que Cuida su Flujo de Caja",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Dueño o fundador de un pequeño negocio o side hustle en Estados Unidos, que trabaja a tiempo completo o parcial por cuenta propia o como freelancer. Ya es digitalmente maduro en finanzas (usa banca/inversión online y apps de pago con frecuencia), valora la seguridad financiera por encima de casi todo, pero su reto real no es la tecnología sino el flujo de caja y el acceso a financiación.",
+      aiInsight: aiInsight(
+        "Cruza la madurez digital financiera (54% usó banca/inversión/seguros online el último mes, 46% gestiona sus finanzas por internet) con un dolor operativo real y distinto: 20% identifica la gestión del flujo de caja como uno de sus mayores desafíos de negocio y 12% señala el acceso a financiación y capital — la adopción digital ya ocurrió, el problema a resolver es de liquidez, no de digitalización.",
+        [
+          { label: "La adopción digital ya ocurrió, el dolor es el flujo de caja", detail: "46% ya gestiona sus finanzas online y 54% usó banca/inversión/seguros digitales el último mes, pero 20% señala la gestión del flujo de caja como su mayor reto de negocio (95% más propenso que el trabajador promedio) — un producto fintech debe venderse resolviendo liquidez, no 'digitalización'." },
+          { label: "Cauto con el crédito, preocupado por lo inesperado", detail: "35% está totalmente de acuerdo en que le preocupan los gastos inesperados, pero 42% no tiene ningún tipo de deuda (25% más que el promedio) — un mensaje de 'colchón/reserva financiera' probablemente funciona mejor que uno centrado en 'acceso a más crédito'." },
+          { label: "Email y LinkedIn siguen siendo canales B2B reales", detail: "89% usó email el último mes y usa LinkedIn a diario o semanalmente con índices de +29% y +39% vs. el promedio — junto con Gmail (45%, +58%), son canales más confiables para este público que las redes sociales generalistas." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 62, female: 38 },
+        ageBands: [{ label: "18-64", pct: 88 }],
+        topCities: [{ city: "Estados Unidos — sin desagregación por ciudad disponible en GWI (76.7% del universo total reside en EE.UU.)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesado en la tecnología", pct: 58 },
+        { label: "Considera importante tener seguridad financiera", pct: 72 },
+        { label: "Interesado en el emprendimiento", pct: 42 },
+        { label: "Interesado en los negocios", pct: 48 },
+        { label: "Interesado en las inversiones", pct: 41 },
+        { label: "Está totalmente de acuerdo en que tiene un plan financiero claro para los próximos 12 meses", pct: 31 },
+      ],
+      barriers: [
+        { label: "Identifica la gestión del flujo de caja y las finanzas como uno de sus mayores desafíos de negocio", pct: 20 },
+        { label: "Identifica el acceso a financiación y capital como uno de sus mayores desafíos", pct: 12 },
+        { label: "Está totalmente de acuerdo en que le preocupan los gastos inesperados", pct: 35 },
+        { label: "Tiene actualmente deuda de tarjeta de crédito", pct: 32 },
+        { label: "No tiene ningún tipo de deuda", pct: 42 },
+      ],
+      digitalInterests: [
+        { label: "Usó sitios web o apps de banca, inversión o seguros el último mes", pct: 54 },
+        { label: "Usa internet para gestionar sus finanzas o ahorros", pct: 46 },
+        { label: "Usó PayPal el mes pasado", pct: 41 },
+        { label: "Usó Visa el mes pasado", pct: 36 },
+        { label: "Usó Google Pay el mes pasado", pct: 31 },
+        { label: "Usó un servicio de pago móvil el último mes", pct: 32 },
+      ],
+      media: [
+        { label: "Usó email el último mes", pct: 89 },
+        { label: "Usa Gmail/Googlemail", pct: 45 },
+        { label: "Usó sitios web o apps de noticias el último mes", pct: 49 },
+        { label: "Usa principalmente redes sociales para leer noticias", pct: 40 },
+        { label: "Usa Facebook más de una vez al día", pct: 38 },
+        { label: "Usa LinkedIn semanalmente", pct: 8.9 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / oficina", "Email y noticias", "Email, apps de noticias", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Oficina / trabajo remoto", "Banca y gestión financiera online", "Apps de banca/inversión, PayPal", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina", "Redes profesionales", "LinkedIn, email", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Oficina / trabajo remoto", "Gestión de pagos y clientes", "Visa, Google Pay, email", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Redes sociales y noticias", "Facebook, sitios de noticias", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Email y planificación financiera", "Email, apps de banca", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
 // ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
@@ -7426,7 +7666,7 @@ const CATEGORIES = [
       { id: "compraBoletos", label: "Compra de boletos / merchandising" },
       { id: "planFamiliar", label: "Busca plan familiar / social" },
     ],
-    cases: [CASE_DEPORTES, CASE_CHAMPIONS_GWI_AUTO_20260924, CASE_FUTBOL_AMATEUR_GWI_AUTO_20260928, CASE_FUTBOL_USA_GWI_AUTO_20260925, CASE_CHAMPIONS_BOGOTA_GWI_AUTO_20260927, CASE_RUNNING_GWI_AUTO_20260929, CASE_FUTBOL_VISA_GWI_AUTO_20261001, CASE_FORMULA1_COLOMBIA_GWI_AUTO_20261005, CASE_PHOENIX_RISING_GWI_AUTO_20261012, CASE_ESTILO_VIDA_ACTIVO_CHILE_GWI_AUTO_20261018],
+    cases: [CASE_DEPORTES, CASE_CHAMPIONS_GWI_AUTO_20260924, CASE_FUTBOL_AMATEUR_GWI_AUTO_20260928, CASE_FUTBOL_USA_GWI_AUTO_20260925, CASE_CHAMPIONS_BOGOTA_GWI_AUTO_20260927, CASE_RUNNING_GWI_AUTO_20260929, CASE_FUTBOL_VISA_GWI_AUTO_20261001, CASE_FORMULA1_COLOMBIA_GWI_AUTO_20261005, CASE_PHOENIX_RISING_GWI_AUTO_20261012, CASE_ESTILO_VIDA_ACTIVO_CHILE_GWI_AUTO_20261018, CASE_SPORTING_GOODS_USA_GWI_AUTO_20270101],
   },
   {
     id: "retail",
@@ -7452,7 +7692,7 @@ const CATEGORIES = [
       { id: "abiertoCambiar", label: "Abierto a cambiar de proveedor" },
       { id: "migraEfectivo", label: "Viene de efectivo / banca tradicional" },
     ],
-    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021],
+    cases: [CASE_FINTECH, CASE_FINTECH_GWI_AUTO_20260924, CASE_INCLUSION_FINANCIERA_GWI_AUTO_20260928, CASE_MICROEMPRESARIOS_GWI_AUTO_20260929, CASE_COMERCIANTES_PAGOS_COLOMBIA_GWI_AUTO_20260930, CASE_CREDIMINUTO_GWI_AUTO_20261006, CASE_EJECUTIVOS_PAGOS_COLOMBIA_GWI_AUTO_20261007, CASE_USANFRANQUICIAS_GWI_AUTO_20261005, CASE_FINTECH_LATAM_GWI_AUTO_20261015, CASE_USANFRANQUICIAS_MASTERCARD_VISA_GWI_AUTO_20261017, CASE_AHORRADORES_SIN_BANCO_GWI_AUTO_20261018, CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021, CASE_SMB_FINTECH_USA_GWI_AUTO_20270101],
   },
   {
     id: "alcohol",
@@ -7599,4 +7839,7 @@ const PERSONA_RELATED_TRAITS = {
   "usuario-mastercard-colombia": ["usaAppsFin", "migraEfectivo"],
   "usuario-visa-colombia": ["abiertoCambiar", "pruebaMultiples"],
   "entusiasta-cultural-colombia-nacional": ["afinidadGenero", "turismo"],
+  "fan-carlos-vives-bogota-hijos": ["afinidadGenero"],
+  "consumidor-articulos-deportivos-usa": ["consumoDigitalDiario", "compraBoletos"],
+  "pequeno-empresario-fintech-usa": ["usaAppsFin", "abiertoCambiar"],
 };

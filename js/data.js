@@ -7398,6 +7398,239 @@ const CASE_INTERES_FINANCIERO_AMPLIO_GWI_AUTO_20261021 = {
   ],
 };
 
+const CASE_JAGGER_MODA_GENZ_GWI_AUTO_20270102 = {
+  id: "subcultura-moda-genz-masculina-colombia",
+  name: "Segmento Gen Z masculino — subcultura moda (Jagger>SubCulturas>MODA)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2027-01-02)",
+  insightNote:
+    "Audiencia real de GWI ('Jagger>SubCulturas>MODA', audience_id 9baf6419-8bba-4e6f-a04a-7c9a200bdfd1): variante de la campaña de subculturas de moda de Jagger en Colombia, con fuerte sesgo hacia hombres jóvenes (71% hombres, 60% entre 16-24 años) — contraste notable con la audiencia hermana ya procesada 'MODA2' (62.8% mujeres, caso 'subcultura-fashion-bogota-colombia').",
+  funnelSteps: [
+    { label: "Universo real de la audiencia en GWI (6,082) sobre la población digital de Colombia (31.06M)", pct: 0.02 },
+  ],
+  footnotes: [
+    "0.02% ≈ universo real de la audiencia en GWI (4,300 hombres + 1,782 mujeres = 6,082), verificado vía explore_insight_gwi sobre la pregunta de género — una audiencia extremadamente pequeña y nicho.",
+    "Muestra estadística muy baja (n=1-2 respondentes por pregunta de edad/género) — cifras de baja confianza estadística; se usan igual porque son datos reales reportados por GWI (nunca inventados), pero el equipo editorial debe tratarlas con precaución para decisiones de pauta de presupuesto alto.",
+    "Solo se reportaron 2 bandas de edad con muestra suficiente (16-24 y 35-44, suman 100%) — el resto se deja en 0 en vez de inventar un valor.",
+    "Motivaciones, barreras, intereses digitales y medios: GWI no tuvo muestra suficiente para desagregar estas preguntas sobre la audiencia exacta de 6,082 personas y devolvió datos de la audiencia proxy más amplia 'individuals interested in fashion' (Colombia) — se dejan explícitamente marcadas como proxy, no como cifra exacta de esta audiencia.",
+    "Distinta de la audiencia hermana ya procesada 'Jagger>SubCulturas>MODA2' (f4b3edf5, caso 'subcultura-fashion-bogota-colombia', 62.8% mujeres) — esta audiencia 'MODA' (sin '2') es predominantemente masculina y Gen Z; se deja como caso independiente para que el equipo editorial decida si son segmentos complementarios de la misma campaña.",
+    "El customer journey no tiene datos específicos por momento del día para esta audiencia (GWI no devolvió información compatible) — usa comportamiento general de medios/intereses de la audiencia proxy, sin cifras de actividades inventadas por bloque.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "subcultura-moda-genz-masculino-colombia",
+      name: "Santiago Medina",
+      archetype: "El Streetwear Curator",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Hombre joven colombiano (71% hombres, 60% entre 16-24 años), parte de una subcultura de moda muy nicho identificada por Jagger. Representa un segmento mucho más reducido y masculino que la audiencia hermana 'MODA2' (mayoritariamente femenina), sugiriendo un ángulo de streetwear/moda urbana masculina dentro de la misma campaña.",
+      aiInsight: aiInsight(
+        "Cruza el fuerte sesgo masculino Gen Z (71% hombres, 60% entre 16-24 años) de esta audiencia nicho con el comportamiento general de colombianos interesados en moda (dato proxy, al no haber muestra suficiente para comportamiento específico de esta audiencia de 6,082 personas): son usuarios intensivos de TikTok (46% más de una vez al día) y compradores frecuentes de SHEIN (53%), pero también valoran la seguridad financiera (70%) y prefieren ahorrar antes de comprar (83%) — un perfil de moda aspiracional con disciplina de gasto, típico de un comprador joven que balancea identidad/estética con recursos limitados.",
+        [
+          { label: "Nicho extremadamente pequeño pero con identidad de marca clara", detail: "Con un universo real de apenas 6,082 personas, esta audiencia no es apta para pauta masiva — es más útil para activaciones muy segmentadas (drops, colaboraciones) que para un plan de medios de alcance amplio." },
+          { label: "SHEIN y TikTok dominan el descubrimiento/compra de moda (dato proxy)", detail: "53% usó SHEIN en el último mes y 46% usa TikTok más de una vez al día (cifras de la audiencia proxy 'interesados en moda' en Colombia, no exclusivas de este segmento de 6,082 personas) — son los canales de mayor probabilidad de contacto si se decide invertir en este nicho." },
+          { label: "Ahorra antes de comprar: la urgencia no es el gatillo correcto", detail: "83% prefiere ahorrar y esperar antes de comprar un producto (dato proxy) — un mensaje de 'oferta por tiempo limitado' puede generar menos respuesta que uno que refuerce valor/calidad a largo plazo." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 70.7, female: 29.3 },
+        ageBands: [
+          { label: "16-24", pct: 60.2 },
+          { label: "25-34", pct: 0 },
+          { label: "35-44", pct: 39.8 },
+          { label: "45-54", pct: 0 },
+          { label: "55-64", pct: 0 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Colombia — sin desagregación por ciudad disponible para esta audiencia en GWI", pct: 100 }],
+      },
+      motivations: [
+        { label: "Considera importante ser financieramente seguro (proxy: interesados en moda, Colombia)", pct: 70 },
+        { label: "Prefiere gastar dinero en experiencias (proxy)", pct: 64 },
+        { label: "Cuida su apariencia personal (proxy)", pct: 59 },
+        { label: "Le importa estar al día con tendencias (proxy)", pct: 26 },
+      ],
+      barriers: [
+        { label: "Prefiere ahorrar y esperar antes de comprar un producto (proxy)", pct: 83 },
+        { label: "Quiere que las marcas sean eco-friendly (proxy)", pct: 45 },
+        { label: "Quiere que las marcas sean trendy/cool (proxy)", pct: 36 },
+      ],
+      digitalInterests: [
+        { label: "Ha usado SHEIN en el último mes (proxy)", index: 144 },
+        { label: "Ha usado webs/apps de moda y estilo de vida en el último mes (proxy)", index: 205 },
+        { label: "Usa redes sociales para ver qué es tendencia (proxy)", index: 179 },
+      ],
+      media: [
+        { label: "Usa TikTok más de una vez al día (proxy)", pct: 46.2 },
+        { label: "Usa Instagram más de una vez al día (proxy)", pct: 40.5 },
+        { label: "Interesado en televisión (proxy)", pct: 61 },
+        { label: "Usa buscadores para investigar marcas/productos (proxy)", pct: 44 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes sociales", "TikTok, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo / estudio", "Redes sociales", "TikTok, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Compras online", "SHEIN, webs de moda", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Televisión / streaming", "TV, streaming", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Redes sociales", "TikTok, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
+const CASE_FESTIVAL_CORDILLERA_GWI_AUTO_20270102 = {
+  id: "festival-cordillera-fans-colombia",
+  name: "Fans del Festival Cordillera (Paramo F.Cordillera2025General)",
+  market: "COL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2027-01-02)",
+  insightNote:
+    "Audiencia real de GWI ('Paramo (co) F.Cordillera2025General', audience_id bd4787d1-1af1-48d5-b309-7ec0701a1349): colombianos interesados en eventos en vivo como festivales de música.",
+  funnelSteps: [
+    { label: "Universo real de la audiencia en GWI (10,684,989) sobre la población digital de Colombia (31.06M)", pct: 34.4 },
+  ],
+  footnotes: [
+    "34.4% ≈ universo real de la audiencia en GWI (5,776,390 mujeres + 4,908,599 hombres = 10,684,989), verificado vía explore_insight_gwi sobre la pregunta de género.",
+    "Demografía (género, edad) verificada 1:1 para esta audiencia exacta vía explore_insight_gwi.",
+    "Motivaciones y medios: GWI devolvió cifras para 'residentes de Colombia interesados en eventos en vivo' — coincide con la definición misma de esta audiencia, pero con índices cercanos al promedio (≈100) en varias preguntas, señal de que es una audiencia amplia/poco diferenciada frente al total Colombia; se reportan tal cual, sin forzar diferenciación donde GWI no la mostró.",
+    "GWI no devolvió barreras de compra de boletos ni intereses digitales (con índice) compatibles específicamente para esta audiencia — se dejan vacíos en vez de inventar cifras.",
+    "El customer journey no tiene datos específicos por franja horaria para esta audiencia — usa comportamiento general de medios verificado, sin cifras de actividades inventadas por bloque.",
+    "Criterio de audiencia similar al de otros casos ya procesados de entretenimiento en vivo general en Colombia (p. ej. 'eventos-en-vivo-general-colombia') — se deja como caso independiente por tratarse de un audience_id distinto (campaña específica del Festival Cordillera); el equipo editorial puede decidir si conviene fusionarlos.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "fan-festival-cordillera-colombia",
+      name: "Daniela Ortiz",
+      archetype: "La Exploradora de Festivales",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Colombiana urbana, con ligera mayoría femenina (54.1%), concentrada en 25-34 años (28%), interesada en música y eventos en vivo. Perfil de alto consumo de contenido musical y redes, aunque sin diferenciación fuerte frente al promedio nacional en varias actitudes — sugiriendo una audiencia de festival de alcance amplio, no un nicho hiperespecífico.",
+      aiInsight: aiInsight(
+        "Esta audiencia del Festival Cordillera es mayoritariamente femenina (54%) y de alcance amplio (34% de la población digital de Colombia) — varias de sus actitudes hacia música y eventos en vivo muestran índices cercanos al promedio nacional, señal de que es una audiencia de festival generalista más que un nicho hiperdiferenciado; el valor está en su tamaño (10.7M), no en una diferenciación fuerte de actitudes.",
+        [
+          { label: "Tamaño amplio, diferenciación moderada", detail: "Con 10.7M de universo (34% de la población digital colombiana) y actitudes mayormente cercanas al promedio nacional, esta audiencia funciona mejor como base de alcance para el festival que como segmento ultra-nicho." },
+          { label: "Mobile-first casi total", detail: "87% usa smartphone para acceder a internet y 84% usa el celular como dispositivo principal — cualquier activación digital debe priorizar mobile-first sin excepción." },
+          { label: "TikTok e Instagram para descubrimiento, Facebook para información práctica", detail: "Entre usuarios de TikTok, 85% lo usa para contenido de entretenimiento; entre usuarios de Instagram, 62% comparte fotos/videos; entre usuarios de Facebook, 59% lo usa para mantenerse informado — sugiere roles distintos por plataforma dentro del mismo plan de medios." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { female: 54.1, male: 45.9 },
+        ageBands: [
+          { label: "16-24", pct: 24.1 },
+          { label: "25-34", pct: 28.0 },
+          { label: "35-44", pct: 22.0 },
+          { label: "45-54", pct: 16.0 },
+          { label: "55-64", pct: 9.8 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Colombia — sin desagregación por ciudad disponible para esta audiencia en GWI", pct: 100 }],
+      },
+      motivations: [
+        { label: "Interesada en música", pct: 68 },
+        { label: "Prefiere gastar dinero en experiencias", pct: 63 },
+        { label: "Cree que la música puede ser un agente de cambio social", pct: 52 },
+        { label: "Interesada en eventos en vivo como festivales de música", pct: 34 },
+        { label: "Le encanta apoyar artistas locales o ir a conciertos locales", pct: 25 },
+      ],
+      barriers: [],
+      digitalInterests: [],
+      media: [
+        { label: "Usa smartphone para acceder a internet", pct: 87 },
+        { label: "Usa el celular como dispositivo principal para acceder a internet", pct: 84 },
+        { label: "De los usuarios de TikTok, % que lo usa para contenido gracioso/entretenido", pct: 85 },
+        { label: "De los usuarios de Instagram, % que publica o comparte fotos/videos", pct: 62 },
+        { label: "De los usuarios de Facebook, % que lo usa para mantenerse al día con noticias", pct: 59 },
+      ],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo / estudio", "Redes sociales", "Instagram, TikTok", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Oficina / restaurantes", "Redes sociales", "Facebook, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Trabajo / transporte", "Redes sociales", "TikTok, Instagram", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Smartphone / mobile", "Smartphone (87% lo usa para acceder a internet)", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Redes sociales", "TikTok, Instagram, Facebook", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
+const CASE_OMODA_CIRCUNSTANCIAS_CHILE_GWI_AUTO_20270102 = {
+  id: "omoda-circunstancias-amplio-chile",
+  name: "Audiencia amplia en circunstancias de vida (OMODA Chile)",
+  market: "CHL",
+  source: "gwi-auto-draft",
+  sourceLabel: "Borrador automático GWI — pendiente de revisión (2027-01-02)",
+  insightNote:
+    "Audiencia real de GWI ('OMODA>OMODASA>B2C>CIRCUMSTANCES>CHILE', audience_id b31e2f74-87c3-47d1-9294-721743e18f62): segmento mucho más amplio que la audiencia 'HighPropensity' de OMODA ya procesada (caso 'omoda-alta-propension-chile'), probablemente una etapa más temprana del funnel de targeting de la marca.",
+  funnelSteps: [
+    { label: "Universo real de la audiencia 'Circumstances' de OMODA en GWI (12,672,293) sobre la población digital de Chile (15.6M)", pct: 81.2 },
+  ],
+  footnotes: [
+    "81.2% ≈ universo real de la audiencia en GWI (6,341,778 mujeres + 6,330,515 hombres = 12,672,293), verificado vía explore_insight_gwi sobre la pregunta de género — un segmento mucho más amplio que 'HighPropensity' (14.6%, caso ya procesado 'omoda-alta-propension-chile').",
+    "La relación exacta entre esta audiencia y la ya procesada 'HighPropensity' (si una es subconjunto de la otra) no fue confirmada por GWI — no se fabrica un porcentaje de solapamiento; se documentan como dos audiencias reales independientes de la misma marca.",
+    "Demografía (género, edad, zona urbana/suburbana/rural) y preferencias de tipo de vacaciones verificadas 1:1 para esta audiencia exacta vía explore_insight_gwi.",
+    "GWI no devolvió motivaciones ni barreras específicas de compra de vehículo para esta audiencia amplia (a diferencia de 'HighPropensity', que sí las tuvo) — se usan en su lugar las únicas preguntas de estilo de vida/actitudes que GWI sí devolvió con datos compatibles (tipo de vacaciones), sin inventar cifras de automóviles.",
+    "GWI no devolvió intereses digitales (con índice) ni medios compatibles para esta audiencia — se dejan vacíos en vez de inventar cifras.",
+    "El customer journey no tiene datos específicos por franja horaria para esta audiencia — usa lugares/medios genéricos sin cifras de actividad por bloque.",
+    "La cita de la persona es un placeholder pendiente de reemplazo por el equipo creativo — nunca se fabricó una cita real.",
+    "Borrador generado automáticamente — pendiente de revisión editorial.",
+  ],
+  personas: [
+    {
+      id: "chileno-circunstancias-amplio-omoda",
+      name: "Javiera Contreras",
+      archetype: "La Urbana de Circunstancias Amplias",
+      quote: "[Pendiente: cita del equipo creativo]",
+      description:
+        "Chilena de perfil demográfico muy balanceado (50% hombres, 50% mujeres; edad repartida entre 16 y 64 años), mayoritariamente urbana (79%). Disfruta de vacaciones de playa (60%), escapadas cortas a la ciudad (38%) y road trips (37%). Representa una base de targeting mucho más amplia que la audiencia de alta propensión de compra de OMODA ya procesada, sin señal de intención de compra de auto específica.",
+      aiInsight: aiInsight(
+        "Esta audiencia 'Circumstances' de OMODA en Chile es mucho más amplia (81% de la población digital de Chile, 12.7M) que la audiencia 'HighPropensity' ya procesada (14.6%, caso 'omoda-alta-propension-chile') — representa probablemente una etapa más temprana del funnel de targeting (circunstancias de vida generales que califican para considerar un auto), sin el mismo nivel de intención de compra. GWI no devolvió motivaciones ni barreras específicas de compra de auto para este segmento amplio, solo datos demográficos y de estilo de vida/vacaciones.",
+        [
+          { label: "Funnel mucho más amplio que la audiencia ya activada", detail: "12.7M de universo (81% de Chile digital) vs. 2.3M (14.6%) de la audiencia 'HighPropensity' ya procesada — la relación exacta entre ambas audiencias no está confirmada por GWI, pero el tamaño sugiere que esta es una base de targeting mucho más amplia y menos calificada." },
+          { label: "Perfil urbano con gusto por las escapadas cortas", detail: "79% vive en zona urbana (33% más que el promedio) y 38% disfruta de city breaks (15% más que el promedio) — un estilo de vida activo/móvil que podría conectar con el mensaje de un auto versátil para ciudad y escapadas de fin de semana." },
+          { label: "Sin señal de intención de compra de auto — tratar como awareness, no conversión", detail: "GWI no devolvió actitudes de compra/marca específicas para esta audiencia amplia (a diferencia de 'HighPropensity', que sí mostró preferencias de marca e intención de compra) — esta audiencia es mejor candidata para awareness de marca que para mensajes de conversión directa." },
+        ]
+      ),
+      sharePct: 100,
+      demographics: {
+        genderSplit: { male: 50.0, female: 50.0 },
+        ageBands: [
+          { label: "16-24", pct: 17.6 },
+          { label: "25-34", pct: 24.5 },
+          { label: "35-44", pct: 23.5 },
+          { label: "45-54", pct: 19.3 },
+          { label: "55-64", pct: 15.1 },
+          { label: "65+", pct: 0 },
+        ],
+        topCities: [{ city: "Chile (audiencia nacional, 79% en zona urbana — sin desagregado por ciudad en GWI)", pct: 100 }],
+      },
+      motivations: [
+        { label: "Disfruta de vacaciones de playa/resort", pct: 59.6 },
+        { label: "Disfruta de escapadas cortas a la ciudad (city breaks)", pct: 37.6 },
+        { label: "Disfruta de road trips", pct: 37.3 },
+        { label: "Disfruta de staycations (vacaciones en casa)", pct: 30.5 },
+      ],
+      barriers: [],
+      digitalInterests: [],
+      media: [],
+      journey: [
+        daypart("Inicio de la mañana", "6 a 9 am", "Casa / transporte", "Sin dato específico de GWI para este bloque horario.", "Sin dato específico de GWI para este bloque horario.", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Final de la mañana", "9 a 12 m", "Trabajo", "Sin dato específico de GWI para este bloque horario.", "Sin dato específico de GWI para este bloque horario.", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Medio día", "12 m a 3 pm", "Trabajo / restaurantes", "Sin dato específico de GWI para este bloque horario.", "Sin dato específico de GWI para este bloque horario.", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("La tarde", "3 a 6 pm", "Transporte / casa", "Sin dato específico de GWI para este bloque horario.", "Sin dato específico de GWI para este bloque horario.", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Fin de la tarde", "6 a 8 pm", "Casa", "Sin dato específico de GWI para este bloque horario.", "Sin dato específico de GWI para este bloque horario.", "Sin dato específico de GWI para este bloque horario.", []),
+        daypart("Noche", "8 a 11 pm", "Casa", "Sin dato específico de GWI para este bloque horario.", "Sin dato específico de GWI para este bloque horario.", "Sin dato específico de GWI para este bloque horario.", []),
+      ],
+    },
+  ],
+};
+
 // ---------------------------------------------------------------------------
 // CATEGORÍAS (verticales) — cada una agrupa uno o más "casos"
 // ---------------------------------------------------------------------------
@@ -7413,7 +7646,7 @@ const CATEGORIES = [
       { id: "afinidadGenero", label: "Afinidad con el género musical del artista" },
       { id: "comunidadMigrante", label: "Comunidad de migrantes/compatriotas en el destino" },
     ],
-    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020],
+    cases: [CASE_DANGOND, CASE_EVENTOS_VIVO_GWI_AUTO_20260924, CASE_BAUM27_GWI_AUTO_20260924, CASE_LAURA_PAUSINI_2027_GWI_AUTO_20260924, CASE_PLACEBO_GWI_AUTO_20260924, CASE_EVENTOS_URBANOS_GWI_AUTO_20260925, CASE_CARLOSVIVES_BOGOTANOS_GWI_AUTO_20260927, CASE_CUNDINAMARCAFEST_GWI_AUTO_20260929, CASE_BUNBURY_BOGOTA_GWI_AUTO_20261014, CASE_ROSALIA_TOPPOP_GWI_AUTO_20261004, CASE_RAUW_REGGAETON_GWI_AUTO_20261005, CASE_GENEROS_BOGOTA_GWI_AUTO_20261012, CASE_VIAJEROS_MUNDIAL_GWI_AUTO_20261013, CASE_GENEROS_NACIONAL_GWI_AUTO_20261017, CASE_MUSICA_LATINA_EVENTOS_GWI_AUTO_20261018, CASE_REGGAETON_GENERAL_COLOMBIA_GWI_AUTO_20261020, CASE_FESTIVAL_CORDILLERA_GWI_AUTO_20270102],
   },
   {
     id: "deportes",
@@ -7439,7 +7672,7 @@ const CATEGORIES = [
       { id: "sigueMarcas", label: "Sigue marcas o creadores de moda" },
       { id: "sensibilidadPrecio", label: "Alta sensibilidad a precio / reseñas" },
     ],
-    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020],
+    cases: [CASE_RETAIL, CASE_MODA_SUBCULTURA_MEXICO_GWI_AUTO_20260930, CASE_MODA_CHILE_GWI_AUTO_20261004, CASE_MELISSA_USA_GWI_AUTO_20261007, CASE_GSTAR_FASHION_LATAM_GWI_AUTO_20261010, CASE_GSTAR_CATEGORIA_LATAM_GWI_AUTO_20261016, CASE_JAGGER_MODA_BOGOTA_GWI_AUTO_20261020, CASE_JAGGER_MODA_GENZ_GWI_AUTO_20270102],
   },
   {
     id: "fintech",
@@ -7478,7 +7711,7 @@ const CATEGORIES = [
       { id: "investigaOnlineAntes", label: "Investiga activamente online antes de comprar" },
       { id: "prioridadFamiliar", label: "Prioriza espacio y seguridad familiar" },
     ],
-    cases: [CASE_AUTOMOTRIZ, CASE_COLOMBIA_VEHICULO_GWI_AUTO_20260924, CASE_OMODA_CHILE_GWI_AUTO_20261019],
+    cases: [CASE_AUTOMOTRIZ, CASE_COLOMBIA_VEHICULO_GWI_AUTO_20260924, CASE_OMODA_CHILE_GWI_AUTO_20261019, CASE_OMODA_CIRCUNSTANCIAS_CHILE_GWI_AUTO_20270102],
   },
   {
     id: "consumer-tech",
